@@ -1,6 +1,6 @@
 Panoplie gathers the everyday tools of web developers, SEO specialists and accessibility auditors in one extension. Open it next to a page to check its metadata, its structure, its accessibility or its performance, without a dozen separate extensions.
 
-26 TOOLS, SORTED BY SUBJECT
+27 TOOLS, SORTED BY SUBJECT
 
 SEO
 - SEO analysis: Title, description, canonical, robots, hreflang
@@ -27,6 +27,7 @@ Development
 - Form filler: Fill a form with made-up data
 - Fonts: Fonts used, loaded and their files
 - Perceived performance: LCP, CLS, INP and page load times
+- dataLayer and tags: Events, GA4 hits, tags and consent
 
 Visual
 - Screenshot: Visible page, area or full page

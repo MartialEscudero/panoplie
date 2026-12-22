@@ -1,6 +1,6 @@
 Panoplie reúne en una sola extensión las herramientas diarias de desarrolladores web, especialistas SEO y auditores de accesibilidad. Ábrela junto a una página para comprobar sus metadatos, su estructura, su accesibilidad o su rendimiento, sin instalar una docena de extensiones.
 
-26 HERRAMIENTAS, ORDENADAS POR TEMA
+27 HERRAMIENTAS, ORDENADAS POR TEMA
 
 SEO
 - Análisis SEO: Title, description, canonical, robots, hreflang
@@ -27,6 +27,7 @@ Desarrollo
 - Rellenar formularios: Rellenar un formulario con datos ficticios
 - Fuentes: Fuentes usadas, cargadas y sus archivos
 - Rendimiento percibido: LCP, CLS, INP y tiempos de carga de la página
+- dataLayer y etiquetas: Eventos, envíos a GA4, etiquetas y consentimiento
 
 Visual
 - Captura de pantalla: Página visible, zona o página entera

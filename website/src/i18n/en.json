@@ -1,8 +1,8 @@
 {
   "home": {
-    "title": "Panoplie: 26 tools for web developers, SEO and accessibility",
-    "description": "Free, open source browser extension with 26 tools: SEO, accessibility, performance, colors, fonts, forms, screenshots. No data collected.",
-    "heading": "26 tools to check a web page",
+    "title": "Panoplie: 27 tools for web developers, SEO and accessibility",
+    "description": "Free, open source browser extension with 27 tools: SEO, accessibility, performance, colors, fonts, forms, screenshots. No data collected.",
+    "heading": "27 tools to check a web page",
     "intro": "Panoplie is a browser extension. Open it next to a page to check its SEO, accessibility and performance, pick a color, measure, take a screenshot or fill a form."
   },
   "common": {
@@ -71,6 +71,7 @@
         "title": "What the extension reads",
         "content": [
           "When you open Panoplie on a page, it reads the content of that page to show its results: headings, images, links, forms, tags and headers. All of this happens in your browser. Nothing is sent to the author of Panoplie or to anyone else.",
+          "While it is open, the \"dataLayer and tags\" tool also reads the data that the page prepares for its analytics and advertising tools (its dataLayer), the addresses of its hits to Google Analytics and the consent choices given to Google. It shows them, and neither keeps nor sends them.",
           "Reading images and videos opened alone in a tab automatically is optional, and off by default."
         ]
       },

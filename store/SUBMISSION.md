@@ -35,7 +35,7 @@ What to paste in the forms of the Chrome Web Store, of Edge Add-ons and of Firef
 
 **scripting**
 
-> Runs the audits in the page of the current tab, when the user opens a tool. The scripts read the page, draw temporary marks over it, or insert a style sheet the user asked for, such as the WCAG text spacing. All the code is inside the package.
+> Runs the audits in the page of the current tab, when the user opens a tool. The scripts read the page, draw temporary marks over it, or insert a style sheet the user asked for, such as the WCAG text spacing. One script runs in the world of the page, for the "dataLayer and tags" tool: it reads the dataLayer, the ids of the Google tags and the consent choices, and changes nothing. All the code is inside the package.
 
 **storage**
 
@@ -114,6 +114,7 @@ The links to our websites carry a fixed tag (`utm_source=panoplie`) with nothing
 > Permissions:
 >
 > - activeTab, scripting: read, mark and capture the page of the current tab, once the user opens Panoplie on it.
+> - scripting with world "MAIN": one tool, "dataLayer and tags", reads the variables of the page (dataLayer, google_tag_manager, google_tag_data) every second while it is open. It only reads, and treats the answer as untrusted text. It needs Firefox 128 or later.
 > - storage: settings, favorites, profiles and picked colors.
 > - declarativeNetRequestWithHostAccess: two tools add session rules on the current tab. One blocks the scripts of the page with a Content-Security-Policy header, the other lets the page be shown in a frame 320 px wide.
 > - webRequest: the "HTTP headers" tool shows each step of a redirect. The listeners exist during the test alone, leave out the requests of the tabs, and keep only the events of the request sent by the extension itself.

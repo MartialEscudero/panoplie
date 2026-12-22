@@ -1,7 +1,7 @@
 export const texts = {
   en: {
     titles: [
-      '26 tools to check a web page',
+      '27 tools to check a web page',
       'Your SEO, checked at a glance',
       'See what to fix, right on the page',
       'Annotate and blur your screenshots',
@@ -42,7 +42,7 @@ export const texts = {
   },
   fr: {
     titles: [
-      '26 outils pour vérifier une page web',
+      '27 outils pour vérifier une page web',
       "Votre SEO, vérifié d'un coup d'œil",
       'Les points à corriger, montrés dans la page',
       'Annotez et floutez vos captures',
@@ -83,7 +83,7 @@ export const texts = {
   },
   es: {
     titles: [
-      '26 herramientas para revisar una página web',
+      '27 herramientas para revisar una página web',
       'Tu SEO, revisado de un vistazo',
       'Lo que hay que corregir, en la propia página',
       'Anota y desenfoca tus capturas',
@@ -124,7 +124,7 @@ export const texts = {
   },
   de: {
     titles: [
-      '26 Werkzeuge, um eine Webseite zu prüfen',
+      '27 Werkzeuge, um eine Webseite zu prüfen',
       'Dein SEO, auf einen Blick geprüft',
       'Direkt auf der Seite sehen, was zu tun ist',
       'Screenshots beschriften und unkenntlich machen',

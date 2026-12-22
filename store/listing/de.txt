@@ -1,6 +1,6 @@
 Panoplie vereint die Alltagswerkzeuge für Webentwickler, SEO-Fachleute und Barrierefreiheitsprüfer in einer einzigen Erweiterung. Öffne sie neben einer Seite und prüfe Metadaten, Struktur, Barrierefreiheit oder Leistung, ohne ein Dutzend Erweiterungen zu installieren.
 
-26 WERKZEUGE, NACH THEMA SORTIERT
+27 WERKZEUGE, NACH THEMA SORTIERT
 
 SEO
 - SEO-Analyse: Title, description, canonical, robots, hreflang
@@ -27,6 +27,7 @@ Entwicklung
 - Formulare ausfüllen: Ein Formular mit erfundenen Daten ausfüllen
 - Schriften: Verwendete und geladene Schriften und ihre Dateien
 - Wahrgenommene Leistung: LCP, CLS, INP und Ladezeiten der Seite
+- dataLayer und Tags: Ereignisse, GA4-Aufrufe, Tags und Einwilligung
 
 Visuell
 - Screenshot: Sichtbare Seite, Bereich oder ganze Seite

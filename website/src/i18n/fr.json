@@ -1,8 +1,8 @@
 {
   "home": {
-    "title": "Panoplie : 26 outils pour développeurs, SEO et accessibilité",
-    "description": "Extension de navigateur gratuite et open source, avec 26 outils : SEO, accessibilité, performance, couleurs, polices, formulaires, captures d'écran.",
-    "heading": "26 outils pour vérifier une page web",
+    "title": "Panoplie : 27 outils pour développeurs, SEO et accessibilité",
+    "description": "Extension de navigateur gratuite et open source, avec 27 outils : SEO, accessibilité, performance, couleurs, polices, formulaires, captures d'écran.",
+    "heading": "27 outils pour vérifier une page web",
     "intro": "Panoplie est une extension de navigateur. Ouvrez-la à côté d'une page pour vérifier son SEO, son accessibilité et sa performance, relever une couleur, mesurer, capturer ou remplir un formulaire."
   },
   "common": {
@@ -71,6 +71,7 @@
         "title": "Ce que l'extension lit",
         "content": [
           "Quand vous ouvrez Panoplie sur une page, elle lit son contenu pour afficher ses résultats : titres, images, liens, formulaires, balises et en-têtes. Tout se passe dans votre navigateur. Rien n'est envoyé à l'auteur de Panoplie ni à un tiers.",
+          "L'outil « dataLayer et balises » lit aussi, tant qu'il est ouvert, les données que la page prépare pour ses outils de mesure d'audience et de publicité (son dataLayer), les adresses de ses envois à Google Analytics et les choix de consentement transmis à Google. Il les affiche, sans les garder ni les envoyer.",
           "La lecture automatique des images et des vidéos ouvertes seules dans un onglet est facultative, et désactivée par défaut."
         ]
       },

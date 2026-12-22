@@ -1,8 +1,8 @@
 {
   "home": {
-    "title": "Panoplie: 26 Tools für Entwicklung, SEO und Barrierefreiheit",
-    "description": "Kostenlose Open-Source-Erweiterung für den Browser mit 26 Werkzeugen: SEO, Barrierefreiheit, Leistung, Farben, Schriften, Formulare, Screenshots.",
-    "heading": "26 Werkzeuge, um eine Webseite zu prüfen",
+    "title": "Panoplie: 27 Tools für Entwicklung, SEO und Barrierefreiheit",
+    "description": "Kostenlose Open-Source-Erweiterung für den Browser mit 27 Werkzeugen: SEO, Barrierefreiheit, Leistung, Farben, Schriften, Formulare, Screenshots.",
+    "heading": "27 Werkzeuge, um eine Webseite zu prüfen",
     "intro": "Panoplie ist eine Browsererweiterung. Öffne sie neben einer Seite, um SEO, Barrierefreiheit und Leistung zu prüfen, eine Farbe aufzunehmen, zu messen, einen Screenshot zu machen oder ein Formular auszufüllen."
   },
   "common": {
@@ -71,6 +71,7 @@
         "title": "Was die Erweiterung liest",
         "content": [
           "Wenn du Panoplie auf einer Seite öffnest, liest es deren Inhalt, um die Ergebnisse anzuzeigen: Überschriften, Bilder, Links, Formulare, Tags und Header. Alles geschieht in deinem Browser. Nichts wird an den Autor von Panoplie oder an Dritte gesendet.",
+          "Solange es geöffnet ist, liest das Werkzeug „dataLayer und Tags“ auch die Daten, die die Seite für ihre Analyse- und Werbetools vorbereitet (ihren dataLayer), die Adressen ihrer Aufrufe an Google Analytics und die an Google übermittelten Einwilligungen. Es zeigt sie an, ohne sie zu speichern oder zu senden.",
           "Das automatische Lesen von Bildern und Videos, die allein in einem Tab geöffnet sind, ist optional und standardmäßig ausgeschaltet."
         ]
       },

@@ -42,7 +42,7 @@ const styles = `
   .title { margin: 0; font-size: 50px; font-weight: 750; line-height: 1.1; letter-spacing: -.03em; white-space: nowrap; }
   .header--share .title { max-width: 880px; margin: 18px 0 20px; font-size: 76px; line-height: 1.05; text-wrap: balance; white-space: normal; }
   .tools { display: flex; justify-content: center; gap: 6px; margin-top: 6px; }
-  .tools--all { flex-wrap: wrap; gap: 8px; width: 830px; margin-top: 8px; }
+  .tools--all { flex-wrap: wrap; gap: 8px; width: 860px; margin-top: 8px; }
   .tool { display: flex; flex-direction: column; align-items: center; gap: 5px; min-width: 88px; color: #333945; font-size: 14px; font-weight: 600; white-space: nowrap; }
   .tool--current { color: var(--strong); font-weight: 800; }
   .icon { display: grid; place-items: center; width: 46px; height: 46px; border-radius: 13px; background: #fff; color: var(--strong); }
