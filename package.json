@@ -1,0 +1,57 @@
+{
+  "name": "panoplie",
+  "description": "Everyday tools for web developers, SEO specialists and accessibility auditors, in one browser extension.",
+  "version": "0.9.0",
+  "license": "MPL-2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=26"
+  },
+  "scripts": {
+    "dev": "wxt",
+    "dev:edge": "wxt -b edge",
+    "dev:firefox": "wxt -b firefox",
+    "build": "wxt build",
+    "build:edge": "wxt build -b edge",
+    "build:firefox": "wxt build -b firefox",
+    "zip": "wxt zip && wxt zip -b edge && wxt zip -b firefox",
+    "screenshots": "wxt build && node scripts/store-screenshots/make.mjs",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "lint:css": "stylelint \"**/*.scss\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "test": "vitest run",
+    "postinstall": "wxt prepare"
+  },
+  "dependencies": {
+    "@radix-ui/react-tooltip": "^1.5.1",
+    "driver.js": "^1.14.0",
+    "exifreader": "^4.58.0",
+    "lucide-react": "^1.94.0",
+    "pdfmake": "^0.3.16",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@wxt-dev/i18n": "^0.2.9",
+    "@wxt-dev/module-react": "^1.2.2",
+    "eslint": "^10.17.0",
+    "eslint-config-prettier": "^10.2.0",
+    "eslint-plugin-jsx-a11y-x": "^0.2.1",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "globals": "^17.15.0",
+    "postcss-scss": "^4.0.9",
+    "prettier": "^3.10.3",
+    "sass": "^1.109.0",
+    "stylelint": "^18.2.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^5.1.2",
+    "wxt": "^0.21.5"
+  }
+}

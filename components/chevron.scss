@@ -1,0 +1,14 @@
+.chevron {
+  display: flex;
+  flex-shrink: 0;
+  color: var(--color-muted);
+  transition: transform 0.15s ease;
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+.chevron--open {
+  transform: rotate(90deg);
+}

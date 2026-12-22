@@ -1,0 +1,75 @@
+// The .driver- classes come from Driver.js, which builds the popover.
+.tour {
+  min-width: 0;
+  width: 19rem;
+  max-width: calc(100vw - 1.5rem);
+  padding: 1rem;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+  color: var(--color-text);
+  font-family: inherit;
+  font-size: 0.875rem;
+  line-height: 1.45;
+
+  &:focus-visible {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: 0.125rem;
+  }
+}
+
+.driver-popover-title {
+  padding-right: 2rem;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+.driver-popover-description {
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.driver-popover-footer {
+  margin-top: 1rem;
+}
+
+.driver-popover-progress-text {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.driver-popover-navigation-btns {
+  gap: 0.5rem;
+}
+
+.driver-popover-next-btn {
+  width: fit-content;
+  min-height: 2.25rem;
+  font-size: 0.8125rem;
+}
+
+.driver-popover-close-btn {
+  top: 0.5rem;
+  right: 0.5rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  color: var(--color-muted);
+}
+
+.driver-popover-arrow-side-top {
+  border-top-color: var(--color-surface);
+}
+
+.driver-popover-arrow-side-right {
+  border-right-color: var(--color-surface);
+}
+
+.driver-popover-arrow-side-bottom {
+  border-bottom-color: var(--color-surface);
+}
+
+.driver-popover-arrow-side-left {
+  border-left-color: var(--color-surface);
+}

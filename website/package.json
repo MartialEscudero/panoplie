@@ -1,0 +1,17 @@
+{
+  "name": "panoplie-website",
+  "private": true,
+  "type": "module",
+  "license": "MPL-2.0",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "astro": "^7.5.3"
+  },
+  "overrides": {
+    "css-what": "^8.1.0"
+  }
+}

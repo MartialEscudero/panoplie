@@ -1,0 +1,242 @@
+{
+  "home": {
+    "title": "Panoplie: 26 tools for web developers, SEO and accessibility",
+    "description": "Free, open source browser extension with 26 tools: SEO, accessibility, performance, colors, fonts, forms, screenshots. No data collected.",
+    "heading": "26 tools to check a web page",
+    "intro": "Panoplie is a browser extension. Open it next to a page to check its SEO, accessibility and performance, pick a color, measure, take a screenshot or fill a form."
+  },
+  "common": {
+    "skip": "Skip to content",
+    "updated": "Updated on December 22, 2026"
+  },
+  "stores": {
+    "label": "Get the extension",
+    "add": "Add Panoplie to",
+    "soon": "soon",
+    "download": "Download from"
+  },
+  "images": {
+    "home": {
+      "alt": "Panoplie open in the side panel, with its favorite tools and the list of all tools.",
+      "caption": "All your tools in one place"
+    },
+    "page": {
+      "alt": "A web page whose headings are outlined by Panoplie, with the list of headings in the side panel.",
+      "caption": "What to fix, shown in the page"
+    },
+    "report": {
+      "alt": "The full report of Panoplie, with the number of problems and the list of points to check.",
+      "caption": "A report to export as PDF"
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "No data collected",
+      "text": "What the extension reads stays in your browser."
+    },
+    "openSource": {
+      "title": "Free and open source",
+      "text": "The code is public, under the Mozilla Public License 2.0."
+    }
+  },
+  "footer": {
+    "label": "Information",
+    "privacy": "Privacy",
+    "legal": "Legal notice",
+    "source": "Source code on",
+    "language": "Language:",
+    "credit": "panoplie.app by"
+  },
+  "choice": {
+    "stop": "Stop counting my visits",
+    "resume": "Count my visits again",
+    "counted": "Your visits to this site are counted.",
+    "stopped": "Your visits to this site are not counted on this browser.",
+    "blocked": "Your browser blocks the storage of this choice, so it cannot be saved.",
+    "noScript": "JavaScript is off in your browser: your visits are not counted."
+  },
+  "privacy": {
+    "title": "Privacy policy - Panoplie",
+    "description": "The Panoplie extension collects no data. This site counts its visits without cookies. What is read, kept and sent, in plain words.",
+    "heading": "Privacy policy",
+    "summary": "The Panoplie extension collects no data: what it reads in a page stays in your browser. This site counts its visits, without cookies.",
+    "sections": [
+      {
+        "title": "Who is responsible",
+        "content": [
+          "Martial Escudero, the author of Panoplie, is responsible for the data described on this page, under the General Data Protection Regulation of the European Union (GDPR)."
+        ]
+      },
+      {
+        "title": "What the extension reads",
+        "content": [
+          "When you open Panoplie on a page, it reads the content of that page to show its results: headings, images, links, forms, tags and headers. All of this happens in your browser. Nothing is sent to the author of Panoplie or to anyone else.",
+          "Reading images and videos opened alone in a tab automatically is optional, and off by default."
+        ]
+      },
+      {
+        "title": "What the extension keeps",
+        "content": [
+          "Panoplie keeps:",
+          [
+            "Your settings: language, theme, favorites, profiles and export options.",
+            "The last colors taken with the color picker."
+          ],
+          "These settings are stored in your browser, which may sync some of them between your devices if you are signed in to it. To erase them, use the reset button in the settings, or uninstall the extension.",
+          "Screenshots are never stored: they are gone once you close the editor. A full report is kept only until it is displayed."
+        ]
+      },
+      {
+        "title": "The requests of the extension",
+        "content": [
+          "Some tools send requests to do their job, for example to test links or to read a robots.txt file. They only go to the site you inspect, its resources and the addresses it links to. Those that test links are sent without your cookies."
+        ]
+      },
+      {
+        "title": "The access of the extension",
+        "content": [
+          "Access to other sites is never granted at install. A tool asks for it when it needs it, and gives it back when it is done. There is one exception: two options for images and videos opened alone in a tab, reading their information automatically and the edit button. The access is kept as long as one of them is on."
+        ]
+      },
+      {
+        "title": "The statistics of this site",
+        "content": [
+          "This site counts its visits with Umami, an open source tool installed on a server of the author. It sets no cookie and does not follow you from one site to another.",
+          "For each visit, Umami records:",
+          [
+            "The page viewed, its title, and the site you come from.",
+            "Your browser, your operating system, your type of device, your language and your screen size.",
+            "An approximate location: country, region and city."
+          ],
+          "Your IP address is used to estimate this location and to tell visits apart, and is not stored.",
+          "Purpose: to know how many people visit the site, where they come from and what they read. Legal basis: the legitimate interest of the author in measuring and improving the site (article 6.1.f of the GDPR).",
+          "These figures are kept for 25 months, then erased. They are not sold, shared, or combined with other data.",
+          "The links of the extension to this site carry a fixed tag, which only says that the visit comes from Panoplie. It is removed from the address once the page has loaded.",
+          "You can object to this counting at any time, on this browser:"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "What this site keeps in your browser",
+        "content": [
+          "Two choices are kept in your browser, only if you make them. They are never sent, and you can erase them with the data of the site in your browser:",
+          ["The language you pick in the language menu.", "Your refusal to be counted."]
+        ]
+      },
+      {
+        "title": "Who receives the data",
+        "content": [
+          "The statistics are stored in France, in Gravelines, by the host OVH.",
+          "The site is hosted by GitHub Pages, in the United States. GitHub records the IP address of visitors to keep its service secure. This transfer is covered by the EU-U.S. Data Privacy Framework, which GitHub has joined.",
+          "If you write to us, your message and your address are only used to answer you, and are erased at most three years after the last exchange."
+        ],
+        "links": [
+          {
+            "text": "Read the privacy statement of GitHub",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Your rights",
+        "content": [
+          "You can ask to access your data, to correct or erase it, to restrict its use, or object to it. Write to us: you will get an answer within one month.",
+          "The statistics carry neither your name nor your IP address, so we may be unable to find your own visits among them.",
+          "No decision is made automatically from this data, and you can use the site without being counted.",
+          "You can also file a complaint with the CNIL, the French authority, or with the authority of your country."
+        ],
+        "links": [
+          {
+            "text": "File a complaint with the CNIL (in French)",
+            "to": "cnil"
+          },
+          {
+            "text": "Find the authority of your country",
+            "to": "authorities"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "content": ["A question, or a request about your data?"],
+        "links": [
+          {
+            "text": "Write to contact@panoplie.app",
+            "to": "email"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Legal notice - Panoplie",
+    "description": "Publisher, host and license of the panoplie.app website and of the Panoplie browser extension.",
+    "heading": "Legal notice",
+    "summary": "Who publishes and hosts panoplie.app.",
+    "sections": [
+      {
+        "title": "Publisher",
+        "content": [
+          "The site is published by Martial Escudero, who is also the publication director. Panoplie is a personal project, free of charge."
+        ],
+        "links": [
+          {
+            "text": "Write to contact@panoplie.app",
+            "to": "email"
+          }
+        ]
+      },
+      {
+        "title": "Design and development",
+        "content": ["Panoplie and this site were designed and developed by Martial Escudero."],
+        "links": [
+          {
+            "text": "Visit the website of Martial Escudero",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Host",
+        "content": [
+          "Site: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States.",
+          "Statistics: OVH SAS, 2 rue Kellermann, 59100 Roubaix, France."
+        ]
+      },
+      {
+        "title": "Open source license",
+        "content": [
+          "Panoplie and this site are free software, under the Mozilla Public License 2.0. Anyone can read, use, change and share their code, as long as the modified files stay under the same license."
+        ],
+        "links": [
+          {
+            "text": "Read the Mozilla Public License 2.0",
+            "to": "license"
+          },
+          {
+            "text": "See the source code on GitHub",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Personal data",
+        "content": [
+          "The privacy policy explains which data is processed, why, and what your rights are."
+        ],
+        "links": [
+          {
+            "text": "Read the privacy policy",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Trademarks",
+        "content": [
+          "Chrome, Firefox and Edge are trademarks of their owners, who have no connection with Panoplie."
+        ]
+      }
+    ]
+  }
+}

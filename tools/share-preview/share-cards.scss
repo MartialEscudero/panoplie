@@ -1,0 +1,50 @@
+.share-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.share-cards__item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  min-width: 0;
+}
+
+.share-cards__header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.share-cards__name {
+  margin: 0;
+  font-size: 0.8125rem;
+  font-weight: 600;
+}
+
+.share-cards__format,
+.share-cards__note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.share-cards__surface {
+  overflow: hidden;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+}
+
+@media print, (width >= 48rem) {
+  .share-cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+  }
+
+  .share-cards__item {
+    break-inside: avoid;
+  }
+}

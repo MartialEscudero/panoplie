@@ -1,0 +1,17 @@
+.settings-transfer {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.settings-transfer__help {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.settings-transfer__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}

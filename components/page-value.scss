@@ -1,0 +1,27 @@
+.page-value {
+  display: block;
+  margin: 0;
+  padding: 0.625rem 0.75rem;
+  border-radius: 0.5rem;
+  background: var(--color-accent-surface);
+  color: var(--color-text);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.4;
+  overflow-wrap: anywhere;
+  white-space: pre-line;
+}
+
+.page-value--absent {
+  padding: 0.5rem 0.75rem;
+  border: 0.0625rem dashed var(--color-control);
+  background: transparent;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+// On a selected row, which already has the accent background.
+.page-value--selected {
+  background: var(--color-surface);
+}

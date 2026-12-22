@@ -1,0 +1,70 @@
+---
+import { textLinks } from '../config';
+import { pagePath, type Locale, type PageName } from '../i18n';
+import AnalyticsChoice from './AnalyticsChoice.astro';
+import Brand from './Brand.astro';
+
+interface Props {
+  locale: Locale;
+  page: Exclude<PageName, 'home'>;
+}
+
+interface Section {
+  title: string;
+  content: (string | string[])[];
+  analyticsChoice?: boolean;
+  links?: { text: string; to: string }[];
+}
+
+const { locale, page } = Astro.props;
+const { texts } = locale;
+const { heading, summary } = texts[page];
+const sections: Section[] = texts[page].sections;
+
+function linkUrl(name: string): string {
+  const url = name === 'privacy' ? pagePath(locale, 'privacy') : textLinks[name];
+  if (!url) {
+    throw new Error(`No address for the link "${name}".`);
+  }
+  return url;
+}
+---
+
+<header class="text-page-header">
+  <Brand href={pagePath(locale, 'home')} />
+</header>
+<main class="text-page" id="content" tabindex="-1">
+  <h1 class="text-page__title">{heading}</h1>
+  <p class="text-page__summary">{summary}</p>
+  {
+    sections.map((section) => (
+      <section class="text-page__section">
+        <h2 class="text-page__heading">{section.title}</h2>
+        {section.content.map((block) =>
+          typeof block === 'string' ? (
+            <p class="text-page__text">{block}</p>
+          ) : (
+            <ul class="text-page__list">
+              {block.map((item) => (
+                <li class="text-page__item">{item}</li>
+              ))}
+            </ul>
+          ),
+        )}
+        {section.analyticsChoice && <AnalyticsChoice texts={texts} />}
+        {section.links && (
+          <ul class="text-page__links" role="list">
+            {section.links.map((link) => (
+              <li>
+                <a class="link" href={linkUrl(link.to)}>
+                  {link.text}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )}
+      </section>
+    ))
+  }
+  <p class="text-page__date">{texts.common.updated}</p>
+</main>

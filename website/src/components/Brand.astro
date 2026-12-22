@@ -1,0 +1,12 @@
+---
+interface Props {
+  href?: string;
+}
+
+const { href } = Astro.props;
+const Tag = href ? 'a' : 'p';
+---
+
+<Tag class="brand" href={href}>
+  <img class="brand__logo" src="/logos/panoplie.svg" width="212" height="48" alt="Panoplie" />
+</Tag>

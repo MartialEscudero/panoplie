@@ -1,0 +1,59 @@
+Panoplie gathers the everyday tools of web developers, SEO specialists and accessibility auditors in one extension. Open it next to a page to check its metadata, its structure, its accessibility or its performance, without a dozen separate extensions.
+
+26 TOOLS, SORTED BY SUBJECT
+
+SEO
+- SEO analysis: Title, description, canonical, robots, hreflang
+- Structured data: JSON-LD blocks of the page, as a tree or raw
+- Share preview: How a link looks on Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack and Discord
+- Broken links: Links that fail, redirect or point to a missing anchor
+- robots.txt and sitemap: Robots access to the page and site maps
+- HTTP headers: Status, redirects, cache and security of the page
+
+Accessibility
+- Heading map: The h1 to h6 outline of the page
+- Images without alt: Text alternatives of images, SVG and image map areas
+- Landmarks map: ARIA regions: header, navigation, main content...
+- Contrast: Contrast ratio of the texts and a color comparator
+- Tab order: Keyboard focus path
+- Target size: Links and buttons under 24 × 24 px
+- Forms: Labels, autocomplete and field groups
+- Text spacing: Apply the WCAG text spacing and see what breaks
+- Reflow at 320 px: Show the page 320 px wide and find horizontal scrolling
+- Vision simulator: Color blindness, achromatopsia and blurred vision
+
+Development
+- Disable JS and CSS: View the page without scripts or styles
+- Form filler: Fill a form with made-up data
+- Fonts: Fonts used, loaded and their files
+- Perceived performance: LCP, CLS, INP and page load times
+
+Visual
+- Screenshot: Visible page, area or full page
+- Image editor: Crop, annotate or blur an image from your computer or the web
+- Color picker: Pick a color on the page
+- Ruler and grid: Measure the space between blocks and show a column grid
+- Editable page: Correct texts right in the page
+- Image and video info: See the size, dimensions and metadata of a media file opened alone
+
+ONE REPORT FOR THE WHOLE PAGE
+
+Choose the audits you need, run them together, then export the result as Markdown or PDF.
+
+MADE TO FIT THE WAY YOU WORK
+
+- In the side panel or in a popup, in light or dark mode
+- Favorites and profiles keep the tools you use most within reach
+- Designed for the keyboard and for screen readers
+- In English, French, Spanish and German
+
+YOUR DATA STAYS IN YOUR BROWSER
+
+- No account, no analytics, no tracking, no ads
+- Panoplie reads a page only when you open it there. Reading images and videos automatically is optional, and off by default
+- Access to other sites is optional, and asked only when a tool needs it
+- Some tools send requests to do their job, for example to test links. They only go to the site you inspect, its resources and the addresses it links to
+
+FREE AND OPEN SOURCE
+
+Panoplie is released under the Mozilla Public License 2.0. Read the code, report a problem or suggest a tool: https://github.com/MartialEscudero/panoplie

@@ -1,0 +1,37 @@
+.support-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+  padding: 0.875rem;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.support-card__title {
+  margin: 0;
+  padding-right: 2.25rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+.support-card__text {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.support-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.support-card__close {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}

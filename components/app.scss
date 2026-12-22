@@ -1,0 +1,43 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+.app--popup {
+  // A popup is as high as its content: without a minimum, a short screen would leave no room for the menu.
+  --menu-min-height: 22rem;
+
+  width: 25rem;
+  // Firefox draws its scrollbar inside the popup width: the content must shrink to make room for it.
+  max-width: 100%;
+}
+
+.app--sidepanel {
+  min-width: 20rem;
+  min-height: 100vh;
+}
+
+.app__status {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  margin: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.app__status--error {
+  position: static;
+  width: auto;
+  height: auto;
+  margin: 0 1rem 1rem;
+  padding: 0.75rem;
+  overflow: visible;
+  clip-path: none;
+  border: 0.0625rem solid var(--color-error);
+  border-radius: 0.625rem;
+  color: var(--color-error);
+  white-space: normal;
+}

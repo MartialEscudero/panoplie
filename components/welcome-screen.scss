@@ -1,0 +1,63 @@
+.welcome-screen {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 2.25rem;
+  padding: 2rem 1rem 1.5rem;
+  background: radial-gradient(
+    ellipse 120% 18rem at 50% 0,
+    var(--color-accent-surface),
+    transparent
+  );
+}
+
+.welcome-screen__hero {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.625rem;
+  text-align: center;
+}
+
+.welcome-screen__title {
+  margin: 0.75rem 0 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+.welcome-screen__intro {
+  max-width: 20rem;
+  margin: 0;
+  color: var(--color-muted);
+  line-height: 1.5;
+}
+
+.welcome-screen__section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  text-align: center;
+}
+
+.welcome-screen__question {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.welcome-screen__help {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.welcome-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0 1rem 1.5rem;
+}

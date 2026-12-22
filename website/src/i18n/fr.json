@@ -1,0 +1,242 @@
+{
+  "home": {
+    "title": "Panoplie : 26 outils pour développeurs, SEO et accessibilité",
+    "description": "Extension de navigateur gratuite et open source, avec 26 outils : SEO, accessibilité, performance, couleurs, polices, formulaires, captures d'écran.",
+    "heading": "26 outils pour vérifier une page web",
+    "intro": "Panoplie est une extension de navigateur. Ouvrez-la à côté d'une page pour vérifier son SEO, son accessibilité et sa performance, relever une couleur, mesurer, capturer ou remplir un formulaire."
+  },
+  "common": {
+    "skip": "Aller au contenu",
+    "updated": "Mise à jour le 22 décembre 2026"
+  },
+  "stores": {
+    "label": "Installer l'extension",
+    "add": "Ajouter Panoplie à",
+    "soon": "bientôt",
+    "download": "Télécharger sur"
+  },
+  "images": {
+    "home": {
+      "alt": "Panoplie ouvert dans le panneau latéral, avec les outils favoris et la liste de tous les outils.",
+      "caption": "Tous vos outils au même endroit"
+    },
+    "page": {
+      "alt": "Une page web dont les titres sont encadrés par Panoplie, avec la liste des titres dans le panneau latéral.",
+      "caption": "Les points à corriger, montrés dans la page"
+    },
+    "report": {
+      "alt": "Le rapport complet de Panoplie, avec le nombre de problèmes et la liste des points à vérifier.",
+      "caption": "Un rapport à exporter en PDF"
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "Aucune donnée collectée",
+      "text": "Ce que l'extension lit reste dans votre navigateur."
+    },
+    "openSource": {
+      "title": "Gratuite et open source",
+      "text": "Le code est public, sous licence Mozilla Public License 2.0."
+    }
+  },
+  "footer": {
+    "label": "Informations",
+    "privacy": "Confidentialité",
+    "legal": "Mentions légales",
+    "source": "Code source sur",
+    "language": "Langue :",
+    "credit": "panoplie.app par"
+  },
+  "choice": {
+    "stop": "Ne plus compter mes visites",
+    "resume": "Compter à nouveau mes visites",
+    "counted": "Vos visites sur ce site sont comptées.",
+    "stopped": "Vos visites sur ce site ne sont pas comptées sur ce navigateur.",
+    "blocked": "Votre navigateur bloque l'enregistrement de ce choix : il ne peut pas être gardé.",
+    "noScript": "JavaScript est désactivé dans votre navigateur : vos visites ne sont pas comptées."
+  },
+  "privacy": {
+    "title": "Politique de confidentialité - Panoplie",
+    "description": "L'extension Panoplie ne collecte aucune donnée. Ce site compte ses visites sans cookie. Ce qui est lu, gardé et envoyé, expliqué simplement.",
+    "heading": "Politique de confidentialité",
+    "summary": "L'extension Panoplie ne collecte aucune donnée : ce qu'elle lit dans une page reste dans votre navigateur. Ce site compte ses visites, sans cookie.",
+    "sections": [
+      {
+        "title": "Le responsable de vos données",
+        "content": [
+          "Martial Escudero, l'auteur de Panoplie, est responsable du traitement des données décrites sur cette page, au sens du règlement général sur la protection des données de l'Union européenne (RGPD)."
+        ]
+      },
+      {
+        "title": "Ce que l'extension lit",
+        "content": [
+          "Quand vous ouvrez Panoplie sur une page, elle lit son contenu pour afficher ses résultats : titres, images, liens, formulaires, balises et en-têtes. Tout se passe dans votre navigateur. Rien n'est envoyé à l'auteur de Panoplie ni à un tiers.",
+          "La lecture automatique des images et des vidéos ouvertes seules dans un onglet est facultative, et désactivée par défaut."
+        ]
+      },
+      {
+        "title": "Ce que l'extension garde",
+        "content": [
+          "Panoplie garde :",
+          [
+            "Vos réglages : langue, thème, favoris, profils et options d'export.",
+            "Les dernières couleurs relevées avec la pipette."
+          ],
+          "Ces réglages sont enregistrés dans votre navigateur, qui peut en synchroniser une partie entre vos appareils si vous y êtes connecté. Pour les effacer, utilisez le bouton de réinitialisation des paramètres, ou désinstallez l'extension.",
+          "Les captures d'écran ne sont jamais enregistrées : elles disparaissent quand vous fermez l'éditeur. Un rapport complet est gardé seulement le temps d'être affiché."
+        ]
+      },
+      {
+        "title": "Les requêtes de l'extension",
+        "content": [
+          "Certains outils envoient des requêtes pour fonctionner, par exemple pour tester des liens ou lire un fichier robots.txt. Elles vont seulement vers le site que vous inspectez, ses ressources et les adresses vers lesquelles il pointe. Celles qui testent les liens partent sans vos cookies."
+        ]
+      },
+      {
+        "title": "Les accès de l'extension",
+        "content": [
+          "L'accès à d'autres sites n'est jamais accordé à l'installation. Un outil le demande quand il en a besoin, et le rend quand il a terminé. Il y a une exception : deux options pour les images et les vidéos ouvertes seules dans un onglet, la lecture automatique de leurs informations et le bouton de retouche. L'accès est gardé tant que l'une des deux est activée."
+        ]
+      },
+      {
+        "title": "Les statistiques de ce site",
+        "content": [
+          "Ce site compte ses visites avec Umami, un outil open source installé sur un serveur de l'auteur. Il ne dépose aucun cookie et ne vous suit pas d'un site à l'autre.",
+          "Pour chaque visite, Umami enregistre :",
+          [
+            "La page vue, son titre et le site d'où vous venez.",
+            "Votre navigateur, votre système, votre type d'appareil, votre langue et la taille de votre écran.",
+            "Une localisation approximative : pays, région et ville."
+          ],
+          "Votre adresse IP sert à estimer cette localisation et à distinguer les visites. Elle n'est pas enregistrée.",
+          "Finalité : savoir combien de personnes visitent le site, d'où elles viennent et ce qu'elles lisent. Base légale : l'intérêt légitime de l'auteur à mesurer la fréquentation du site et à l'améliorer (article 6.1.f du RGPD).",
+          "Ces chiffres sont gardés 25 mois, puis effacés. Ils ne sont ni vendus, ni partagés, ni croisés avec d'autres données.",
+          "Les liens de l'extension vers ce site portent une étiquette fixe, qui indique seulement que la visite vient de Panoplie. Elle est retirée de l'adresse une fois la page chargée.",
+          "Vous pouvez vous opposer à ce comptage à tout moment, sur ce navigateur :"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "Ce que ce site garde dans votre navigateur",
+        "content": [
+          "Deux choix sont gardés dans votre navigateur, seulement si vous les faites. Ils ne sont jamais envoyés, et vous pouvez les effacer avec les données du site dans votre navigateur :",
+          ["La langue choisie dans le menu des langues.", "Votre refus d'être compté."]
+        ]
+      },
+      {
+        "title": "Qui reçoit les données",
+        "content": [
+          "Les statistiques sont stockées en France, à Gravelines, chez l'hébergeur OVH.",
+          "Le site est hébergé par GitHub Pages, aux États-Unis. GitHub enregistre l'adresse IP des visiteurs pour assurer la sécurité de son service. Ce transfert est couvert par le cadre de protection des données UE-États-Unis, auquel GitHub adhère.",
+          "Si vous nous écrivez, votre message et votre adresse servent seulement à vous répondre. Ils sont effacés au plus tard trois ans après le dernier échange."
+        ],
+        "links": [
+          {
+            "text": "Lire la politique de confidentialité de GitHub (en anglais)",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Vos droits",
+        "content": [
+          "Vous pouvez demander à accéder à vos données, à les corriger, à les effacer, à en limiter l'usage, ou vous y opposer. Écrivez-nous : vous aurez une réponse sous un mois.",
+          "Les statistiques ne contiennent ni votre nom ni votre adresse IP : il est donc possible que nous ne puissions pas y retrouver vos visites.",
+          "Aucune décision n'est prise automatiquement à partir de ces données, et vous pouvez utiliser le site sans être compté.",
+          "Vous pouvez aussi déposer une réclamation auprès de la CNIL, ou de l'autorité de votre pays."
+        ],
+        "links": [
+          {
+            "text": "Déposer une réclamation auprès de la CNIL",
+            "to": "cnil"
+          },
+          {
+            "text": "Trouver l'autorité de votre pays (en anglais)",
+            "to": "authorities"
+          }
+        ]
+      },
+      {
+        "title": "Contact",
+        "content": ["Une question, ou une demande sur vos données ?"],
+        "links": [
+          {
+            "text": "Écrire à contact@panoplie.app",
+            "to": "email"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Mentions légales - Panoplie",
+    "description": "Éditeur, hébergeur et licence du site panoplie.app et de l'extension de navigateur Panoplie.",
+    "heading": "Mentions légales",
+    "summary": "Qui publie et héberge panoplie.app.",
+    "sections": [
+      {
+        "title": "Éditeur",
+        "content": [
+          "Le site est édité par Martial Escudero, également directeur de la publication. Panoplie est un projet personnel et gratuit."
+        ],
+        "links": [
+          {
+            "text": "Écrire à contact@panoplie.app",
+            "to": "email"
+          }
+        ]
+      },
+      {
+        "title": "Conception et développement",
+        "content": ["Panoplie et ce site ont été conçus et développés par Martial Escudero."],
+        "links": [
+          {
+            "text": "Visiter le site de Martial Escudero",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Hébergeur",
+        "content": [
+          "Site : GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.",
+          "Statistiques : OVH SAS, 2 rue Kellermann, 59100 Roubaix, France."
+        ]
+      },
+      {
+        "title": "Licence open source",
+        "content": [
+          "Panoplie et ce site sont des logiciels libres, sous licence Mozilla Public License 2.0. Tout le monde peut lire, utiliser, modifier et partager leur code, à condition de garder la même licence pour les fichiers modifiés."
+        ],
+        "links": [
+          {
+            "text": "Lire la licence Mozilla Public License 2.0",
+            "to": "license"
+          },
+          {
+            "text": "Voir le code source sur GitHub",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Données personnelles",
+        "content": [
+          "La politique de confidentialité explique quelles données sont traitées, pourquoi, et quels sont vos droits."
+        ],
+        "links": [
+          {
+            "text": "Lire la politique de confidentialité",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Marques",
+        "content": [
+          "Chrome, Firefox et Edge sont des marques de leurs propriétaires, qui n'ont aucun lien avec Panoplie."
+        ]
+      }
+    ]
+  }
+}

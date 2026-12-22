@@ -1,0 +1,59 @@
+Panoplie reúne en una sola extensión las herramientas diarias de desarrolladores web, especialistas SEO y auditores de accesibilidad. Ábrela junto a una página para comprobar sus metadatos, su estructura, su accesibilidad o su rendimiento, sin instalar una docena de extensiones.
+
+26 HERRAMIENTAS, ORDENADAS POR TEMA
+
+SEO
+- Análisis SEO: Title, description, canonical, robots, hreflang
+- Datos estructurados: Bloques JSON-LD de la página, en árbol o en bruto
+- Vista previa al compartir: Aspecto de un enlace en Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack y Discord
+- Enlaces rotos: Enlaces con error, redirigidos o que apuntan a un ancla inexistente
+- robots.txt y sitemap: Acceso de los robots a la página y mapas del sitio
+- Cabeceras HTTP: Estado, redirecciones, caché y seguridad de la página
+
+Accesibilidad
+- Mapa de encabezados: Jerarquía h1 a h6 de la página
+- Imágenes sin alt: Alternativas textuales de imágenes, SVG y zonas de mapas de imagen
+- Mapa de regiones: Regiones ARIA: cabecera, navegación, contenido principal...
+- Contraste: Relación de contraste de los textos y comparador de colores
+- Orden de tabulación: Recorrido del foco del teclado
+- Tamaño de los objetivos: Enlaces y botones de menos de 24 × 24 px
+- Formularios: Etiquetas, autocomplete y grupos de campos
+- Espaciado del texto: Aplicar el espaciado de texto WCAG y ver qué se rompe
+- Reflow a 320 px: Mostrar la página con 320 px de ancho y detectar el desplazamiento horizontal
+- Simulación de la visión: Daltonismos, acromatopsia y visión borrosa
+
+Desarrollo
+- Desactivar JS y CSS: Ver la página sin scripts o sin estilos
+- Rellenar formularios: Rellenar un formulario con datos ficticios
+- Fuentes: Fuentes usadas, cargadas y sus archivos
+- Rendimiento percibido: LCP, CLS, INP y tiempos de carga de la página
+
+Visual
+- Captura de pantalla: Página visible, zona o página entera
+- Retoque de imagen: Recortar, anotar o desenfocar una imagen de tu ordenador o de la web
+- Cuentagotas: Tomar un color de la página
+- Regla y cuadrícula: Medir el espacio entre bloques y mostrar una cuadrícula de columnas
+- Página editable: Corregir los textos directamente en la página
+- Información de imagen y vídeo: Ver el peso, las dimensiones y los metadatos de un archivo multimedia abierto solo
+
+UN INFORME PARA TODA LA PÁGINA
+
+Elige las auditorías que necesitas, ejecútalas a la vez y exporta el resultado en Markdown o en PDF.
+
+SE ADAPTA A TU FORMA DE TRABAJAR
+
+- En el panel lateral o en una ventana emergente, en modo claro u oscuro
+- Favoritos y perfiles para tener a mano las herramientas que más usas
+- Pensada para el teclado y los lectores de pantalla
+- En español, inglés, francés y alemán
+
+TUS DATOS SE QUEDAN EN TU NAVEGADOR
+
+- Sin cuenta, sin analíticas, sin rastreo, sin publicidad
+- Panoplie solo lee una página cuando la abres en ella. La lectura automática de imágenes y vídeos es opcional y está desactivada por defecto
+- El acceso a otros sitios es opcional, y solo se pide cuando una herramienta lo necesita
+- Algunas herramientas envían peticiones para funcionar, por ejemplo para probar los enlaces. Solo van al sitio que inspeccionas, a sus recursos y a las direcciones a las que enlaza
+
+GRATUITA Y DE CÓDIGO ABIERTO
+
+Panoplie se publica con la licencia Mozilla Public License 2.0. Para leer el código, informar de un problema o proponer una herramienta: https://github.com/MartialEscudero/panoplie

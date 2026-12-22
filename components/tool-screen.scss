@@ -1,0 +1,36 @@
+.tool-screen {
+  display: flex;
+  flex-grow: 1;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1rem;
+}
+
+.tool-screen__intro {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.tool-screen__description {
+  flex-grow: 1;
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.tool-screen__more {
+  overflow: hidden;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.tool-screen__soon {
+  margin: 0;
+  padding: 1rem;
+  border: 0.0625rem dashed var(--color-control);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+}

@@ -1,0 +1,30 @@
+{
+  "app": "panoplie",
+  "version": 1,
+  "settings": {
+    "displayMode": "sidepanel",
+    "theme": "light",
+    "palette": "atelier",
+    "language": "system",
+    "mapProvider": "openStreetMap",
+    "favorites": [],
+    "profiles": [],
+    "supportCardHidden": false,
+    "highlightColor": "#dc2626",
+    "tabOrderDisplay": {
+      "dots": true,
+      "path": true,
+      "boxes": true
+    },
+    "grid": {
+      "columns": 12,
+      "gutter": 24,
+      "margin": 24,
+      "maxWidth": 1200
+    },
+    "captureExport": {
+      "format": "png",
+      "quality": 85
+    }
+  }
+}

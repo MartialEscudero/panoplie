@@ -1,0 +1,71 @@
+.vision-simulator {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.vision-simulator__group {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+}
+
+.vision-simulator__legend {
+  float: left;
+  width: 100%;
+  padding: 0.75rem 0.75rem 0.5rem;
+  box-sizing: border-box;
+  color: var(--color-text);
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.vision-simulator__option {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.125rem 0.625rem;
+  padding: 0.625rem 0.75rem;
+  border-top: 0.0625rem solid var(--color-border);
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-hover);
+  }
+
+  &:focus-within {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: -0.125rem;
+  }
+}
+
+.vision-simulator__option--active {
+  background: var(--color-accent-surface);
+}
+
+.vision-simulator__input {
+  grid-row: span 2;
+  margin: 0.1875rem 0 0;
+  accent-color: var(--color-accent);
+}
+
+.vision-simulator__name {
+  font-weight: 500;
+}
+
+.vision-simulator__hint {
+  grid-column: 2;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.vision-simulator__footnote {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}

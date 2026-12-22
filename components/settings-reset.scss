@@ -1,0 +1,16 @@
+.settings-reset {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.settings-reset__help {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.settings-reset__button {
+  border-color: var(--color-error);
+  color: var(--color-error);
+}

@@ -1,0 +1,12 @@
+.status-text {
+  margin: 0;
+  font-size: 0.8125rem;
+
+  &:empty {
+    display: none;
+  }
+}
+
+.status-text--error {
+  color: var(--color-error);
+}

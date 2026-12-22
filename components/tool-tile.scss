@@ -1,0 +1,44 @@
+.tool-tile {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+}
+
+.tool-tile--small {
+  width: 2rem;
+  height: 2rem;
+  border-radius: 0.5rem;
+}
+
+.tool-tile--medium {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.75rem;
+}
+
+.tool-tile--large {
+  width: 3.75rem;
+  height: 3.75rem;
+  border-radius: 1rem;
+}
+
+.tool-tile--seo {
+  background: var(--tone-seo-surface);
+  color: var(--tone-seo);
+}
+
+.tool-tile--accessibility {
+  background: var(--tone-accessibility-surface);
+  color: var(--tone-accessibility);
+}
+
+.tool-tile--development {
+  background: var(--tone-development-surface);
+  color: var(--tone-development);
+}
+
+.tool-tile--visual {
+  background: var(--tone-visual-surface);
+  color: var(--tone-visual);
+}

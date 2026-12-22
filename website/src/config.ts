@@ -1,0 +1,38 @@
+export const repositoryUrl = 'https://github.com/MartialEscudero/panoplie';
+export const releasesUrl = `${repositoryUrl}/releases`;
+export const issuesUrl = `${repositoryUrl}/issues`;
+export const authorUrl = 'https://martialescudero.com/';
+export const authorFromLegalUrl = `${authorUrl}?utm_source=panoplie&utm_medium=website&utm_campaign=legal`;
+export const authorFromFooterUrl = `${authorUrl}?utm_source=panoplie&utm_medium=website&utm_campaign=footer`;
+export const licenseUrl = 'https://www.mozilla.org/MPL/2.0/';
+
+export const textLinks: Record<string, string> = {
+  email: 'mailto:contact@panoplie.app',
+  author: authorFromLegalUrl,
+  license: licenseUrl,
+  source: repositoryUrl,
+  githubPrivacy:
+    'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
+  cnil: 'https://www.cnil.fr/fr/plaintes',
+  authorities: 'https://www.edpb.europa.eu/about-edpb/about-edpb/members_en',
+};
+
+export interface Store {
+  name: string;
+  logo: string;
+  url: string | null;
+}
+
+// A store without an address is shown as "soon", with no link.
+export const stores: Store[] = [
+  { name: 'Chrome', logo: '/logos/chrome.svg', url: null },
+  { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
+  { name: 'Edge', logo: '/logos/edge.svg', url: null },
+];
+
+export const analytics = {
+  script: 'https://stats.lab.martialescudero.com/script.js',
+  websiteId: 'bef4648e-a69a-428e-a0e8-3e3d563de49e',
+  domains: 'panoplie.app,www.panoplie.app',
+  beforeSend: 'panoplieBeforeSend',
+};

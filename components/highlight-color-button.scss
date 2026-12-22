@@ -1,0 +1,61 @@
+.highlight-color-button {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+  padding: 0.75rem;
+  box-sizing: border-box;
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-weight: 500;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-hover);
+  }
+
+  &:focus-visible {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: -0.125rem;
+  }
+}
+
+.highlight-color-button__swatch {
+  width: 1rem;
+  height: 1rem;
+  box-sizing: border-box;
+  border: 0.0625rem solid var(--color-control);
+  border-radius: 50%;
+}
+
+.highlight-color-button__dialog {
+  max-width: min(24rem, calc(100% - 2rem));
+  padding: 1.25rem;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  color: var(--color-text);
+  box-shadow: 0 0.75rem 2rem rgb(0 0 0 / 30%);
+
+  &::backdrop {
+    background: rgb(23 26 33 / 60%);
+  }
+}
+
+.highlight-color-button__content {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.highlight-color-button__title {
+  margin: 0;
+  font-size: 1.0625rem;
+}
+
+.highlight-color-button__close {
+  align-self: flex-end;
+}

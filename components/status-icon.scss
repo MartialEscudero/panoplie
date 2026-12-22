@@ -1,0 +1,22 @@
+.status-icon {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  height: 1lh;
+}
+
+.status-icon--fail {
+  color: var(--color-error);
+}
+
+.status-icon--warn {
+  color: var(--color-warning);
+}
+
+.status-icon--pass {
+  color: var(--color-success);
+}
+
+.status-icon--neutral {
+  color: var(--color-muted);
+}

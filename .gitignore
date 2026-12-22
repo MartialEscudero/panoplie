@@ -1,0 +1,8 @@
+CLAUDE.md
+.claude/
+node_modules/
+.output/
+.wxt/
+website/dist/
+website/.astro/
+.DS_Store

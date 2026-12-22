@@ -1,0 +1,90 @@
+.target-size {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.target-size__button {
+  display: flex;
+  flex-grow: 1;
+  align-items: flex-start;
+  gap: 0.625rem;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 0.0625rem solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-hover);
+  }
+
+  &:focus-visible {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: -0.125rem;
+  }
+}
+
+.target-size__button--selected {
+  border-color: var(--color-accent);
+  background: var(--color-accent-surface);
+}
+
+.target-size__size {
+  flex-shrink: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.target-size__text {
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+  gap: 0.125rem;
+  min-width: 0;
+}
+
+.target-size__name {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.target-size__issue {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.target-size__issue--exempt {
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.target-size__issue--pass {
+  color: var(--color-muted);
+  font-weight: 400;
+}
+
+.target-size__meta {
+  color: var(--color-muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-size: 0.75rem;
+}
+
+.target-size__footnote {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.target-size__results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}

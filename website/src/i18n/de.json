@@ -1,0 +1,244 @@
+{
+  "home": {
+    "title": "Panoplie: 26 Tools für Entwicklung, SEO und Barrierefreiheit",
+    "description": "Kostenlose Open-Source-Erweiterung für den Browser mit 26 Werkzeugen: SEO, Barrierefreiheit, Leistung, Farben, Schriften, Formulare, Screenshots.",
+    "heading": "26 Werkzeuge, um eine Webseite zu prüfen",
+    "intro": "Panoplie ist eine Browsererweiterung. Öffne sie neben einer Seite, um SEO, Barrierefreiheit und Leistung zu prüfen, eine Farbe aufzunehmen, zu messen, einen Screenshot zu machen oder ein Formular auszufüllen."
+  },
+  "common": {
+    "skip": "Zum Inhalt springen",
+    "updated": "Aktualisiert am 22. Dezember 2026"
+  },
+  "stores": {
+    "label": "Erweiterung installieren",
+    "add": "Panoplie hinzufügen zu",
+    "soon": "bald",
+    "download": "Herunterladen von"
+  },
+  "images": {
+    "home": {
+      "alt": "Panoplie in der Seitenleiste, mit den bevorzugten Werkzeugen und der Liste aller Werkzeuge.",
+      "caption": "Alle deine Werkzeuge an einem Ort"
+    },
+    "page": {
+      "alt": "Eine Webseite, deren Überschriften von Panoplie umrahmt sind, mit der Liste der Überschriften in der Seitenleiste.",
+      "caption": "Was zu korrigieren ist, direkt auf der Seite"
+    },
+    "report": {
+      "alt": "Der vollständige Bericht von Panoplie, mit der Anzahl der Probleme und der Liste der zu prüfenden Punkte.",
+      "caption": "Ein Bericht zum Exportieren als PDF"
+    }
+  },
+  "facts": {
+    "privacy": {
+      "title": "Keine Daten gesammelt",
+      "text": "Was die Erweiterung liest, bleibt in deinem Browser."
+    },
+    "openSource": {
+      "title": "Kostenlos und Open Source",
+      "text": "Der Code ist öffentlich, unter der Mozilla Public License 2.0."
+    }
+  },
+  "footer": {
+    "label": "Informationen",
+    "privacy": "Datenschutz",
+    "legal": "Impressum",
+    "source": "Quellcode auf",
+    "language": "Sprache:",
+    "credit": "panoplie.app von"
+  },
+  "choice": {
+    "stop": "Meine Besuche nicht mehr zählen",
+    "resume": "Meine Besuche wieder zählen",
+    "counted": "Deine Besuche auf dieser Website werden gezählt.",
+    "stopped": "Deine Besuche auf dieser Website werden in diesem Browser nicht gezählt.",
+    "blocked": "Dein Browser blockiert das Speichern dieser Auswahl, sie kann nicht behalten werden.",
+    "noScript": "JavaScript ist in deinem Browser deaktiviert: Deine Besuche werden nicht gezählt."
+  },
+  "privacy": {
+    "title": "Datenschutzerklärung - Panoplie",
+    "description": "Die Erweiterung Panoplie sammelt keine Daten. Diese Website zählt ihre Besuche ohne Cookies. Was gelesen, gespeichert und gesendet wird.",
+    "heading": "Datenschutzerklärung",
+    "summary": "Die Erweiterung Panoplie sammelt keine Daten: Was sie auf einer Seite liest, bleibt in deinem Browser. Diese Website zählt ihre Besuche, ohne Cookies.",
+    "sections": [
+      {
+        "title": "Verantwortlicher",
+        "content": [
+          "Martial Escudero, der Autor von Panoplie, ist für die auf dieser Seite beschriebenen Daten verantwortlich, im Sinne der Datenschutz-Grundverordnung der Europäischen Union (DSGVO)."
+        ]
+      },
+      {
+        "title": "Was die Erweiterung liest",
+        "content": [
+          "Wenn du Panoplie auf einer Seite öffnest, liest es deren Inhalt, um die Ergebnisse anzuzeigen: Überschriften, Bilder, Links, Formulare, Tags und Header. Alles geschieht in deinem Browser. Nichts wird an den Autor von Panoplie oder an Dritte gesendet.",
+          "Das automatische Lesen von Bildern und Videos, die allein in einem Tab geöffnet sind, ist optional und standardmäßig ausgeschaltet."
+        ]
+      },
+      {
+        "title": "Was die Erweiterung speichert",
+        "content": [
+          "Panoplie speichert:",
+          [
+            "Deine Einstellungen: Sprache, Design, Favoriten, Profile und Exportoptionen.",
+            "Die letzten mit der Farbpipette aufgenommenen Farben."
+          ],
+          "Diese Einstellungen werden in deinem Browser gespeichert, der einen Teil davon zwischen deinen Geräten synchronisieren kann, wenn du dort angemeldet bist. Um sie zu löschen, nutze die Schaltfläche zum Zurücksetzen in den Einstellungen oder deinstalliere die Erweiterung.",
+          "Screenshots werden nie gespeichert: Sie verschwinden, wenn du den Editor schließt. Ein vollständiger Bericht wird nur aufbewahrt, bis er angezeigt wird."
+        ]
+      },
+      {
+        "title": "Die Anfragen der Erweiterung",
+        "content": [
+          "Einige Werkzeuge senden Anfragen, um zu funktionieren, zum Beispiel um Links zu testen oder eine robots.txt-Datei zu lesen. Sie gehen nur an die geprüfte Website, ihre Ressourcen und die Adressen, auf die sie verlinkt. Anfragen, die Links testen, werden ohne deine Cookies gesendet."
+        ]
+      },
+      {
+        "title": "Die Zugriffe der Erweiterung",
+        "content": [
+          "Der Zugriff auf andere Websites wird nie bei der Installation gewährt. Ein Werkzeug fragt danach, wenn es ihn braucht, und gibt ihn danach zurück. Es gibt eine Ausnahme: zwei Optionen für Bilder und Videos, die allein in einem Tab geöffnet sind, das automatische Lesen ihrer Informationen und die Bearbeiten-Schaltfläche. Der Zugriff bleibt bestehen, solange eine der beiden eingeschaltet ist."
+        ]
+      },
+      {
+        "title": "Die Statistik dieser Website",
+        "content": [
+          "Diese Website zählt ihre Besuche mit Umami, einem Open-Source-Werkzeug auf einem Server des Autors. Es setzt keine Cookies und verfolgt dich nicht von einer Website zur anderen.",
+          "Bei jedem Besuch erfasst Umami:",
+          [
+            "Die angesehene Seite, ihr Titel und die Website, von der du kommst.",
+            "Dein Browser, dein Betriebssystem, dein Gerätetyp, deine Sprache und deine Bildschirmgröße.",
+            "Ein ungefährer Standort: Land, Region und Stadt."
+          ],
+          "Deine IP-Adresse dient dazu, diesen Standort zu schätzen und Besuche zu unterscheiden. Sie wird nicht gespeichert.",
+          "Zweck: zu wissen, wie viele Personen die Website besuchen, woher sie kommen und was sie lesen. Rechtsgrundlage: das berechtigte Interesse des Autors, die Nutzung der Website zu messen und sie zu verbessern (Artikel 6 Absatz 1 Buchstabe f DSGVO).",
+          "Diese Zahlen werden 25 Monate aufbewahrt und dann gelöscht. Sie werden weder verkauft noch weitergegeben noch mit anderen Daten verknüpft.",
+          "Die Links der Erweiterung zu dieser Website tragen eine feste Kennzeichnung, die nur angibt, dass der Besuch von Panoplie kommt. Sie wird aus der Adresse entfernt, sobald die Seite geladen ist.",
+          "Du kannst dieser Zählung jederzeit widersprechen, in diesem Browser:"
+        ],
+        "analyticsChoice": true
+      },
+      {
+        "title": "Was diese Website in deinem Browser speichert",
+        "content": [
+          "Zwei Entscheidungen werden in deinem Browser gespeichert, nur wenn du sie triffst. Sie werden nie gesendet, und du kannst sie mit den Websitedaten in deinem Browser löschen:",
+          ["Die Sprache, die du im Sprachmenü wählst.", "Deine Ablehnung, gezählt zu werden."]
+        ]
+      },
+      {
+        "title": "Wer die Daten erhält",
+        "content": [
+          "Die Statistik wird in Frankreich gespeichert, in Gravelines, beim Anbieter OVH.",
+          "Die Website wird von GitHub Pages in den USA gehostet. GitHub zeichnet die IP-Adresse der Besucher auf, um seinen Dienst zu schützen. Diese Übermittlung ist durch den Datenschutzrahmen EU-USA abgedeckt, dem GitHub beigetreten ist.",
+          "Wenn du uns schreibst, werden deine Nachricht und deine Adresse nur für die Antwort verwendet. Sie werden spätestens drei Jahre nach dem letzten Austausch gelöscht."
+        ],
+        "links": [
+          {
+            "text": "Die Datenschutzerklärung von GitHub lesen (auf Englisch)",
+            "to": "githubPrivacy"
+          }
+        ]
+      },
+      {
+        "title": "Deine Rechte",
+        "content": [
+          "Du kannst Auskunft über deine Daten, ihre Berichtigung, ihre Löschung oder die Einschränkung ihrer Verarbeitung verlangen oder ihr widersprechen. Schreib uns: Du bekommst innerhalb eines Monats eine Antwort.",
+          "Die Statistik enthält weder deinen Namen noch deine IP-Adresse. Es kann daher sein, dass wir deine Besuche darin nicht finden können.",
+          "Aus diesen Daten wird keine automatische Entscheidung getroffen, und du kannst die Website nutzen, ohne gezählt zu werden.",
+          "Du kannst auch eine Beschwerde bei der CNIL, der französischen Behörde, oder bei der Behörde deines Landes einreichen."
+        ],
+        "links": [
+          {
+            "text": "Beschwerde bei der CNIL einreichen (auf Französisch)",
+            "to": "cnil"
+          },
+          {
+            "text": "Die Behörde deines Landes finden (auf Englisch)",
+            "to": "authorities"
+          }
+        ]
+      },
+      {
+        "title": "Kontakt",
+        "content": ["Hast du eine Frage oder ein Anliegen zu deinen Daten?"],
+        "links": [
+          {
+            "text": "An contact@panoplie.app schreiben",
+            "to": "email"
+          }
+        ]
+      }
+    ]
+  },
+  "legal": {
+    "title": "Impressum - Panoplie",
+    "description": "Herausgeber, Hosting und Lizenz der Website panoplie.app und der Browsererweiterung Panoplie.",
+    "heading": "Impressum",
+    "summary": "Wer panoplie.app veröffentlicht und hostet.",
+    "sections": [
+      {
+        "title": "Herausgeber",
+        "content": [
+          "Die Website wird von Martial Escudero herausgegeben, auch verantwortlich für den Inhalt. Panoplie ist ein persönliches und kostenloses Projekt."
+        ],
+        "links": [
+          {
+            "text": "An contact@panoplie.app schreiben",
+            "to": "email"
+          }
+        ]
+      },
+      {
+        "title": "Gestaltung und Entwicklung",
+        "content": [
+          "Panoplie und diese Website wurden von Martial Escudero gestaltet und entwickelt."
+        ],
+        "links": [
+          {
+            "text": "Die Website von Martial Escudero besuchen",
+            "to": "author"
+          }
+        ]
+      },
+      {
+        "title": "Hosting",
+        "content": [
+          "Website: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA.",
+          "Statistik: OVH SAS, 2 rue Kellermann, 59100 Roubaix, Frankreich."
+        ]
+      },
+      {
+        "title": "Open-Source-Lizenz",
+        "content": [
+          "Panoplie und diese Website sind freie Software unter der Mozilla Public License 2.0. Jeder darf den Code lesen, nutzen, ändern und teilen, solange die geänderten Dateien unter derselben Lizenz bleiben."
+        ],
+        "links": [
+          {
+            "text": "Die Mozilla Public License 2.0 lesen",
+            "to": "license"
+          },
+          {
+            "text": "Den Quellcode auf GitHub ansehen",
+            "to": "source"
+          }
+        ]
+      },
+      {
+        "title": "Personenbezogene Daten",
+        "content": [
+          "Die Datenschutzerklärung erklärt, welche Daten verarbeitet werden, warum, und welche Rechte du hast."
+        ],
+        "links": [
+          {
+            "text": "Die Datenschutzerklärung lesen",
+            "to": "privacy"
+          }
+        ]
+      },
+      {
+        "title": "Marken",
+        "content": [
+          "Chrome, Firefox und Edge sind Marken ihrer Inhaber, die in keiner Verbindung zu Panoplie stehen."
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+.ruler {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.ruler__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.ruler__title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.ruler__help {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0 0 0 1.125rem;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.ruler__fields {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.625rem 0.75rem;
+  padding: 0.625rem 0.75rem 0.75rem;
+  border-top: 0.0625rem solid var(--color-border);
+}
+
+.ruler__field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}
+
+.ruler__label {
+  font-size: 0.8125rem;
+  font-weight: 500;
+}
+
+.ruler__input {
+  width: 100%;
+  min-height: 2.25rem;
+  padding: 0.25rem 0.625rem;
+  box-sizing: border-box;
+  border: 0.0625rem solid var(--color-control);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: inherit;
+  font-variant-numeric: tabular-nums;
+
+  &:focus-visible {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: 0.125rem;
+  }
+}
+
+.ruler__input--invalid {
+  border-color: var(--color-error);
+}
+
+.ruler__field-error {
+  margin: 0;
+  color: var(--color-error);
+  font-size: 0.75rem;
+}
+
+.ruler__note {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}

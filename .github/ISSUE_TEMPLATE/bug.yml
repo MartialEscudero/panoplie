@@ -1,0 +1,71 @@
+name: Report a problem
+description: Something in Panoplie does not work, or shows a wrong result
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for your help. You can write in English or in French.
+
+        This issue is public: leave out personal data and the addresses of private pages. For a security flaw, use the [private report form](https://github.com/MartialEscudero/panoplie/security/advisories/new) instead.
+  - type: input
+    id: tool
+    attributes:
+      label: Tool or screen
+      placeholder: Heading map, settings, report...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happens, and what did you expect?
+      description: Copy the error message if there is one. You can drop a screenshot here.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see the problem
+      placeholder: |
+        1. Open the page
+        2. Open Panoplie, then the tool
+        3. ...
+    validations:
+      required: true
+  - type: input
+    id: page
+    attributes:
+      label: Address of the page
+      description: Many problems only show on some pages. If yours is private, describe it instead.
+      placeholder: https://
+  - type: dropdown
+    id: browser
+    attributes:
+      label: Browser
+      options:
+        - Chrome
+        - Edge
+        - Firefox
+        - Other (name it with its version)
+    validations:
+      required: true
+  - type: input
+    id: browser-version
+    attributes:
+      label: Browser version
+      description: In the "About" page of the browser.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Panoplie version
+      description: At the bottom of the settings of Panoplie.
+      placeholder: 0.9.0
+    validations:
+      required: true
+  - type: input
+    id: system
+    attributes:
+      label: Operating system
+      placeholder: Windows 11, macOS 27, Ubuntu...

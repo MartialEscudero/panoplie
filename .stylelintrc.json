@@ -1,0 +1,24 @@
+{
+  "customSyntax": "postcss-scss",
+  "rules": {
+    "selector-class-pattern": [
+      "^[a-z][a-z0-9]*(-[a-z0-9]+)*(__[a-z0-9]+(-[a-z0-9]+)*)?(--[a-z0-9]+(-[a-z0-9]+)*)?$",
+      {
+        "message": "Use BEM in kebab-case: .block, .block__element, .block--modifier or .block__element--modifier, with one element at most"
+      }
+    ],
+    "selector-max-id": 0,
+    "selector-max-type": [0, { "ignoreTypes": ["html", "body"] }],
+    "selector-max-compound-selectors": 1,
+    "selector-nested-pattern": "^&:",
+    "max-nesting-depth": [1, { "ignoreAtRules": ["media", "supports"] }],
+    "declaration-property-unit-disallowed-list": {
+      "/^(font-size|width|height|min-width|max-width|min-height|max-height|margin|padding|gap)/": [
+        "px"
+      ]
+    },
+    "color-no-invalid-hex": true,
+    "declaration-block-no-duplicate-properties": true,
+    "block-no-empty": true
+  }
+}

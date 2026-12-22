@@ -1,0 +1,27 @@
+.editor-page {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  max-width: 36rem;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.editor-page__title {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.editor-page__loading {
+  margin: 0;
+}
+
+.editor-page__logo {
+  display: flex;
+  width: 1.75rem;
+  height: 1.75rem;
+}

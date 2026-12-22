@@ -1,0 +1,820 @@
+// Fixed colors and sizes on purpose: each block copies the link card of its network.
+.clamped-text {
+  display: -webkit-box;
+  margin: 0;
+  overflow: hidden;
+  overflow-wrap: anywhere;
+  -webkit-box-orient: vertical;
+}
+
+.clamped-text--1 {
+  -webkit-line-clamp: 1;
+}
+
+.clamped-text--2 {
+  -webkit-line-clamp: 2;
+}
+
+.clamped-text--3 {
+  -webkit-line-clamp: 3;
+}
+
+.share-image {
+  display: block;
+  box-sizing: border-box;
+  flex-shrink: 0;
+  max-width: 100%;
+  object-fit: cover;
+}
+
+.share-image--empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  width: 100%;
+  aspect-ratio: 1.91;
+  background: rgb(128 128 128 / 18%);
+  font-size: 0.75rem;
+  text-align: center;
+}
+
+.share-author {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.share-author__avatar {
+  flex-shrink: 0;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: rgb(128 128 128 / 28%);
+}
+
+.share-author__avatar--square {
+  border-radius: 0.5rem;
+}
+
+.share-author__lines {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.share-author__line {
+  width: 7rem;
+  height: 0.5rem;
+  border-radius: 0.25rem;
+  background: rgb(128 128 128 / 28%);
+}
+
+.share-author__line--short {
+  width: 4rem;
+}
+
+.facebook-card {
+  --facebook-surface: #fff;
+  --facebook-wash: #f0f2f5;
+  --facebook-text: #080809;
+  --facebook-muted: #65686c;
+  --facebook-line: rgb(0 0 0 / 10%);
+
+  padding: 0.75rem 1rem 0;
+  background: var(--facebook-surface);
+  color: var(--facebook-text);
+  font-family:
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.facebook-card--dark {
+  --facebook-surface: #252728;
+  --facebook-wash: #333334;
+  --facebook-text: #e2e5e9;
+  --facebook-muted: #b0b3b8;
+  --facebook-line: rgb(255 255 255 / 5%);
+}
+
+.facebook-card__link {
+  display: flex;
+  flex-direction: column;
+  margin: 0 -1rem;
+  border-top: 0.0625rem solid var(--facebook-line);
+  background: var(--facebook-wash);
+}
+
+.facebook-card__link--small {
+  flex-direction: row;
+}
+
+.facebook-card__image--large {
+  width: 100%;
+  aspect-ratio: 1.91;
+}
+
+.facebook-card__image--small {
+  width: 8.75rem;
+  max-width: 40%;
+  aspect-ratio: 1;
+}
+
+.facebook-card__body {
+  align-self: center;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+}
+
+.facebook-card__domain {
+  color: var(--facebook-muted);
+  font-size: 0.8125rem;
+  line-height: 1rem;
+  text-transform: uppercase;
+}
+
+// Two lines in all: the description only shows under a title that fits on one line.
+.facebook-card__texts {
+  max-height: 2.5rem;
+  margin: 0.25rem 0;
+  overflow: hidden;
+}
+
+.facebook-card__title {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.facebook-card__description {
+  color: var(--facebook-muted);
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+}
+
+.x-card {
+  --x-surface: #fff;
+  --x-wash: #f2f2f2;
+  --x-text: #000;
+  --x-muted: #666;
+  --x-line: rgb(0 0 0 / 15%);
+  --x-placeholder: rgb(0 0 0 / 8%);
+
+  padding: 0.75rem 1rem;
+  background: var(--x-surface);
+  color: var(--x-text);
+  font-family:
+    TwitterChirp,
+    -apple-system,
+    'Segoe UI',
+    Roboto,
+    Helvetica,
+    Arial,
+    sans-serif;
+}
+
+.x-card--dark {
+  --x-surface: #000;
+  --x-wash: #141414;
+  --x-text: #fff;
+  --x-muted: #999;
+  --x-line: rgb(255 255 255 / 15%);
+  --x-placeholder: rgb(255 255 255 / 8%);
+}
+
+.x-card__link {
+  position: relative;
+  overflow: hidden;
+  border: 0.0625rem solid var(--x-line);
+  border-radius: 1.125rem;
+  background: var(--x-wash);
+
+  @supports (corner-shape: superellipse(2)) {
+    border-radius: 1.8rem;
+    corner-shape: superellipse(2);
+  }
+}
+
+.x-card__link--row {
+  display: flex;
+}
+
+.x-card__image--large {
+  width: 100%;
+  aspect-ratio: 1.91;
+}
+
+.x-card__image--small,
+.x-card__placeholder {
+  box-sizing: border-box;
+  flex-shrink: 0;
+  width: 8.125rem;
+  height: 8.125rem;
+  border-right: 0.0625rem solid var(--x-line);
+  aspect-ratio: auto;
+}
+
+.x-card__placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--x-placeholder);
+  color: var(--x-muted);
+}
+
+.x-card__overlay {
+  position: absolute;
+  bottom: 0.75rem;
+  left: 0.75rem;
+  box-sizing: border-box;
+  max-width: calc(100% - 1.5rem);
+  padding: 0 0.5rem;
+  border-radius: 0.25rem;
+  background: rgb(0 0 0 / 75%);
+  color: #fff;
+  font-size: 0.8125rem;
+  line-height: 1.25rem;
+}
+
+.x-card__source {
+  margin-top: 0.25rem;
+  color: var(--x-muted);
+  font-size: 0.8125rem;
+  line-height: 1rem;
+}
+
+.x-card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.125rem;
+  min-width: 0;
+  padding: 0.75rem;
+  font-size: 0.9375rem;
+  line-height: 1.25rem;
+}
+
+.x-card__muted {
+  color: var(--x-muted);
+}
+
+.linkedin-card {
+  --linkedin-surface: #fff;
+  --linkedin-text: rgb(0 0 0 / 90%);
+  --linkedin-muted: rgb(0 0 0 / 60%);
+  --linkedin-line: rgb(0 0 0 / 15%);
+
+  padding: 0.75rem 1rem;
+  background: var(--linkedin-surface);
+  color: var(--linkedin-text);
+  font-family: -apple-system, system-ui, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+}
+
+.linkedin-card--dark {
+  --linkedin-surface: #1b1f23;
+  --linkedin-text: rgb(255 255 255 / 90%);
+  --linkedin-muted: rgb(255 255 255 / 60%);
+  --linkedin-line: rgb(255 255 255 / 20%);
+}
+
+.linkedin-card__link {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem;
+  border: 0.0625rem solid var(--linkedin-line);
+  border-radius: 0.5rem;
+}
+
+.linkedin-card__link--large {
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.5rem;
+  padding: 0;
+  border: 0;
+  border-radius: 0;
+}
+
+.linkedin-card__image--large {
+  width: calc(100% + 2rem);
+  max-width: none;
+  margin: 0 -1rem;
+  aspect-ratio: 1.91;
+}
+
+.linkedin-card__image--small {
+  width: 8rem;
+  max-width: 40%;
+  border-radius: 0.5rem;
+  aspect-ratio: 1.78;
+}
+
+.linkedin-card__body {
+  min-width: 0;
+}
+
+.linkedin-card__title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.linkedin-card__domain {
+  color: var(--linkedin-muted);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.bluesky-card {
+  --bluesky-surface: #fff;
+  --bluesky-text: #000;
+  --bluesky-muted: #405168;
+  --bluesky-line: #dce2ea;
+
+  padding: 0.75rem 1rem;
+  background: var(--bluesky-surface);
+  color: var(--bluesky-text);
+  font-family:
+    InterVariable,
+    system-ui,
+    -apple-system,
+    sans-serif;
+}
+
+.bluesky-card--dark {
+  --bluesky-surface: #151d28;
+  --bluesky-text: #fff;
+  --bluesky-muted: #abb8c9;
+  --bluesky-line: #2c3a4e;
+}
+
+.bluesky-card__link {
+  overflow: hidden;
+  border: 0.0625rem solid var(--bluesky-line);
+  border-radius: 0.75rem;
+}
+
+.bluesky-card__image--large {
+  width: 100%;
+  border-bottom: 0.0625rem solid var(--bluesky-line);
+  aspect-ratio: 1.91;
+}
+
+.bluesky-card__body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1875rem;
+  padding: 0.5rem 0.75rem 0.25rem;
+}
+
+.bluesky-card__title {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  line-height: 1.25rem;
+}
+
+.bluesky-card__description {
+  font-size: 0.8203rem;
+  line-height: 1.0625rem;
+}
+
+.bluesky-card__footer {
+  display: flex;
+  align-items: center;
+  gap: 0.125rem;
+  margin: 0 0.75rem;
+  padding: 0.375rem 0 0.5rem;
+  border-top: 0.0625rem solid var(--bluesky-line);
+  color: var(--bluesky-muted);
+  font-size: 0.75rem;
+}
+
+.bluesky-card__globe {
+  flex-shrink: 0;
+  width: 0.75rem;
+  height: 0.75rem;
+}
+
+.bluesky-card__domain {
+  font-size: 0.707rem;
+  line-height: 0.9375rem;
+}
+
+.whatsapp-card {
+  --whatsapp-chat: #efeae2;
+  --whatsapp-bubble: #d9fdd3;
+  --whatsapp-wash: #d1f4cc;
+  --whatsapp-text: #111b21;
+  --whatsapp-muted: #5b6b74;
+  --whatsapp-link: #027eb5;
+
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+  background: var(--whatsapp-chat);
+  color: var(--whatsapp-text);
+  font-family: 'Segoe UI', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.whatsapp-card--dark {
+  --whatsapp-chat: #0b141a;
+  --whatsapp-bubble: #005c4b;
+  --whatsapp-wash: #025144;
+  --whatsapp-text: #e9edef;
+  --whatsapp-muted: #a3b8b5;
+  --whatsapp-link: #53bdeb;
+}
+
+.whatsapp-card__bubble {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 21rem;
+  padding: 0.1875rem;
+  border-radius: 0.5rem 0 0.5rem 0.5rem;
+  background: var(--whatsapp-bubble);
+  box-shadow: 0 0.0625rem 0.03125rem rgb(11 20 26 / 13%);
+}
+
+.whatsapp-card__link {
+  display: flex;
+  overflow: hidden;
+  border-radius: 0.375rem;
+  background: var(--whatsapp-wash);
+}
+
+.whatsapp-card__link--large {
+  flex-direction: column;
+}
+
+.whatsapp-card__image--large {
+  width: 100%;
+  aspect-ratio: 1.91;
+}
+
+.whatsapp-card__image--small {
+  align-self: stretch;
+  width: 5.625rem;
+  min-height: 5.625rem;
+  aspect-ratio: auto;
+}
+
+.whatsapp-card__body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 0.125rem;
+  min-width: 0;
+  padding: 0.5rem 0.625rem;
+}
+
+.whatsapp-card__title {
+  font-size: 0.875rem;
+  line-height: 1.1875rem;
+}
+
+.whatsapp-card__muted {
+  color: var(--whatsapp-muted);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.whatsapp-card__address {
+  margin: 0.25rem 0.375rem 0.3125rem;
+  color: var(--whatsapp-link);
+  font-size: 0.8875rem;
+  line-height: 1.1875rem;
+}
+
+.imessage-card {
+  --imessage-chat: #fff;
+  --imessage-bubble: #e9e9eb;
+  --imessage-text: #000;
+  --imessage-muted: rgb(60 60 67 / 75%);
+  --imessage-icon: #c7c7cc;
+
+  display: flex;
+  justify-content: flex-end;
+  padding: 1rem;
+  background: var(--imessage-chat);
+  color: var(--imessage-text);
+  font-family: -apple-system, 'SF Pro Text', system-ui, sans-serif;
+}
+
+.imessage-card--dark {
+  --imessage-chat: #000;
+  --imessage-bubble: #26252a;
+  --imessage-text: #fff;
+  --imessage-muted: rgb(235 235 245 / 60%);
+  --imessage-icon: #48484a;
+}
+
+.imessage-card__bubble {
+  width: 100%;
+  max-width: 17.5rem;
+  overflow: hidden;
+  border-radius: 1.125rem;
+  background: var(--imessage-bubble);
+}
+
+.imessage-card__image--large {
+  width: 100%;
+  max-height: 22rem;
+}
+
+.imessage-card__footer {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.5625rem 0.875rem;
+}
+
+.imessage-card__body {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.imessage-card__title {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.125rem;
+}
+
+.imessage-card__domain {
+  color: var(--imessage-muted);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.imessage-card__icon {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.5rem;
+  object-fit: cover;
+}
+
+.imessage-card__icon--empty {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--imessage-icon);
+}
+
+.telegram-card {
+  --telegram-chat: linear-gradient(135deg, #dbddbb, #88b884 50%, #d5d88d);
+  --telegram-bubble: #fff;
+  --telegram-text: #000;
+  --telegram-accent: #3390ec;
+  --telegram-wash: rgb(51 144 236 / 10%);
+
+  padding: 1rem;
+  background: var(--telegram-chat);
+  color: var(--telegram-text);
+  font-family:
+    Roboto,
+    -apple-system,
+    'Segoe UI',
+    system-ui,
+    sans-serif;
+}
+
+.telegram-card--dark {
+  --telegram-chat: #0f0f0f;
+  --telegram-bubble: #212121;
+  --telegram-text: #fff;
+  --telegram-accent: #8774e1;
+  --telegram-wash: rgb(135 116 225 / 10%);
+}
+
+.telegram-card__bubble {
+  box-sizing: border-box;
+  max-width: 27rem;
+  padding: 0.375rem 0.5rem;
+  border-radius: 0.9375rem 0.9375rem 0.9375rem 0;
+  background: var(--telegram-bubble);
+  box-shadow: 0 0.0625rem 0.125rem rgb(16 35 47 / 15%);
+}
+
+.telegram-card__address {
+  color: var(--telegram-accent);
+  font-size: 1rem;
+  line-height: 1.3125;
+}
+
+.telegram-card__link {
+  margin: 0.375rem 0 0.25rem;
+  padding: 0.25rem 0.375rem;
+  overflow: hidden;
+  border-left: 0.1875rem solid var(--telegram-accent);
+  border-radius: 0.25rem;
+  background: var(--telegram-wash);
+  font-size: 0.875rem;
+  line-height: 1.125rem;
+}
+
+.telegram-card__link--small {
+  display: flex;
+  gap: 0.625rem;
+}
+
+.telegram-card__body {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.telegram-card__site {
+  color: var(--telegram-accent);
+  font-weight: 500;
+}
+
+.telegram-card__title {
+  font-weight: 500;
+}
+
+.telegram-card__image--large {
+  max-height: 23.75rem;
+  margin: 0.375rem 0 0.125rem;
+  border-radius: 0.25rem;
+}
+
+.telegram-card__image--small {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.25rem;
+  aspect-ratio: auto;
+}
+
+.slack-card {
+  --slack-surface: #fff;
+  --slack-text: #1d1c1d;
+  --slack-link: #1264a3;
+  --slack-line: rgb(94 93 96 / 13%);
+
+  padding: 0.75rem 1rem;
+  background: var(--slack-surface);
+  color: var(--slack-text);
+  font-family: Slack-Lato, Lato, 'Helvetica Neue', Helvetica, 'Segoe UI', sans-serif;
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+
+.slack-card--dark {
+  --slack-surface: #1a1d21;
+  --slack-text: #f8f8f8;
+  --slack-link: #2ba5ce;
+  --slack-line: rgb(121 124 129 / 30%);
+}
+
+.slack-card__link {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-left: 2.75rem;
+  padding: 0 0 0 1rem;
+
+  &::before {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    width: 0.25rem;
+    border-radius: 0.5rem;
+    background: var(--slack-line);
+    content: '';
+  }
+}
+
+.slack-card__link--small {
+  flex-direction: row;
+  gap: 0.75rem;
+}
+
+.slack-card__body {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.slack-card__site {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.slack-card__icon {
+  flex-shrink: 0;
+  width: 1rem;
+  height: 1rem;
+  border-radius: 0.125rem;
+}
+
+.slack-card__name {
+  font-weight: 900;
+}
+
+.slack-card__title {
+  color: var(--slack-link);
+  font-weight: 700;
+}
+
+.slack-card__image--large {
+  align-self: flex-start;
+  max-width: min(100%, 22.5rem);
+  max-height: 12.5rem;
+  border: 0.0625rem solid var(--slack-line);
+  border-radius: 0.5rem;
+}
+
+.slack-card__image--small {
+  width: 4.6875rem;
+  height: 4.6875rem;
+  border: 0.0625rem solid var(--slack-line);
+  border-radius: 0.5rem;
+  aspect-ratio: auto;
+}
+
+.discord-card {
+  --discord-chat: #fff;
+  --discord-surface: #fff;
+  --discord-text: hsl(240deg 6.1% 19.2%);
+  --discord-muted: hsl(234deg 5.3% 36.9%);
+  --discord-link: hsl(209deg 100% 41.6%);
+  --discord-line: hsl(240deg 4% 60.8% / 28%);
+  --discord-bar: hsl(240deg 4% 60.8% / 40%);
+
+  padding: 0.75rem 1rem;
+  background: var(--discord-chat);
+  color: var(--discord-text);
+  font-family: 'gg sans', 'Noto Sans', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+}
+
+.discord-card--dark {
+  --discord-chat: hsl(228deg 6.8% 14.3%);
+  --discord-surface: hsl(240deg 6.5% 15.1%);
+  --discord-text: hsl(240deg 6.7% 94.1%);
+  --discord-muted: hsl(231deg 4.3% 68.4%);
+  --discord-link: hsl(213deg 82.6% 61.8%);
+  --discord-line: hsl(240deg 4% 60.8% / 12%);
+  --discord-bar: hsl(240deg 4% 60.8% / 20%);
+}
+
+.discord-card__link {
+  box-sizing: border-box;
+  max-width: 27rem;
+  margin-left: 2.75rem;
+  padding: 0.125rem 1rem 1rem 0.75rem;
+  border: 0.0625rem solid var(--discord-line);
+  border-inline-start: 0.25rem solid var(--discord-bar);
+  border-radius: 0.25rem;
+  background: var(--discord-surface);
+}
+
+.discord-card__link--small {
+  display: flex;
+  gap: 1rem;
+}
+
+.discord-card__body {
+  flex-grow: 1;
+  min-width: 0;
+}
+
+.discord-card__site {
+  margin-top: 0.5rem;
+  color: var(--discord-muted);
+  font-size: 0.75rem;
+  line-height: 1rem;
+}
+
+.discord-card__title {
+  margin-top: 0.5rem;
+  color: var(--discord-link);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.375;
+}
+
+.discord-card__description {
+  margin-top: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.125rem;
+}
+
+.discord-card__image--large {
+  max-height: 18.75rem;
+  margin-top: 1rem;
+  border-radius: 0.25rem;
+}
+
+.discord-card__image--small {
+  width: 5rem;
+  height: 5rem;
+  margin-top: 0.5rem;
+  border-radius: 0.25rem;
+  aspect-ratio: auto;
+}

@@ -1,0 +1,79 @@
+.reflow {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.reflow__settings,
+.reflow__results {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.reflow__warning {
+  margin: 0;
+  padding: 0.5rem 0.625rem;
+  border-radius: var(--radius-control);
+  background: var(--color-warning-surface);
+  font-size: 0.8125rem;
+}
+
+.reflow__verdict-text {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.8125rem;
+}
+
+.reflow__button {
+  display: flex;
+  flex-grow: 1;
+  gap: 0.625rem;
+  min-width: 0;
+  padding: 0.75rem;
+  border: 0.0625rem solid transparent;
+  border-radius: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-hover);
+  }
+
+  &:focus-visible {
+    outline: 0.125rem solid var(--color-accent);
+    outline-offset: -0.125rem;
+  }
+}
+
+.reflow__button--selected {
+  border-color: var(--color-accent);
+  background: var(--color-accent-surface);
+}
+
+.reflow__element {
+  font-size: 0.875rem;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.reflow__overflow {
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.reflow__footnote {
+  margin: 0;
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.reflow__text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  min-width: 0;
+}

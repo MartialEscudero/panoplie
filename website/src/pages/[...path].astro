@@ -1,0 +1,26 @@
+---
+import type { GetStaticPaths } from 'astro';
+import HomePage from '../components/HomePage.astro';
+import TextPage from '../components/TextPage.astro';
+import Layout from '../layouts/Layout.astro';
+import { locales, pageNames, pagePath, type Locale, type PageName } from '../i18n';
+
+export const getStaticPaths = (() =>
+  locales.flatMap((locale) =>
+    pageNames.map((page) => ({
+      params: { path: pagePath(locale, page).slice(1, -1) || undefined },
+      props: { locale, page },
+    })),
+  )) satisfies GetStaticPaths;
+
+interface Props {
+  locale: Locale;
+  page: PageName;
+}
+
+const { locale, page } = Astro.props;
+---
+
+<Layout locale={locale} page={page}>
+  {page === 'home' ? <HomePage texts={locale.texts} /> : <TextPage locale={locale} page={page} />}
+</Layout>

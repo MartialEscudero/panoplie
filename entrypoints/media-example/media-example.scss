@@ -1,0 +1,12 @@
+.media-example {
+  display: grid;
+  min-height: 100vh;
+  margin: 0;
+  place-items: center;
+  background: #0e0e0e;
+}
+
+.media-example__image {
+  max-width: 100%;
+  max-height: 100vh;
+}

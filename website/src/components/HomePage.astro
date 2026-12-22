@@ -1,0 +1,65 @@
+---
+import { releasesUrl } from '../config';
+import type { Texts } from '../i18n';
+import Brand from './Brand.astro';
+import GitHubIcon from './GitHubIcon.astro';
+import StoreList from './StoreList.astro';
+
+interface Props {
+  texts: Texts;
+}
+
+const { texts } = Astro.props;
+const facts = ['privacy', 'openSource'] as const;
+const images = ['home', 'page', 'report'] as const;
+---
+
+<main class="landing" id="content" tabindex="-1">
+  <div class="mosaic" aria-hidden="true"></div>
+  <div class="landing__intro">
+    <Brand />
+    <h1 class="landing__title">{texts.home.heading}</h1>
+    <p class="landing__text">{texts.home.intro}</p>
+    <div class="landing__install">
+      <StoreList texts={texts} />
+      <a class="store" href={releasesUrl}>
+        <GitHubIcon large />
+        <span class="store__name">
+          <span class="visually-hidden">{texts.stores.download} </span>
+          GitHub
+        </span>
+      </a>
+    </div>
+  </div>
+  <div class="landing__shots">
+    {
+      images.map((image) => (
+        <figure class="shot">
+          <img
+            class="shot__image"
+            src={`/images/${image}.svg`}
+            width="1280"
+            height="800"
+            alt={texts.images[image].alt}
+          />
+          <figcaption class="shot__caption">{texts.images[image].caption}</figcaption>
+        </figure>
+      ))
+    }
+  </div>
+  <div class="landing__facts">
+    {
+      facts.map((fact) => (
+        <section class="fact">
+          <img class="fact__icon" src={`/icons/${fact}.svg`} width="48" height="48" alt="" />
+          <h2 class="fact__title">{texts.facts[fact].title}</h2>
+          <p class="fact__text">{texts.facts[fact].text}</p>
+        </section>
+      ))
+    }
+  </div>
+</main>
+
+<script>
+  import '../scripts/mosaic';
+</script>

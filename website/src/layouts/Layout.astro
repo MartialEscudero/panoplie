@@ -1,0 +1,115 @@
+---
+import '../styles/site.css';
+import SiteFooter from '../components/SiteFooter.astro';
+import { analytics, authorUrl, licenseUrl, repositoryUrl, stores } from '../config';
+import { defaultLocale, locales, pagePath, type Locale, type PageName } from '../i18n';
+
+interface Props {
+  locale: Locale;
+  page: PageName;
+}
+
+const { locale, page } = Astro.props;
+const { texts } = locale;
+const { title, description } = texts[page];
+const address = (path: string) => new URL(path, Astro.site).href;
+const canonical = address(pagePath(locale, page));
+const shareImage = address(`/og/${locale.lang}.png`);
+const storeUrls = stores.flatMap((store) => store.url ?? []);
+const author = {
+  '@type': 'Person',
+  '@id': address('/#author'),
+  name: 'Martial Escudero',
+  url: authorUrl,
+};
+const structuredData = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      '@id': address('/#website'),
+      name: 'Panoplie',
+      url: address('/'),
+      inLanguage: locales.map(({ lang }) => lang),
+      publisher: { '@id': author['@id'] },
+    },
+    {
+      '@type': 'SoftwareApplication',
+      '@id': address('/#extension'),
+      name: 'Panoplie',
+      description: texts.home.description,
+      url: address(pagePath(locale, 'home')),
+      image: shareImage,
+      applicationCategory: 'DeveloperApplication',
+      operatingSystem: 'Windows, macOS, Linux',
+      isAccessibleForFree: true,
+      offers: { '@type': 'Offer', price: 0, priceCurrency: 'EUR' },
+      license: licenseUrl,
+      author: { '@id': author['@id'] },
+      sameAs: [repositoryUrl, ...storeUrls],
+      ...(storeUrls.length > 0 && { downloadUrl: storeUrls }),
+    },
+    author,
+  ],
+};
+---
+
+<!doctype html>
+<html lang={locale.lang}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    {
+      locales.map((other) => (
+        <link rel="alternate" hreflang={other.lang} href={address(pagePath(other, page))} />
+      ))
+    }
+    <link rel="alternate" hreflang="x-default" href={address(pagePath(defaultLocale, page))} />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <meta name="theme-color" content="#f5f2ec" />
+    <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/icon-96.png" type="image/png" sizes="96x96" />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Panoplie" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={shareImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`Panoplie - ${texts.home.heading}`} />
+    <meta property="og:locale" content={locale.openGraph} />
+    {
+      locales
+        .filter((other) => other !== locale)
+        .map((other) => <meta property="og:locale:alternate" content={other.openGraph} />)
+    }
+    <meta name="twitter:card" content="summary_large_image" />
+    <script
+      is:inline
+      type="application/ld+json"
+      set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')}
+    />
+    <script>
+      import '../scripts/arrival';
+      import '../scripts/language-menu';
+    </script>
+    <script
+      is:inline
+      defer
+      src={analytics.script}
+      data-website-id={analytics.websiteId}
+      data-domains={analytics.domains}
+      data-before-send={analytics.beforeSend}></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#content">{texts.common.skip}</a>
+    <slot />
+    <SiteFooter locale={locale} page={page} />
+  </body>
+</html>

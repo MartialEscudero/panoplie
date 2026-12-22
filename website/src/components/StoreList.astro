@@ -1,0 +1,43 @@
+---
+import { stores } from '../config';
+import type { Texts } from '../i18n';
+
+interface Props {
+  texts: Texts;
+}
+
+const { texts } = Astro.props;
+---
+
+<ul class="store-list" role="list" aria-label={texts.stores.label}>
+  {
+    stores.map((store) => (
+      <li class="store-list__item">
+        {store.url === null ? (
+          <button class="store store--soon" type="button" disabled>
+            <img
+              class="store__logo store__logo--soon"
+              src={store.logo}
+              width="28"
+              height="28"
+              alt=""
+            />
+            <span class="store__name">
+              <span class="visually-hidden">{texts.stores.add} </span>
+              {store.name}
+            </span>
+            <span class="store__note">{texts.stores.soon}</span>
+          </button>
+        ) : (
+          <a class="store" href={store.url}>
+            <img class="store__logo" src={store.logo} width="28" height="28" alt="" />
+            <span class="store__name">
+              <span class="visually-hidden">{texts.stores.add} </span>
+              {store.name}
+            </span>
+          </a>
+        )}
+      </li>
+    ))
+  }
+</ul>

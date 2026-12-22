@@ -1,0 +1,121 @@
+.export-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.5rem;
+}
+
+.export-actions__split {
+  display: flex;
+  gap: 0.0625rem;
+}
+
+.export-actions__download,
+.export-actions__toggle {
+  width: auto;
+  min-height: 2.25rem;
+  font-size: 0.8125rem;
+}
+
+.export-actions__download {
+  border-top-right-radius: 0;
+  border-bottom-right-radius: 0;
+}
+
+.export-actions__toggle {
+  padding: 0 0.5rem;
+  border-top-left-radius: 0;
+  border-bottom-left-radius: 0;
+}
+
+.export-actions__long {
+  @media (width < 48rem) {
+    display: none;
+  }
+}
+
+.export-actions__short {
+  display: none;
+
+  @media (width < 48rem) {
+    display: inline;
+  }
+}
+
+.export-menu {
+  position: fixed;
+  inset: 3.25rem 0.875rem auto auto;
+  width: 17rem;
+  max-width: calc(100vw - 1.75rem);
+  margin: 0;
+  padding: 0.5rem;
+  box-sizing: border-box;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-raised);
+  color: var(--color-text);
+}
+
+.export-menu__formats {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+  margin: 0 0 0.5rem;
+  padding: 0;
+  border: 0;
+}
+
+.export-menu__format {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  align-items: center;
+  column-gap: 0.625rem;
+  padding: 0.5rem 0.625rem;
+  border-radius: 0.5rem;
+  cursor: pointer;
+
+  &:hover {
+    background: var(--color-hover);
+  }
+}
+
+.export-menu__format--active {
+  background: var(--color-hover);
+}
+
+.export-menu__radio {
+  grid-row: span 2;
+  width: 1rem;
+  height: 1rem;
+  margin: 0;
+  accent-color: var(--color-accent);
+}
+
+.export-menu__name {
+  font-weight: 600;
+}
+
+.export-menu__help {
+  color: var(--color-muted);
+  font-size: 0.75rem;
+}
+
+.export-menu__quality {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.625rem;
+  font-size: 0.8125rem;
+}
+
+.export-menu__range {
+  flex-grow: 1;
+  min-width: 0;
+  accent-color: var(--color-accent);
+}
+
+.export-menu__value {
+  min-width: 2.75rem;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}

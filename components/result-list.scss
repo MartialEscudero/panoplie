@@ -1,0 +1,19 @@
+.result-list {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: var(--radius-card);
+  background: var(--color-surface);
+  box-shadow: var(--shadow-card);
+  list-style: none;
+}
+
+.result-list__item {
+  display: flex;
+  border-top: 0.0625rem solid var(--color-border);
+
+  &:first-child {
+    border-top: 0;
+  }
+}

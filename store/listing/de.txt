@@ -1,0 +1,59 @@
+Panoplie vereint die Alltagswerkzeuge für Webentwickler, SEO-Fachleute und Barrierefreiheitsprüfer in einer einzigen Erweiterung. Öffne sie neben einer Seite und prüfe Metadaten, Struktur, Barrierefreiheit oder Leistung, ohne ein Dutzend Erweiterungen zu installieren.
+
+26 WERKZEUGE, NACH THEMA SORTIERT
+
+SEO
+- SEO-Analyse: Title, description, canonical, robots, hreflang
+- Strukturierte Daten: JSON-LD-Blöcke der Seite, als Baum oder roh
+- Teilen-Vorschau: So sieht ein Link auf Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack und Discord aus
+- Defekte Links: Links mit Fehler, Weiterleitung oder fehlendem Anker
+- robots.txt und Sitemap: Zugriff der Robots auf die Seite und Sitemaps
+- HTTP-Header: Status, Weiterleitungen, Cache und Sicherheit der Seite
+
+Barrierefreiheit
+- Überschriftenkarte: Gliederung h1 bis h6 der Seite
+- Bilder ohne alt: Textalternativen von Bildern, SVG und Bereichen von Imagemaps
+- Landmarkenkarte: ARIA-Bereiche: Kopfbereich, Navigation, Hauptinhalt...
+- Kontrast: Kontrastverhältnis der Texte und Farbvergleich
+- Tab-Reihenfolge: Weg des Tastaturfokus
+- Zielgröße: Links und Schaltflächen unter 24 × 24 px
+- Formulare: Beschriftungen, autocomplete und Feldgruppen
+- Textabstände: WCAG-Textabstände anwenden und sehen, was bricht
+- Reflow bei 320 px: Die Seite 320 px breit anzeigen und horizontales Scrollen finden
+- Sehsimulation: Farbenblindheit, Achromatopsie und verschwommenes Sehen
+
+Entwicklung
+- JS und CSS deaktivieren: Die Seite ohne Skripte oder ohne Stile ansehen
+- Formulare ausfüllen: Ein Formular mit erfundenen Daten ausfüllen
+- Schriften: Verwendete und geladene Schriften und ihre Dateien
+- Wahrgenommene Leistung: LCP, CLS, INP und Ladezeiten der Seite
+
+Visuell
+- Screenshot: Sichtbare Seite, Bereich oder ganze Seite
+- Bildbearbeitung: Ein Bild von deinem Computer oder aus dem Web zuschneiden, beschriften oder unscharf machen
+- Farbpipette: Eine Farbe auf der Seite aufnehmen
+- Lineal und Raster: Abstände zwischen Blöcken messen und ein Spaltenraster anzeigen
+- Bearbeitbare Seite: Texte direkt auf der Seite korrigieren
+- Bild- und Videoinfos: Größe, Abmessungen und Metadaten einer allein geöffneten Mediendatei ansehen
+
+EIN BERICHT FÜR DIE GANZE SEITE
+
+Wähle die Prüfungen aus, die du brauchst, starte sie zusammen und exportiere das Ergebnis als Markdown oder PDF.
+
+PASST SICH DEINER ARBEITSWEISE AN
+
+- In der Seitenleiste oder in einem Popup, im hellen oder dunklen Modus
+- Favoriten und Profile halten deine wichtigsten Werkzeuge griffbereit
+- Für Tastatur und Screenreader ausgelegt
+- Auf Deutsch, Englisch, Französisch und Spanisch
+
+DEINE DATEN BLEIBEN IN DEINEM BROWSER
+
+- Kein Konto, keine Analyse, kein Tracking, keine Werbung
+- Panoplie liest eine Seite nur, wenn du es dort öffnest. Das automatische Lesen von Bildern und Videos ist optional und standardmäßig aus
+- Der Zugriff auf andere Websites ist optional und wird nur angefragt, wenn ein Werkzeug ihn braucht
+- Einige Werkzeuge senden Anfragen, um zu funktionieren, zum Beispiel um Links zu testen. Sie gehen nur an die geprüfte Website, ihre Ressourcen und die Adressen, auf die sie verlinkt
+
+KOSTENLOS UND OPEN SOURCE
+
+Panoplie steht unter der Mozilla Public License 2.0. Code lesen, ein Problem melden oder ein Werkzeug vorschlagen: https://github.com/MartialEscudero/panoplie

@@ -1,0 +1,5 @@
+.output/
+.wxt/
+website/dist/
+website/.astro/
+package-lock.json

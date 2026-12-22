@@ -1,0 +1,1829 @@
+{
+  "extName": "Panoplie",
+  "extDescription": "Everyday tools for web developers, SEO specialists and accessibility auditors, in one extension.",
+  "lang": "en",
+  "common": {
+    "newTab": "(new tab)",
+    "quoted": "\"$1\""
+  },
+  "nav": {
+    "back": "Back to tools",
+    "menu": "Tools menu",
+    "favorites": "Favorites",
+    "allTools": "All tools",
+    "manageFavorites": "Manage favorites on the home screen"
+  },
+  "home": {
+    "quickAccessEmpty": "Star tools to find them here.",
+    "search": "Search for a tool",
+    "noResults": "No tool matches \"$1\".",
+    "groupsLabel": "Tool families",
+    "groups": {
+      "seo": "SEO",
+      "accessibility": "Accessibility",
+      "development": "Development",
+      "visual": "Visual"
+    }
+  },
+  "welcome": {
+    "title": "Welcome to Panoplie",
+    "intro": "Your tools for the web, SEO and accessibility, all in one place.",
+    "question": "Which profile suits you?",
+    "help": "Its tools become your favorites, which you can change at any time.",
+    "profiles": {
+      "development": "Development",
+      "seo": "SEO",
+      "accessibility": "Accessibility",
+      "design": "Design",
+      "mixed": "A bit of everything"
+    },
+    "own": "My own choice",
+    "error": "Your choice could not be saved: $1",
+    "open": "Profiles",
+    "openHelp": "Choosing a profile replaces your favorites with its tools.",
+    "added": "Your favorites are now those of the “$1” profile.",
+    "complete": "Current profile"
+  },
+  "profiles": {
+    "create": "Create my own",
+    "createTitle": "New profile",
+    "editTitle": "Edit the profile",
+    "edit": "Edit the “$1” profile",
+    "unsaved": "Your current favorites are not in any profile. Save them to be able to get them back.",
+    "keep": "Save my favorites",
+    "name": "Profile name",
+    "nameMissing": "Give the profile a name.",
+    "tools": "Profile tools",
+    "toolsMissing": "Choose at least one tool.",
+    "save": "Save the profile",
+    "saved": "“$1” profile saved.",
+    "delete": "Delete the profile",
+    "confirmDelete": "Confirm the deletion",
+    "deleted": "“$1” profile deleted.",
+    "error": "Your profiles could not be saved: $1",
+    "loadError": "Your profiles could not be loaded: $1"
+  },
+  "setup": {
+    "title": "Make Panoplie yours",
+    "intro": "A few choices before you start. You can change them at any time.",
+    "features": "Recommended features",
+    "enableAll": "Turn all on",
+    "edit": {
+      "label": "Edit an image",
+      "help": "A brush shows on an image opened alone in a tab, even from your computer."
+    },
+    "info": {
+      "label": "Read the info of a media file",
+      "help": "Size, dimensions and metadata of an image or a video opened alone."
+    },
+    "done": "Let's go"
+  },
+  "tour": {
+    "open": "Guided tour",
+    "close": "Leave the tour",
+    "start": "Start",
+    "skip": "Skip",
+    "next": "Next",
+    "previous": "Previous",
+    "openTool": "Open the tool",
+    "done": "Finish",
+    "intro": {
+      "title": "A quick tour?",
+      "text": "In a few steps: find a tool, read its result and work faster."
+    },
+    "search": {
+      "title": "Find a tool",
+      "text": "Search by name or by purpose, or browse the four families below."
+    },
+    "tool": {
+      "title": "Open a tool",
+      "text": "Each tool works on the page open in the tab. Let's try the heading map."
+    },
+    "result": {
+      "title": "Read the result",
+      "text": "The figures sum up the page. Below come the details and, for each issue, how to fix it."
+    },
+    "protected": {
+      "title": "Protected page",
+      "text": "Panoplie cannot read this page: the browser protects its own pages and the stores. On another site, the result shows here."
+    },
+    "highlight": {
+      "title": "See it on the page",
+      "text": "Your turn: switch this on, and the headings are outlined on the page. Several tools show what they found this way."
+    },
+    "rescan": {
+      "title": "Analyze again",
+      "text": "Fixed something on the page? This button runs the analysis again. If you change page, click the Panoplie icon in the browser toolbar instead."
+    },
+    "menu": {
+      "title": "Switch tools",
+      "text": "This menu goes from one tool to another without coming back to the home screen. Your favorites come first."
+    },
+    "favorite": {
+      "title": "Keep your favorites",
+      "text": "The star puts a tool at the top of the home screen. The \"Edit\" button then lets you change the order."
+    },
+    "report": {
+      "title": "Check everything at once",
+      "text": "The full report gathers the analyses of the page in a single document, to copy, download or save as PDF."
+    },
+    "settings": {
+      "title": "Make it yours",
+      "text": "Theme, language, keyboard shortcut and backup are in the settings."
+    },
+    "display": {
+      "title": "Panel or popup",
+      "text": "This button switches between the side panel, which stays open next to the page, and the more compact popup."
+    },
+    "end": {
+      "title": "Over to you",
+      "text": "Open a site and run your first tool. This button shows the tour again whenever you want."
+    }
+  },
+  "favorites": {
+    "edit": "Edit",
+    "editLabel": "Edit favorites",
+    "editDone": "Done",
+    "remove": "Remove $1 from favorites",
+    "orderHelp": "Drag a tool to the place you want.",
+    "move": "Move $1",
+    "choosePlace": "Choose the new place of $1.",
+    "placeHere": "Put $1 in the place of $2",
+    "placeLast": "Put $1 last",
+    "moved": "$1: position $2 of $3.",
+    "toggle": "Favorite: $1",
+    "added": "$1 is in your favorites.",
+    "removed": "$1 is no longer in your favorites.",
+    "error": "The favorites could not be saved: $1",
+    "loadError": "The favorites could not be loaded: $1"
+  },
+  "tool": {
+    "comingSoon": "This tool is coming soon."
+  },
+  "tools": {
+    "seo": {
+      "name": "SEO analysis",
+      "short": "SEO",
+      "description": "Title, description, canonical, robots, hreflang"
+    },
+    "jsonLd": {
+      "name": "Structured data",
+      "short": "JSON-LD",
+      "description": "JSON-LD blocks of the page, as a tree or raw"
+    },
+    "sharePreview": {
+      "name": "Share preview",
+      "short": "Sharing",
+      "description": "Open Graph"
+    },
+    "headingMap": {
+      "name": "Heading map",
+      "short": "Headings",
+      "description": "The h1 to h6 outline of the page"
+    },
+    "tabOrder": {
+      "name": "Tab order",
+      "short": "Tab order",
+      "description": "Keyboard focus path"
+    },
+    "colorPicker": {
+      "name": "Color picker",
+      "short": "Picker",
+      "description": "Pick a color on the page"
+    },
+    "pageToggles": {
+      "name": "Disable JS and CSS",
+      "short": "JS and CSS",
+      "description": "View the page without scripts or styles"
+    },
+    "mediaInfo": {
+      "name": "Image and video info",
+      "short": "Media",
+      "description": "See the size, dimensions and metadata of a media file opened alone"
+    },
+    "imageAlt": {
+      "name": "Images without alt",
+      "short": "Alt",
+      "description": "Text alternatives of images, SVG and image map areas"
+    },
+    "landmarks": {
+      "name": "Landmarks map",
+      "short": "Landmarks",
+      "description": "ARIA regions: header, navigation, main content..."
+    },
+    "contrast": {
+      "name": "Contrast",
+      "short": "Contrast",
+      "description": "Contrast ratio of the texts and a color comparator"
+    },
+    "brokenLinks": {
+      "name": "Broken links",
+      "short": "Links",
+      "description": "Links that fail, redirect or point to a missing anchor"
+    },
+    "siteFiles": {
+      "name": "robots.txt and sitemap",
+      "short": "Robots",
+      "description": "Robots access to the page and site maps"
+    },
+    "httpHeaders": {
+      "name": "HTTP headers",
+      "short": "Headers",
+      "description": "Status, redirects, cache and security of the page"
+    },
+    "targetSize": {
+      "name": "Target size",
+      "short": "Targets",
+      "description": "Links and buttons under 24 × 24 px"
+    },
+    "forms": {
+      "name": "Forms",
+      "short": "Forms",
+      "description": "Labels, autocomplete and field groups"
+    },
+    "textSpacing": {
+      "name": "Text spacing",
+      "short": "Spacing",
+      "description": "Apply the WCAG text spacing and see what breaks"
+    },
+    "reflow": {
+      "name": "Reflow at 320 px",
+      "short": "Reflow",
+      "description": "Show the page 320 px wide and find horizontal scrolling"
+    },
+    "visionSimulator": {
+      "name": "Vision simulator",
+      "short": "Vision",
+      "description": "Color blindness, achromatopsia and blurred vision"
+    },
+    "fonts": {
+      "name": "Fonts",
+      "short": "Fonts",
+      "description": "Fonts used, loaded and their files"
+    },
+    "performance": {
+      "name": "Perceived performance",
+      "short": "Performance",
+      "description": "LCP, CLS, INP and page load times"
+    },
+    "capture": {
+      "name": "Screenshot",
+      "short": "Screenshot",
+      "description": "Visible page, area or full page"
+    },
+    "imageEditor": {
+      "name": "Image editor",
+      "short": "Edit image",
+      "description": "Crop, annotate or blur an image from your computer or the web"
+    },
+    "ruler": {
+      "name": "Ruler and grid",
+      "short": "Ruler",
+      "description": "Measure the space between blocks and show a column grid"
+    },
+    "formFiller": {
+      "name": "Form filler",
+      "short": "Fill forms",
+      "description": "Fill a form with made-up data"
+    },
+    "pageEditor": {
+      "name": "Editable page",
+      "short": "Edit page",
+      "description": "Correct texts right in the page"
+    }
+  },
+  "support": {
+    "cardTitle": "Does Panoplie save you time?",
+    "cardText": "Is Panoplie useful to you? A store review helps others find it.",
+    "rate": "Rate Panoplie",
+    "rateHint": "On your browser's store",
+    "rateSoon": "Available soon",
+    "report": "Report a problem",
+    "reportHint": "A bug, a translation error, an idea",
+    "hide": "Hide this message",
+    "hideError": "The message could not be hidden: $1"
+  },
+  "settings": {
+    "title": "Settings",
+    "displayMode": {
+      "legend": "Open Panoplie in",
+      "popup": "A popup",
+      "sidepanel": "The side panel",
+      "saved": "Saved: it applies the next time you click the icon.",
+      "error": "The setting could not be saved: $1",
+      "position": "Change the panel side",
+      "positionError": "The browser settings could not be opened: $1"
+    },
+    "theme": {
+      "legend": "Appearance",
+      "system": "System",
+      "light": "Light",
+      "dark": "Dark",
+      "saved": "Appearance saved.",
+      "error": "The appearance could not be saved: $1"
+    },
+    "language": {
+      "legend": "Language",
+      "system": "Browser",
+      "error": "The language could not be saved: $1",
+      "loadError": "The chosen language could not be read: $1"
+    },
+    "about": {
+      "title": "About",
+      "contribute": "Contribute on GitHub",
+      "by": "by",
+      "privacy": "No data collected",
+      "privacyHint": "The pages you inspect never leave your browser.",
+      "version": "Version $1",
+      "contributeHint": "Free and open source: your help is welcome"
+    },
+    "transfer": {
+      "title": "Settings backup",
+      "help": "A file with your settings, favorites and profiles, to import in another browser.",
+      "export": "Export",
+      "import": "Import",
+      "exported": "Settings exported.",
+      "exportError": "The settings could not be exported: $1",
+      "imported": "Settings imported.",
+      "importError": "The file could not be imported: $1"
+    },
+    "reset": {
+      "title": "Reset Panoplie",
+      "help": "Erases your settings, favorites, profiles and color history, then goes back to the welcome screen. Export your settings first if you want to keep them.",
+      "action": "Reset",
+      "confirm": "Erase everything permanently",
+      "error": "Panoplie could not be reset: $1"
+    },
+    "shortcut": {
+      "title": "Keyboard shortcut",
+      "none": "None",
+      "change": "Change the shortcut",
+      "readError": "The shortcut could not be read: $1",
+      "openError": "The shortcut settings could not open: $1"
+    },
+    "sections": {
+      "display": "Display",
+      "access": "Shortcut and backup"
+    },
+    "palette": {
+      "legend": "Theme",
+      "saved": "Theme saved.",
+      "error": "The theme could not be saved: $1",
+      "names": {
+        "atelier": "Workshop",
+        "ardoise": "Slate",
+        "contrast": "High contrast"
+      }
+    }
+  },
+  "scan": {
+    "loading": "Analyzing the page…",
+    "errorTitle": "Panoplie cannot read this page.",
+    "errorHelp": "Browser pages and stores are protected. If you switched tabs or pages, click the Panoplie icon again, then try again.",
+    "errorDetail": "Details: $1",
+    "retry": "Try again",
+    "rescan": "Analyze again"
+  },
+  "headingMap": {
+    "toggle": "Subheadings of “$1”",
+    "issues": {
+      "skip": "Skipped level: $1 followed by $2",
+      "empty": "Empty heading",
+      "hidden": "Hidden: ignored by screen readers",
+      "noH1": "The page has no h1 heading.",
+      "multipleH1": "The page has $1 h1 headings: check that this is intended."
+    },
+    "highlightAll": "Highlight all headings on the page",
+    "listLabel": "Page headings, in order",
+    "emptyName": "(empty heading)",
+    "ariaRole": "ARIA heading: role=\"heading\"",
+    "none": "No heading found on the page.",
+    "footnote": "Choosing a heading scrolls to it and outlines it on the page.",
+    "overlayError": "The headings could not be highlighted: $1",
+    "counters": {
+      "headings": "Headings",
+      "issues": "To review"
+    },
+    "guides": {
+      "skip": {
+        "title": "Skipped heading level",
+        "why": "Going from h2 to h4 suggests a missing section to people who navigate by headings.",
+        "fix": "Go down one level at a time. To change the text size, use CSS, not another level."
+      },
+      "empty": {
+        "title": "Empty heading",
+        "why": "An empty heading shows up with no text in the list of headings, which is confusing.",
+        "fix": "Give it some text, or remove the element if it only creates space."
+      },
+      "hidden": {
+        "title": "Hidden heading",
+        "why": "A heading hidden from assistive technologies does not exist for them: the structure they hear differs from the one shown.",
+        "fix": "Check that it is intended. For a heading that is read but not seen, use a visually-hidden class instead of display: none or aria-hidden."
+      },
+      "noH1": {
+        "title": "No h1",
+        "why": "The h1 states the subject of the page: without it, heading navigation has no starting point.",
+        "fix": "Add an h1 that sums up the page, usually its main title."
+      },
+      "multipleH1": {
+        "title": "Several h1",
+        "why": "Several h1 make the main subject of the page less clear.",
+        "fix": "Keep one h1 for the subject of the page and turn the others into h2."
+      }
+    }
+  },
+  "seo": {
+    "checksTitle": "Checks",
+    "reportTitle": "SEO analysis of $1",
+    "copy": "Copy report",
+    "copied": "Report copied.",
+    "copyError": "The report could not be copied: $1",
+    "analysisError": "The analysis could not be completed: $1",
+    "status": {
+      "pass": "Passed",
+      "warn": "To check",
+      "fail": "Problem"
+    },
+    "checks": {
+      "title": "Title",
+      "description": "Meta description",
+      "canonical": "Canonical",
+      "robots": "Robots",
+      "lang": "Page language",
+      "hreflang": "Hreflang"
+    },
+    "hreflangCaption": "Declared language versions",
+    "hreflangLang": "Language",
+    "hreflangUrl": "Address",
+    "footnote": "Widths are estimated in pixels with the Arial font, as in Google's desktop results. Google publishes no official limit: these are guidelines.",
+    "findings": {
+      "titleMissing": "No title: it is the heading shown in search results.",
+      "titleMultiple": "$1 title tags: only the first one counts.",
+      "titleTooShort": "$1 px, under $2 px: the title is a bit short to describe the page well.",
+      "titleTooLong": "$1 px for about $2 px available: Google may cut the title.",
+      "titleOk": "$1 px out of about $2 px: the title fits in full in Google.",
+      "descriptionMissing": "No meta description: Google builds one from the content.",
+      "descriptionMultiple": "$1 meta descriptions: only the first one counts.",
+      "descriptionTooShort": "$1 px, under $2 px: the description is a bit short to describe the page well.",
+      "descriptionTooLong": "$1 px for about $2 px available: Google may cut the description.",
+      "descriptionOk": "$1 px out of about $2 px: the description fits in full in Google.",
+      "canonicalMissing": "No canonical URL declared.",
+      "canonicalMultiple": "$1 canonical URLs: search engines may ignore all of them.",
+      "canonicalOtherPage": "Points to another page: $1",
+      "canonicalSelf": "Points to the page itself.",
+      "robotsDefault": "No robots meta tag: the page can be indexed and its links followed.",
+      "robotsNoindex": "noindex: the page asks not to be indexed.",
+      "robotsNofollow": "nofollow: the page asks for its links not to be followed.",
+      "robotsOk": "Directives: $1",
+      "langMissing": "No lang attribute on the html element. It is also a WCAG criterion (3.1.1).",
+      "langOk": "lang=\"$1\"",
+      "hreflangNone": "No language version declared.",
+      "hreflangNoDefault": "No x-default for other languages.",
+      "hreflangDuplicate": "The language $1 is declared more than once.",
+      "hreflangNoSelf": "The page does not list itself in its hreflang links.",
+      "hreflangOk": "$1 versions declared, including the page itself and an x-default."
+    },
+    "counters": {
+      "fail": "Problems",
+      "warn": "To review",
+      "pass": "Passed"
+    },
+    "content": {
+      "title": "Page content",
+      "words": "Words",
+      "images": "Images",
+      "internalLinks": "Internal links",
+      "externalLinks": "External links",
+      "nofollowLinks": "Nofollow links",
+      "headings": "Headings (h1 to h6)",
+      "levels": "Headings by level"
+    }
+  },
+  "jsonLd": {
+    "none": "No JSON-LD block on the page.",
+    "block": "Block $1",
+    "invalid": "Invalid JSON: $1",
+    "copy": "Copy",
+    "copyLabel": "Copy JSON-LD block $1",
+    "copied": "JSON-LD block $1 copied.",
+    "copyError": "The JSON-LD block could not be copied: $1",
+    "view": "Display of block $1",
+    "views": {
+      "tree": "Tree",
+      "raw": "Raw"
+    },
+    "treeLabel": "Tree of JSON-LD block $1",
+    "properties": "properties: $1",
+    "items": "items: $1",
+    "found": "JSON-LD blocks found: $1"
+  },
+  "sharePreview": {
+    "counters": {
+      "fail": "Issues",
+      "warn": "To check",
+      "pass": "Passed"
+    },
+    "status": {
+      "pass": "Passed:",
+      "warn": "To check:",
+      "fail": "Issue:"
+    },
+    "cards": {
+      "title": "Previews",
+      "facebook": "Facebook",
+      "x": "X (Twitter)",
+      "linkedin": "LinkedIn",
+      "bluesky": "Bluesky",
+      "whatsapp": "WhatsApp",
+      "imessage": "Messages (Apple)",
+      "telegram": "Telegram",
+      "slack": "Slack",
+      "discord": "Discord",
+      "from": "From $1",
+      "noTitle": "No title",
+      "noImage": "No image",
+      "imageError": "Image not found",
+      "imageAlt": "Shared image",
+      "unavailable": "This format does not exist on $1.",
+      "format": {
+        "auto": "Actual format",
+        "large": "Large image",
+        "small": "Small image",
+        "none": "No image",
+        "legend": "Preview format"
+      },
+      "theme": {
+        "legend": "Preview theme",
+        "light": "Light",
+        "dark": "Dark"
+      }
+    },
+    "checks": "Checks",
+    "findings": {
+      "titleOk": "og:title is set.",
+      "titleFallback": "No og:title: platforms use the page title instead.",
+      "titleMissing": "Neither og:title nor title: the cards will have no title.",
+      "descriptionOk": "og:description is set.",
+      "descriptionFallback": "No og:description: platforms use the meta description, when they do.",
+      "descriptionMissing": "Neither og:description nor meta description: the cards will have no description.",
+      "imageOk": "og:image is set.",
+      "imageMissing": "No og:image: shared links will show no image.",
+      "imageRelative": "og:image is not a full address ($1): Facebook and LinkedIn will not find it.",
+      "imageAltOk": "og:image:alt describes the image.",
+      "imageAltMissing": "No og:image:alt: the shared image has no text alternative.",
+      "urlOk": "og:url is set.",
+      "urlMissing": "No og:url: platforms keep the shared address, parameters included.",
+      "typeOk": "og:type: $1.",
+      "typeMissing": "No og:type: Facebook treats the page as a website.",
+      "siteNameOk": "og:site_name: $1.",
+      "siteNameMissing": "No og:site_name: Slack and Discord show the domain instead of the site name.",
+      "cardOk": "twitter:card: $1.",
+      "cardMissing": "No twitter:card: X shows a small card (summary).",
+      "cardUnknown": "twitter:card has an unknown value ($1): X shows a small card (summary).",
+      "imageUnreachable": "The image could not be loaded: $1",
+      "imageTooSmall": "$1 px image, under the $2 px minimum: Facebook and LinkedIn will not show it.",
+      "imageSmall": "$1 px image, under the recommended $2 px: it will look blurry or small.",
+      "imageSizeOk": "$1 px image: the size is right.",
+      "imageRatio": "$1:1 ratio, far from the expected 1.91:1: the image will be cropped.",
+      "imageHeavy": "$1 image, over $2: X will not show it."
+    },
+    "image": {
+      "title": "Shared image",
+      "none": "No image to share.",
+      "address": "Address",
+      "alt": "Text alternative",
+      "noAlt": "None",
+      "dimensions": "Dimensions",
+      "pixels": "$1 px",
+      "ratio": "Ratio",
+      "ratioValue": "$1:1",
+      "weight": "Weight",
+      "weightError": "Unavailable: $1",
+      "loading": "Loading the image…",
+      "loadError": "The image could not be loaded: $1"
+    },
+    "tags": {
+      "title": "Tags",
+      "caption": "Open Graph and Twitter tags of the page",
+      "key": "Tag",
+      "value": "Value",
+      "none": "No Open Graph or Twitter tag on the page.",
+      "copy": "Copy the tags",
+      "copied": "Tags copied.",
+      "copyError": "The tags could not be copied: $1"
+    }
+  },
+  "tabOrder": {
+    "counters": {
+      "stops": "Tab stops",
+      "positive": "Positive tabindex",
+      "issues": "Issues to check"
+    },
+    "calculatedTitle": "Calculated path",
+    "showAll": "Show the path on the page",
+    "listLabel": "Focusable elements, in tab order",
+    "emptyName": "(no accessible name)",
+    "none": "No element of the page can be reached with the Tab key.",
+    "issues": {
+      "positiveTabindex": "tabindex=\"$1\": comes before the natural order of the page (WCAG 2.4.3).",
+      "ariaHidden": "Inside aria-hidden=\"true\": takes focus but stays silent for screen readers (WCAG 4.1.2).",
+      "invisible": "Invisible without focus: check that it shows up when it receives focus (WCAG 2.4.7).",
+      "noName": "No accessible name (WCAG 4.1.2)."
+    },
+    "recordTitle": "Actual path",
+    "recordHelp": "Click in the page, then press Tab and Shift+Tab: each element that receives focus is added here and on the page.",
+    "recordStart": "Record the path",
+    "recordStop": "Stop recording",
+    "recordCount": "Recorded elements: $1",
+    "recordListLabel": "Elements that received focus, in order",
+    "recordUnknown": "Not in the calculated path: focus moved by a script, or element added after the analysis.",
+    "recordInterrupted": "Recording stopped: the page was reloaded or closed.",
+    "recordNeedsPanel": "Recording needs the side panel, because the popup closes as soon as you click in the page. Choose the side panel in Settings.",
+    "recordUnavailable": "Recording is not available in this browser, which has no side panel.",
+    "overlayError": "The path could not be shown: $1",
+    "footnote": "Order calculated from the DOM and tabindex values. Content inside iframes and Shadow DOM is not explored, and the accessible name is an estimate.",
+    "options": {
+      "title": "Display options",
+      "show": "Show on the page",
+      "dots": "Numbered dots",
+      "path": "Path line",
+      "boxes": "Outlines around elements",
+      "saveError": "The option could not be saved: $1",
+      "loadError": "The display options could not be read, the default options are used: $1"
+    },
+    "showOnPage": "Show on the page",
+    "showOnPageHelp": "The popup closes and the path stays visible. Escape clears it.",
+    "guides": {
+      "positiveTabindex": {
+        "title": "Positive tabindex",
+        "why": "A tabindex above 0 puts the element before all the others: the focus order no longer follows the reading order.",
+        "fix": "Remove the tabindex or set it to 0, and reorder the HTML so that the code order follows the visual order."
+      },
+      "ariaHidden": {
+        "title": "Focus inside aria-hidden",
+        "why": "The element takes the focus but screen readers do not announce it: the user lands on a silent element.",
+        "fix": "Remove aria-hidden, or make the area inert with the inert attribute."
+      },
+      "invisible": {
+        "title": "Invisible focus",
+        "why": "If the element stays invisible when it takes the focus, keyboard users lose track of where they are.",
+        "fix": "Show the element when it has the focus, like a skip link."
+      },
+      "noName": {
+        "title": "Element with no name",
+        "why": "A control with no name is announced only by its role, for example \"button\", without saying what it does.",
+        "fix": "Add visible text, or an aria-label for an icon-only button."
+      }
+    }
+  },
+  "colorPicker": {
+    "pick": "Pick",
+    "cancel": "Cancel",
+    "helpPage": "Click the page to pick and copy the HEX · Arrows and Enter with the keyboard · Escape cancels",
+    "helpScreen": "Click anywhere on the screen to pick and copy the HEX · Escape cancels",
+    "popupNote": "The window closes while you pick, then opens again on the picked color. If it does not, click the Panoplie icon.",
+    "pageHelp": "Click to pick a color · Escape to cancel",
+    "pageCopied": "copied",
+    "pageNotCopied": "picked (copy failed)",
+    "cancelled": "Picking cancelled.",
+    "copied": "$1 copied to the clipboard.",
+    "copyError": "$1 picked, but the copy failed: $2",
+    "copyFailed": "$1 could not be copied: $2",
+    "pickError": "The color could not be picked: $1",
+    "saveError": "The history could not be saved: $1",
+    "historyLoadError": "The history could not be read: $1",
+    "currentTitle": "Picked color",
+    "none": "No color picked yet",
+    "copyLabel": "Copy $1",
+    "historyTitle": "History",
+    "clearHistory": "Clear history",
+    "historyCleared": "History cleared."
+  },
+  "displaySwitch": {
+    "toSidePanel": "Open in the side panel",
+    "toPopup": "Switch to the popup",
+    "error": "The display could not be changed: $1",
+    "close": "Close the side panel",
+    "closeError": "The side panel could not be closed: $1"
+  },
+  "pageChange": {
+    "title": "The page has changed",
+    "close": "Keep the previous analysis",
+    "outdated": "The results shown are for the previous page.",
+    "actionBefore": "Click the Panoplie icon",
+    "actionAfter": "in the browser toolbar to analyze the new page."
+  },
+  "pageToggles": {
+    "error": "The change failed. Detail: $1",
+    "javascript": {
+      "title": "JavaScript",
+      "label": "Disable JavaScript on $1",
+      "help": "The page reloads on each change. The setting applies to this site in this tab, until the tab is closed.",
+      "noscript": "Scripts are blocked by a security policy (CSP): unlike in a browser without JavaScript, noscript content does not show. Frames from other sites keep their scripts.",
+      "unsupportedBrowser": "This browser does not let extensions block the scripts of a page.",
+      "unsupportedPage": "Only web pages (http and https) can be reloaded without JavaScript.",
+      "siteAccess": "Firefox only blocks the scripts of a site with access to that site: Panoplie asks for it when blocking. Once JavaScript is back on, it gives it back when you close Panoplie or leave the site.",
+      "refused": "Access to $1 was refused: JavaScript stays on for this page."
+    },
+    "css": {
+      "title": "CSS",
+      "label": "Disable the page CSS",
+      "help": "The page keeps only the browser default styles. They come back when you enable the CSS again or reload the page.",
+      "attributes": "Sizes set by HTML attributes, such as width on an image, are removed too. SVG keeps its styles.",
+      "noAccess": "Panoplie lost access to this page when it reloaded. Click the Panoplie icon again to be able to disable the CSS. Detail: $1"
+    }
+  },
+  "mediaInfo": {
+    "label": "Show info on images and videos opened alone",
+    "help": "A Panoplie bubble appears at the bottom right of the tab. Click it to see the size, dimensions and metadata of the media.",
+    "page": {
+      "bubble": "Media info (Panoplie)",
+      "title": "Media info",
+      "hide": "Hide the info",
+      "expand": "Show larger",
+      "close": "Close",
+      "loading": "Reading the media…",
+      "error": "The info could not be read.",
+      "file": "File",
+      "type": "Type",
+      "weight": "Size",
+      "dimensions": "Dimensions",
+      "duration": "Duration",
+      "unavailable": "Unavailable",
+      "metadata": "Metadata",
+      "noMetadata": "No metadata found.",
+      "metadataError": "The metadata could not be read.",
+      "location": "GPS position",
+      "locationWarning": "This image reveals where it was taken.",
+      "allMetadata": "All metadata",
+      "map": "View on $1"
+    },
+    "metadata": {
+      "camera": "Camera",
+      "lens": "Lens",
+      "taken": "Taken",
+      "exposure": "Exposure",
+      "aperture": "Aperture",
+      "iso": "ISO",
+      "focal": "Focal length",
+      "software": "Software",
+      "author": "Author",
+      "copyright": "Copyright"
+    },
+    "mapProvider": {
+      "legend": "Map service",
+      "help": "The \"View on …\" link opens this service when an image holds a GPS position.",
+      "error": "The map service could not be saved: $1",
+      "loadError": "The map service could not be read: $1"
+    },
+    "example": "See a sample",
+    "exampleAlt": "AI-generated sample image: the Eiffel Tower seen from the Champ de Mars"
+  },
+  "mediaBadge": {
+    "permission": "Turning it on asks for access to all sites, because Panoplie must find these tabs on its own. It only reads images and videos opened alone, and nothing leaves your browser.",
+    "reload": "Tabs that are already open follow this after a reload.",
+    "refused": "Access was not granted: nothing will show on images.",
+    "error": "The change failed. Detail: $1",
+    "files": "For images on your computer, the browser asks for one more permission: turn on “Allow access to file URLs” on the page of the extension.",
+    "filesFirefox": "One more step for the images of your computer: recent versions of Firefox block them by default. Open about:addons, then Panoplie, then Permissions, turn on “Access local files on your computer”, and reload the image.",
+    "openExtension": "Open the extension page"
+  },
+  "capture": {
+    "commands": {
+      "visible": "Capture the visible page",
+      "zone": "Capture a precise area",
+      "page": "Capture the full page"
+    },
+    "modes": {
+      "visible": "Visible page",
+      "zone": "Precise area",
+      "page": "Full page"
+    },
+    "delay": {
+      "legend": "Delay",
+      "none": "None",
+      "seconds": "$1 s"
+    },
+    "error": "The capture failed. Click the Panoplie icon from the page to capture, then try again. Browser and store pages cannot be captured. Detail: $1",
+    "errors": {
+      "tabChanged": "The tab is no longer shown. Keep it in front during the capture."
+    },
+    "zone": {
+      "help": "Click a block or draw a frame. Enter: capture.",
+      "parent": "Parent block"
+    },
+    "cancel": "Cancel",
+    "close": "Close",
+    "loading": "Capturing the page…"
+  },
+  "imageEditor": {
+    "badge": {
+      "label": "Edit button on images",
+      "help": "A brush button shows on an image opened alone in a tab, to edit it here.",
+      "button": "Edit the image (Panoplie)"
+    },
+    "drop": {
+      "text": "Drop an image here, or paste it.",
+      "choose": "Choose",
+      "error": "The image could not be opened. Detail: $1",
+      "chooseImage": "Choose or paste an image",
+      "paste": "Paste an image",
+      "clipboardRefused": "The browser did not give access to the clipboard. Paste the image here with Ctrl+V, or Cmd+V on a Mac.",
+      "noImage": "There is no image in the clipboard. Copy an image, then try again."
+    },
+    "title": "Image editor",
+    "loading": "Opening the image…",
+    "gone": "This image is no longer available: Panoplie keeps no capture. Take it again or open an image.",
+    "unreadable": "This file is not an image the browser can read.",
+    "localFile": "The local file could not be read. Allow Panoplie to access file URLs on the extensions page.",
+    "reduced": "The image was too large for the browser: it was reduced to $1% of its size.",
+    "cut": "Very long page: the capture stops after 40 screens.",
+    "fileName": "File name",
+    "toolbar": "Tools",
+    "tools": {
+      "select": "Select",
+      "crop": "Crop",
+      "arrow": "Arrow",
+      "rect": "Rectangle",
+      "ellipse": "Ellipse",
+      "pen": "Freehand",
+      "highlight": "Highlighter",
+      "text": "Text",
+      "step": "Numbered step",
+      "blur": "Blur"
+    },
+    "selectHelp": "Click an item to move or change it.",
+    "remove": "Delete",
+    "removed": "Item deleted.",
+    "cancel": "Cancel",
+    "color": "Color",
+    "colors": {
+      "red": "Red",
+      "orange": "Orange",
+      "yellow": "Yellow",
+      "green": "Green",
+      "blue": "Blue",
+      "black": "Black",
+      "white": "White",
+      "other": "Other color"
+    },
+    "strokes": {
+      "legend": "Stroke thickness",
+      "small": "Thin",
+      "medium": "Medium",
+      "large": "Thick"
+    },
+    "textSizes": {
+      "legend": "Size",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large"
+    },
+    "blurStrength": "Blur strength",
+    "blurHelp": "Draw a rectangle over what must be hidden. For a password or a card number, crop the image instead.",
+    "ratios": {
+      "legend": "Proportions",
+      "free": "Free",
+      "square": "Square"
+    },
+    "stage": "Image to edit, $1 × $2 pixels",
+    "stageHelp": "Enter adds the item of the chosen tool. The arrow keys move the selected item, Shift and the arrow keys resize it, Delete removes it. Hold Shift while drawing for a straight line, a square or a circle.",
+    "textLabel": "Text to write on the image",
+    "undo": "Undo",
+    "redo": "Redo",
+    "zoomOut": "Zoom out",
+    "zoomIn": "Zoom in",
+    "fit": "Fit",
+    "realSize": "Actual size, 100 %",
+    "copy": "Copy",
+    "copied": "Image copied.",
+    "copyError": "The copy failed. Detail: $1",
+    "copyUnsupported": "This browser cannot copy an image. Download it instead.",
+    "download": "Download as $1",
+    "downloaded": "Image downloaded as $1.",
+    "downloadError": "The download failed. Detail: $1",
+    "chooseFormat": "Choose the format",
+    "format": "Format",
+    "formats": {
+      "png": "Lossless, the sharpest",
+      "jpeg": "Light, for photos",
+      "webp": "The lightest, for the web",
+      "pdf": "A single page, to share or print"
+    },
+    "quality": "Quality",
+    "formatTooLarge": "$1 images cannot exceed $2 pixels per side. Choose PNG or crop the image.",
+    "formatUnsupported": "This browser cannot write the $1 format.",
+    "choiceError": "The chosen format could not be saved: $1"
+  },
+  "mapProviders": {
+    "openStreetMap": "OpenStreetMap",
+    "googleMaps": "Google Maps",
+    "appleMaps": "Apple Maps",
+    "bingMaps": "Bing Maps"
+  },
+  "report": {
+    "title": "Full report",
+    "intro": "Choose the sections of the report. It opens in a new tab, where you can download it as PDF or Markdown, copy it or print it.",
+    "sections": "Report sections",
+    "generate": "Generate the report",
+    "working": "Generating the report…",
+    "noSection": "Choose at least one section.",
+    "error": "The report could not be generated: $1",
+    "note": "The report stays available until the browser closes. It is built in your browser and sent nowhere.",
+    "pageTitle": "Panoplie report",
+    "documentTitle": "Panoplie report - $1",
+    "page": "Page",
+    "pageName": "Page title",
+    "untitled": "(untitled)",
+    "date": "Date",
+    "types": "Types",
+    "labelled": "$1: $2",
+    "previews": "Previews",
+    "skip": "Skip to content",
+    "copy": "Copy as Markdown",
+    "copied": "Report copied as Markdown.",
+    "copyError": "The report could not be copied: $1",
+    "download": "Download the Markdown",
+    "downloaded": "File $1 downloaded.",
+    "pdf": "Download the PDF",
+    "print": "Print",
+    "pdfWorking": "Creating the PDF…",
+    "pdfError": "The PDF could not be created: $1",
+    "pdfMissing": "Its font does not have these characters: $1. To keep them, use “Print”, then save as PDF.",
+    "loading": "Loading the report…",
+    "loadError": "The report could not be opened: $1",
+    "summary": "Summary",
+    "contents": "Contents",
+    "totals": {
+      "fail": "Problems",
+      "warn": "To check",
+      "pass": "Passed"
+    },
+    "counts": {
+      "fail": "Problems: $1",
+      "warn": "To check: $1",
+      "pass": "Passed: $1"
+    },
+    "footer": "Report generated by the Panoplie extension $1",
+    "backToTop": "Back to top",
+    "priorities": "Fix first",
+    "noProblem": "No problem found.",
+    "code": "Show the code"
+  },
+  "imageAlt": {
+    "count": "Images: $1",
+    "summary": {
+      "fail": "Errors: $1",
+      "warn": "To check: $1",
+      "decorative": "Decorative: $1",
+      "pass": "Correct: $1"
+    },
+    "status": {
+      "fail": "Error",
+      "warn": "To check",
+      "decorative": "Decorative",
+      "pass": "Correct"
+    },
+    "issues": {
+      "missing": "Missing alt attribute: screen readers often read the file name instead.",
+      "titleOnly": "No alt attribute, only a title: prefer an alt.",
+      "emptyInControl": "Only image of a link or button, with an empty alt: the control has no name.",
+      "unnamed": "Image without an accessible name: add an aria-label, a <title>, or aria-hidden=\"true\" when it is decorative.",
+      "fileName": "The text looks like a file name.",
+      "generic": "Text too generic to describe the image.",
+      "tooLong": "Text longer than 150 characters: a long description fits better elsewhere.",
+      "decorative": "Treated as decorative: check that it carries no information.",
+      "ignored": "Hidden from assistive technologies.",
+      "ok": "Alternative present."
+    },
+    "kinds": {
+      "img": "Image <img>",
+      "input": "Image button <input type=\"image\">",
+      "area": "Image map area <area>",
+      "svg": "SVG image",
+      "role": "role=\"img\" element"
+    },
+    "emptyAlt": "(empty alt)",
+    "noName": "(no text)",
+    "notRendered": "not displayed",
+    "highlightAll": "Highlight every image in the page",
+    "showThumbnails": "Show thumbnails (each image is downloaded again)",
+    "listLabel": "Images of the page",
+    "none": "No image found in the page.",
+    "allGood": "No image to fix or check.",
+    "footnote": "Choosing an image scrolls to it and outlines it in the page.",
+    "overlayError": "The images could not be highlighted: $1",
+    "counters": {
+      "fail": "Errors",
+      "warn": "To review",
+      "decorative": "Decorative",
+      "pass": "Correct"
+    },
+    "filters": {
+      "legend": "Filter the images",
+      "all": "All",
+      "fail": "Errors",
+      "warn": "To review"
+    },
+    "noneFailing": "No image with an error.",
+    "noneToReview": "No image to review.",
+    "guides": {
+      "missing": {
+        "title": "Missing alt attribute",
+        "why": "Without alt, screen readers often read the file name, which means nothing to the user.",
+        "fix": "Add an alt that gives the information of the image, or alt=\"\" if it is purely decorative."
+      },
+      "titleOnly": {
+        "title": "Only a title",
+        "why": "Screen readers do not read the title reliably, and it only shows on mouse hover.",
+        "fix": "Put the text in the alt attribute and remove the title if it repeats it."
+      },
+      "emptyInControl": {
+        "title": "Link or button with no name",
+        "why": "When the image is the only content of a link or a button, its alt becomes the name of the control: empty, the control is announced with no name.",
+        "fix": "Describe the destination or the action in the alt, or give the link or button an aria-label."
+      },
+      "unnamed": {
+        "title": "SVG or role=\"img\" with no name",
+        "why": "An SVG image with no name is skipped or announced as \"image\" without saying what it shows.",
+        "fix": "Add role=\"img\" and an aria-label. If it is decorative, add aria-hidden=\"true\"."
+      },
+      "fileName": {
+        "title": "File name used as text",
+        "why": "A name like IMG_2041.jpg gives no information to the person listening.",
+        "fix": "Replace it with a description of what the image shows."
+      },
+      "generic": {
+        "title": "Text too generic",
+        "why": "\"Image\" or \"logo\" alone says nothing more: the screen reader already announces an image.",
+        "fix": "Describe the content or the purpose. For a logo, give the name of the organization."
+      },
+      "tooLong": {
+        "title": "Text too long",
+        "why": "An alt over 150 characters is tiring to listen to and cannot be browsed like text.",
+        "fix": "Keep the alt short and put the detailed description in the page, for example in a <figcaption>."
+      }
+    }
+  },
+  "landmarks": {
+    "count": "Landmarks: $1",
+    "roles": {
+      "banner": "Banner",
+      "navigation": "Navigation",
+      "search": "Search",
+      "main": "Main",
+      "complementary": "Complementary",
+      "region": "Region",
+      "form": "Form",
+      "contentinfo": "Content info"
+    },
+    "issues": {
+      "noMain": "No main landmark in the page.",
+      "multiple": "The page has $1 \"$2\" landmarks: only one is expected.",
+      "outside": "Visible texts outside any landmark: $1. People who move by landmarks may miss them.",
+      "unnamed": "Landmark of a repeated type without a name: give it an aria-label to tell it apart.",
+      "sameName": "Same name as another landmark of this type.",
+      "nested": "This landmark should not be placed inside another landmark."
+    },
+    "boxLabel": "$1: $2",
+    "unnamed": "(no name)",
+    "notRendered": "not displayed",
+    "highlightAll": "Highlight every landmark in the page",
+    "listLabel": "Landmarks of the page, in order",
+    "none": "No landmark found in the page.",
+    "footnote": "Choosing a landmark scrolls to it and outlines it in the page.",
+    "overlayError": "The landmarks could not be highlighted: $1",
+    "counters": {
+      "landmarks": "Landmarks",
+      "issues": "To review"
+    },
+    "guides": {
+      "noMain": {
+        "title": "No main content",
+        "why": "The main landmark lets people jump straight to the content: without it, they go through the header and menus on every page.",
+        "fix": "Wrap the main content in a single <main> element."
+      },
+      "multiple": {
+        "title": "Duplicate landmark",
+        "why": "Several main, banner or contentinfo at the same level blur the map of the page.",
+        "fix": "Keep one main, one page header and one page footer. A <header> inside an <article> is not a landmark."
+      },
+      "outside": {
+        "title": "Text outside landmarks",
+        "why": "Text outside any landmark is skipped by people who move from landmark to landmark.",
+        "fix": "Put all visible content in header, nav, main, aside or footer."
+      },
+      "unnamed": {
+        "title": "Unnamed landmarks of the same type",
+        "why": "Two nav with no name are both announced as \"navigation\": there is no way to tell which one to pick.",
+        "fix": "Give each one a name with aria-label or aria-labelledby."
+      },
+      "sameName": {
+        "title": "Landmarks with the same name",
+        "why": "Two landmarks of the same type with the same name cannot be told apart.",
+        "fix": "Give each one a different name that describes its role."
+      },
+      "nested": {
+        "title": "Misplaced landmark",
+        "why": "A main, banner or contentinfo inside another landmark loses its meaning and makes navigation harder.",
+        "fix": "Put the main, the page header and the page footer directly in body."
+      }
+    }
+  },
+  "contrast": {
+    "ratio": "Ratio $1:1",
+    "overlayError": "The texts could not be highlighted: $1",
+    "comparator": {
+      "title": "Compare two colors",
+      "foreground": "Text",
+      "background": "Background",
+      "swatch": "Choose the color: $1",
+      "pick": "Pick the color in the page: $1",
+      "pickError": "The color could not be picked: $1",
+      "invalid": "Enter a hexadecimal color, for example #1f2430.",
+      "swap": "Swap text and background",
+      "sampleNormal": "Body text at 16 pixels",
+      "sampleLarge": "Large text",
+      "pass": "Pass",
+      "fail": "Fail",
+      "criteria": {
+        "aaNormal": "AA, body text ($1:1)",
+        "aaLarge": "AA, large text ($1:1)",
+        "aaaNormal": "AAA, body text ($1:1)",
+        "aaaLarge": "AAA, large text ($1:1)",
+        "ui": "Components and graphics ($1:1)"
+      }
+    },
+    "audit": {
+      "title": "Texts of the page",
+      "summary": {
+        "fail": "Too low: $1",
+        "unknown": "To check: $1",
+        "pass": "Enough: $1"
+      },
+      "verdict": {
+        "fail": "Too low: $1:1 expected",
+        "unknown": "Image or gradient background: to check ($1:1 expected)",
+        "pass": "Enough: $1:1 expected"
+      },
+      "colors": "Text $1 on $2",
+      "large": "large text",
+      "texts": "Texts: $1",
+      "compare": "Open in the comparator",
+      "highlightFailures": "Highlight the texts with too low contrast",
+      "truncated": "Only the first $1 texts were analyzed.",
+      "none": "No visible text found in the page.",
+      "footnote": "The background is computed from background colors: images, gradients, shadows and overlapping elements are not measured.",
+      "unmeasured": "Ratio not measurable",
+      "textColor": "Text $1",
+      "counters": {
+        "fail": "Too low",
+        "unknown": "To review",
+        "pass": "Sufficient"
+      },
+      "filters": {
+        "legend": "Filter the contrasts",
+        "all": "All",
+        "fail": "Too low",
+        "unknown": "To review"
+      },
+      "noneFailing": "No contrast too low.",
+      "noneToReview": "No text to review."
+    },
+    "guides": {
+      "fail": {
+        "title": "Insufficient contrast",
+        "why": "Text too pale on its background is hard to read for people with low vision, older people, and anyone in bright sunlight.",
+        "fix": "Darken the text or lighten the background up to at least 4.5:1, or 3:1 for large text (24 px, or 18.66 px bold)."
+      },
+      "unknown": {
+        "title": "Contrast to review",
+        "why": "On an image, a gradient or a transparent background, the real background color cannot be computed.",
+        "fix": "Check with the color picker and the comparator. On an image, put a solid or semi-opaque background behind the text."
+      }
+    }
+  },
+  "brokenLinks": {
+    "status": {
+      "broken": "Broken",
+      "error": "Unreachable",
+      "missingTarget": "Missing anchor",
+      "restricted": "Restricted",
+      "redirect": "Redirected",
+      "skipped": "Not tested",
+      "ok": "Valid",
+      "unchecked": "Not checked",
+      "other": "Not checkable"
+    },
+    "detail": {
+      "code": "HTTP response $1",
+      "redirect": "Redirects to $1",
+      "hiddenRedirect": "Redirects to another site, which the extension cannot read.",
+      "error": "Error: $1",
+      "skipped": "Not tested: this link seems to act as soon as it opens (unsubscribe, sign-in, confirmation). Check it yourself."
+    },
+    "checkInternal": "Check the site links ($1)",
+    "recheckInternal": "Check the site links again ($1)",
+    "checkExternal": "Also check external links ($1)",
+    "recheckExternal": "Check external links again ($1)",
+    "externalNote": "The browser will ask for access to the sites involved ($1), removed after the check. Requests leave from your browser, without cookies.",
+    "refused": "Access to the external sites was refused: their links are not checked.",
+    "checkError": "The check failed: $1",
+    "listLabel": "Links of the page, grouped by address",
+    "noText": "(link without text)",
+    "notChecked": "Start a check to see the failing links. In-page anchors are already checked.",
+    "allGood": "No failing link.",
+    "truncated": "Only the first $1 addresses of each group are checked.",
+    "footnote": "Each address is requested without cookies: a members-only page shows as restricted. Choosing a link outlines it in the page.",
+    "overlayError": "The link could not be highlighted: $1",
+    "counters": {
+      "problems": "Problems",
+      "review": "To review",
+      "ok": "Valid"
+    },
+    "uncheckedCount": "Addresses not checked: $1",
+    "otherCount": "Outside the web (email, phone…): $1",
+    "progress": "$1 of $2 addresses checked",
+    "filters": {
+      "legend": "Filter the links",
+      "problems": "Problems",
+      "review": "To review",
+      "all": "All"
+    },
+    "occurrences": "Links to this address in the page: $1",
+    "none": "No link in the page.",
+    "noneToReview": "No link to review."
+  },
+  "siteFiles": {
+    "loading": "Reading robots.txt and the sitemaps...",
+    "notWeb": "This tool only works on web pages (http or https).",
+    "error": "The files could not be read: $1",
+    "fetchError": "File unreachable: $1",
+    "httpCode": "HTTP response $1",
+    "robots": {
+      "missing": "No robots.txt (404): every robot may crawl the site.",
+      "html": "robots.txt is served as HTML: check that it is not an error page.",
+      "anyRobot": "Every robot (*)",
+      "allowed": "$1: page allowed",
+      "allowedBy": "$1: page allowed by \"$2\"",
+      "blockedBy": "$1: page blocked by \"$2\"",
+      "unknownLines": "Unrecognized line numbers: $1",
+      "content": "Show the file ($1 lines)",
+      "lineRule": "Applied rule",
+      "lineUnknown": "Not recognized",
+      "truncated": "Only the first $1 lines are shown."
+    },
+    "sitemaps": {
+      "title": "Sitemaps",
+      "copy": "robots.txt declares this sitemap on another site ($1). The file at the same path was read here.",
+      "declared": "Sitemaps declared in robots.txt: $1",
+      "guessed": "No sitemap declared in robots.txt: the /sitemap.xml address is tried.",
+      "missing": "Sitemap not found (404).",
+      "invalid": "Invalid XML: $1",
+      "index": "Sitemap index: $1 sitemaps",
+      "urls": "Addresses: $1",
+      "listed": "This page is listed in the sitemap.",
+      "notListed": "This page is not listed in this sitemap.",
+      "notRead": "Sitemaps not read (another site or beyond the first 3)",
+      "kindIndex": "Index",
+      "kindUrlset": "Sitemap",
+      "statUrls": "Addresses",
+      "statSitemaps": "Sitemaps",
+      "statPage": "This page",
+      "present": "Listed",
+      "absent": "Not listed",
+      "children": "Sitemaps of the index ($1)"
+    },
+    "openFile": "Open $1",
+    "verdict": {
+      "allowed": "Page allowed for the robots tested",
+      "blocked": "Page blocked for $1",
+      "missing": "No robots.txt: the page is allowed for every robot",
+      "unreadable": "robots.txt could not be read"
+    },
+    "table": {
+      "caption": "Access to this page, robot by robot",
+      "robot": "Robot",
+      "access": "Access",
+      "rule": "Applied rule",
+      "allowed": "Allowed",
+      "blocked": "Blocked",
+      "noRule": "No rule"
+    }
+  },
+  "httpHeaders": {
+    "notWeb": "This tool only works on web pages (http or https).",
+    "withoutCookies": "Panoplie requests the page again, without cookies: a page for signed-in users may answer differently.",
+    "counters": {
+      "fail": "Problems",
+      "warn": "To review",
+      "pass": "Passed"
+    },
+    "status": {
+      "pass": "Passed",
+      "warn": "To check",
+      "fail": "Problem"
+    },
+    "groups": {
+      "status": "Status",
+      "seo": "SEO",
+      "cache": "Cache",
+      "security": "Security"
+    },
+    "findings": {
+      "statusOk": "Code $1: the page answers normally.",
+      "statusError": "Code $1: the page answers with an error.",
+      "redirectedTo": "Without cookies, the page redirects to $1.",
+      "fetchFailed": "The request failed: $1",
+      "xRobotsTagNone": "Missing: no header prevents indexing.",
+      "xRobotsTagNoindex": "\"$1\": the page is excluded from search results.",
+      "xRobotsTagNofollow": "\"$1\": robots do not follow the links of the page.",
+      "headerValue": "$1",
+      "contentTypeMissing": "Missing: the browser has to guess the type of the document.",
+      "expires": "$1 (no Cache-Control)",
+      "cacheMissing": "Neither Cache-Control nor Expires: each browser and proxy applies its own rule.",
+      "validatorsMissing": "Neither ETag nor Last-Modified: the browser has to download everything again to know whether its copy is up to date.",
+      "httpPage": "The page is served over HTTP: the exchanges are not encrypted.",
+      "hstsMissing": "Missing: the browser may still try the unencrypted HTTP version.",
+      "hstsShort": "\"$1\": lasts less than 6 months.",
+      "cspMissing": "Missing: no policy limits scripts in case of an injection (XSS).",
+      "cspReportOnly": "Report mode only (Content-Security-Policy-Report-Only): nothing is blocked.",
+      "cspNoScript": "Present, but no script-src or default-src rule limits scripts.",
+      "cspUnsafe": "\"$1\" allows inline scripts or eval, which weakens the protection.",
+      "nosniffMissing": "Missing or invalid: the browser may guess the type of files (nosniff expected).",
+      "nosniffOk": "nosniff",
+      "framingMissing": "Neither X-Frame-Options nor frame-ancestors: other sites can show the page in a frame (clickjacking).",
+      "referrerDefault": "Missing: the browser applies strict-origin-when-cross-origin, a safe value.",
+      "referrerUnsafe": "\"$1\": the full address of the pages is sent to other sites.",
+      "permissionsPolicyMissing": "Missing: the page does not restrict access to sensitive features (camera, geolocation...).",
+      "coopMissing": "Missing: a window opened by another site can keep a link to the page.",
+      "disclosure": "$1: the server technology or version is visible.",
+      "disclosureNone": "No server software version exposed.",
+      "noRedirect": "The page answers without a redirect.",
+      "pageRedirects": "Without cookies, the page redirects to $1.",
+      "traceFailed": "The request failed: $1",
+      "variantUnreachable": "Address unreachable: $1",
+      "variantLeaves": "Redirects to another site, not followed: $1",
+      "variantDuplicate": "Answers without redirecting to the page: the same content exists at another address ($1).",
+      "variantOther": "Leads to $1, not to the page.",
+      "variantTemporary": "Temporary redirect ($1): a permanent redirect (301 or 308) passes ranking signals better.",
+      "variantChain": "$1 chained redirects: one is enough.",
+      "variantOk": "Leads to the page.",
+      "redirectLoop": "Redirect loop: the page never shows."
+    },
+    "redirects": {
+      "title": "Redirects",
+      "intro": "Follows the redirect chain of the page and of its variants (http, https, with or without www), which should all lead to the same address.",
+      "run": "Test the redirects",
+      "rerun": "Test again",
+      "access": "Panoplie asks for access to $1 during the test, then gives it back at once.",
+      "refused": "Access to the site was refused: the redirects are not tested.",
+      "unsupported": "This browser cannot follow redirects.",
+      "running": "Testing the redirects: $1 of $2...",
+      "error": "The redirect test failed: $1",
+      "steps": "Steps of $1",
+      "internal": "Switch to HTTPS by the browser (HSTS)",
+      "permanent": "Permanent redirect",
+      "temporary": "Temporary redirect",
+      "final": "Final response",
+      "notFollowed": "Other site, not followed",
+      "reportNote": "Redirects are not in the report: test them from the tool, which asks for access to the site."
+    },
+    "all": {
+      "title": "All headers ($1)",
+      "copy": "Copy the headers",
+      "copied": "Headers copied.",
+      "copyError": "Copy failed: $1",
+      "caption": "Response headers",
+      "name": "Name",
+      "value": "Value"
+    }
+  },
+  "targetSize": {
+    "size": "$1 × $2 px",
+    "counters": {
+      "fail": "Too small",
+      "exempt": "Exempt",
+      "pass": "Correct"
+    },
+    "filters": {
+      "legend": "Filter the targets",
+      "all": "All",
+      "fail": "Too small"
+    },
+    "issues": {
+      "tooSmall": "Under 24 × 24 px and too close to another target.",
+      "inline": "Link inside a sentence: exempt.",
+      "native": "Native browser checkbox: exempt if its size was not changed.",
+      "spaced": "Under 24 × 24 px, but far enough from other targets.",
+      "ok": "At least 24 × 24 px."
+    },
+    "highlightFailing": "Highlight the targets that are too small in the page",
+    "listLabel": "Targets of the page",
+    "none": "No visible link or button in the page.",
+    "noneFailing": "No target is too small.",
+    "noName": "(no name)",
+    "footnote": "Choosing a target scrolls to it and outlines it in the page. A target under 24 × 24 px passes if a 24 px circle centered on it touches no other target.",
+    "overlayError": "The targets could not be highlighted: $1",
+    "guides": {
+      "tooSmall": {
+        "title": "Target too small",
+        "why": "A small target right next to another is hard to hit for people with tremors or on a touch screen, and causes mistakes.",
+        "fix": "Give the clickable area at least 24 × 24 px with min-width, min-height or padding, or space the targets further apart."
+      }
+    }
+  },
+  "visionSimulator": {
+    "legend": "Simulation",
+    "options": {
+      "none": {
+        "name": "None",
+        "hint": "The page as it is."
+      },
+      "protanopia": {
+        "name": "Protanopia",
+        "hint": "No red: red and green look alike."
+      },
+      "deuteranopia": {
+        "name": "Deuteranopia",
+        "hint": "No green: the most common color blindness."
+      },
+      "tritanopia": {
+        "name": "Tritanopia",
+        "hint": "No blue: blue and yellow look alike."
+      },
+      "achromatopsia": {
+        "name": "Achromatopsia",
+        "hint": "No color, only shades of gray."
+      },
+      "blurredVision": {
+        "name": "Blurred vision",
+        "hint": "Low vision or missing correction."
+      }
+    },
+    "footnote": "The simulation stays on in the tab until you choose None or reload the page. It helps check that no information is conveyed by color alone.",
+    "error": "The simulation could not be applied: $1"
+  },
+  "forms": {
+    "counters": {
+      "fail": "Errors",
+      "warn": "To review",
+      "pass": "Correct"
+    },
+    "filters": {
+      "legend": "Filter the fields",
+      "all": "All",
+      "fail": "Errors",
+      "warn": "To review"
+    },
+    "issues": {
+      "noName": "Field with no label: nothing says what to enter.",
+      "brokenReference": "aria-labelledby or aria-describedby points to an id missing from the page.",
+      "placeholderOnly": "Only the placeholder describes the field: it disappears while typing, add a <label>.",
+      "titleOnly": "Only a title attribute describes the field: add a <label>.",
+      "missingAutocomplete": "The field seems to ask for personal data: add the autocomplete attribute.",
+      "invalidAutocomplete": "Browsers do not know this autocomplete value.",
+      "ungrouped": "Radio button outside a <fieldset> with a <legend>: the group question is not announced.",
+      "ok": "Label present, no issue found."
+    },
+    "highlightIssues": "Highlight the fields to fix in the page",
+    "listLabel": "Form fields of the page",
+    "none": "No visible form field in the page.",
+    "noneFailing": "No field has an error.",
+    "noneToReview": "No field to review.",
+    "noName": "(no label)",
+    "footnote": "Choosing a field scrolls to it and outlines it in the page.",
+    "overlayError": "The fields could not be highlighted: $1",
+    "guides": {
+      "noName": {
+        "title": "Field with no label",
+        "why": "The screen reader announces \"edit text\" without saying what to enter, and clicking the nearby text does not select the field.",
+        "fix": "Tie a <label> to the field with the for and id attributes."
+      },
+      "brokenReference": {
+        "title": "Broken ARIA reference",
+        "why": "aria-labelledby or aria-describedby points to a missing id: the name or the help of the field is lost.",
+        "fix": "Fix the id, or add the missing element to the page."
+      },
+      "placeholderOnly": {
+        "title": "Placeholder only",
+        "why": "The placeholder disappears while typing, often has a low contrast and is not always read.",
+        "fix": "Add a visible <label>. Keep the placeholder for an example of the format."
+      },
+      "titleOnly": {
+        "title": "Title only",
+        "why": "The title only shows on mouse hover: it stays invisible with a keyboard and on mobile.",
+        "fix": "Add a visible <label>."
+      },
+      "missingAutocomplete": {
+        "title": "Missing autocomplete",
+        "why": "autocomplete lets the browser fill the field and helps people with motor, cognitive or memory impairments.",
+        "fix": "Add the value that matches the data: email, tel, given-name, family-name, postal-code..."
+      },
+      "invalidAutocomplete": {
+        "title": "Invalid autocomplete",
+        "why": "The browser ignores a value it does not know: the field is not filled in automatically.",
+        "fix": "Use a value from the HTML list, for example tel instead of phone."
+      },
+      "ungrouped": {
+        "title": "Ungrouped radio buttons",
+        "why": "Without fieldset and legend, each option is announced without the question: \"S, radio button\" instead of \"Size, S\".",
+        "fix": "Group the options in a <fieldset> with a <legend> that asks the question."
+      }
+    }
+  },
+  "performance": {
+    "metrics": {
+      "lcp": {
+        "short": "LCP",
+        "full": "Largest Contentful Paint"
+      },
+      "cls": {
+        "short": "CLS",
+        "full": "Cumulative Layout Shift"
+      },
+      "inp": {
+        "short": "INP",
+        "full": "Interaction to Next Paint"
+      },
+      "fcp": {
+        "short": "FCP",
+        "full": "First Contentful Paint"
+      },
+      "ttfb": {
+        "short": "TTFB",
+        "full": "Time to First Byte"
+      }
+    },
+    "metricsLabel": "Performance metrics",
+    "ratings": {
+      "good": "Good",
+      "needsImprovement": "Needs improvement",
+      "poor": "Poor"
+    },
+    "thresholds": "Good: $1 at most. Poor: above $2.",
+    "under": "< $1",
+    "states": {
+      "unsupported": "Not measured by this browser.",
+      "missing": "Not measured yet for this page.",
+      "noInteraction": "Click or type in the page, then analyze again."
+    },
+    "lcpElement": "LCP element",
+    "loading": {
+      "title": "Loading",
+      "domContentLoaded": "DOM ready (DOMContentLoaded)",
+      "load": "Page loaded (load)",
+      "document": "HTML document size",
+      "requests": "Resources loaded",
+      "transferred": "Transferred size of resources"
+    },
+    "unknownSizes": "Resources from other sites with no known size: $1. The total is underestimated.",
+    "footnote": "Measured in your browser for this load, with no request: values vary with the device, the network and the cache. Real users can get other values. Firefox does not measure CLS."
+  },
+  "fonts": {
+    "counters": {
+      "families": "Families used",
+      "faces": "Web fonts",
+      "files": "Files"
+    },
+    "used": {
+      "title": "Families used in the text",
+      "none": "No visible text in the page.",
+      "details": "Elements: $1 - sizes: $2 px - weights: $3"
+    },
+    "sources": {
+      "webFont": "Web font",
+      "notLoaded": "Not loaded",
+      "generic": "Generic",
+      "local": "Local or system"
+    },
+    "faces": {
+      "title": "Declared web fonts",
+      "details": "Weight $1, style $2",
+      "statuses": {
+        "loaded": "Loaded",
+        "loading": "Loading",
+        "unloaded": "Not used",
+        "error": "Error"
+      }
+    },
+    "files": {
+      "title": "Font files",
+      "unknownSize": "Unknown size"
+    },
+    "footnote": "Only the first font of each stack is checked. A local font only shows if it is installed on the device; otherwise the browser moves to the next one."
+  },
+  "reflow": {
+    "toggle": "Show the page $1 px wide",
+    "pass": "No horizontal scrolling at $1 px wide.",
+    "fail": "The page scrolls horizontally: $1 px of content for $2 px of width.",
+    "failHelp": "The elements below overflow on the right. Data tables, maps and diagrams may scroll if they sit in their own scrolling area.",
+    "overflow": "Overflows by $1 px",
+    "listLabel": "Elements that overflow on the right",
+    "footnote": "The view shows the page in a frame 320 px wide, like a 400% zoom on a 1,280 px screen. The content must stay readable with no horizontal scrolling.",
+    "error": "The view could not be changed: $1",
+    "overlayError": "The elements could not be highlighted: $1",
+    "guides": {
+      "overflow": {
+        "title": "Horizontal scrolling",
+        "why": "At 320 px wide, which is a 400% zoom, having to scroll every line from left to right makes reading very hard.",
+        "fix": "Use fluid widths (max-width: 100%), grids that fall back to one column, and let long words break."
+      }
+    },
+    "help": "The page loads again in a frame 320 px wide, like on a small screen: its scripts run a second time.",
+    "siteAccess": "Firefox only shows the page in the frame with access to this site: Panoplie asks for it when the view opens. Once the view is closed, it gives it back when you close Panoplie or leave the site.",
+    "refused": "Access to $1 was refused: the 320 px view is not shown.",
+    "idle": "Show the page 320 px wide to find what overflows on the right.",
+    "loading": "Loading the page in the frame",
+    "scanning": "Looking for what overflows",
+    "scanError": "The page shown in the frame could not be analyzed: $1",
+    "blocked": "The content of the frame cannot be reached: the page may have moved to another site or refused to be shown. Turn the view off and on again.",
+    "frameTitle": "Page shown $1 px wide",
+    "limit": "$1 px limit",
+    "limitError": "The 320 px limit could not be drawn: $1",
+    "limitHelp": "In the view, a dashed line marks the 320 px limit: scroll the frame to the right to see everything that goes past it."
+  },
+  "textSpacing": {
+    "legend": "Spacing applied to the page",
+    "applyAll": "Apply all",
+    "removeAll": "Remove all",
+    "checking": "Looking for cut text...",
+    "pass": "No text is cut by this spacing.",
+    "fail": "Texts cut by this spacing: $1",
+    "idle": "Apply one or more spacings to see what breaks in the page.",
+    "listLabel": "Texts cut by the spacing",
+    "footnote": "The spacing stays in the tab until you remove it or reload the page. Only text cut by hidden overflow is found: also check overlaps by eye.",
+    "error": "The spacing could not be applied: $1",
+    "overlayError": "The texts could not be highlighted: $1",
+    "properties": {
+      "lineHeight": "Line height: 1.5 times the font size",
+      "paragraphs": "Space after paragraphs: 2 times the font size",
+      "letters": "Letter spacing: 0.12 times the font size",
+      "words": "Word spacing: 0.16 times the font size"
+    },
+    "guides": {
+      "clipped": {
+        "title": "Cut text",
+        "why": "People with dyslexia or low vision increase the text spacing: a fixed height with overflow: hidden then cuts the text.",
+        "fix": "Avoid fixed heights on text blocks: use min-height and let the content grow."
+      }
+    }
+  },
+  "effects": {
+    "title": "Effects active on this tab",
+    "vision": "Simulation: $1",
+    "spacing": "Text spacing",
+    "styles": "CSS disabled",
+    "scripts": "JavaScript blocked",
+    "reload": "Turning JavaScript back on reloads the page.",
+    "removeAll": "Remove all",
+    "removed": "Effects removed from the page.",
+    "error": "The effects could not be removed: $1",
+    "manage": "Manage the effect $1",
+    "badge": {
+      "title": "Active effects",
+      "error": "The effects could not be removed.",
+      "failed": "The badge in the page could not be updated: $1",
+      "open": "Show the active Panoplie effects",
+      "close": "Close",
+      "removeOne": "Remove: $1"
+    },
+    "reflow": "View at $1 px",
+    "grid": "Column grid",
+    "editing": "Editable texts"
+  },
+  "guides": {
+    "title": "Understand and fix",
+    "why": "Why",
+    "fix": "How to fix",
+    "example": "Example"
+  },
+  "docs": {
+    "title": "Documentation",
+    "inEnglish": "(in English)",
+    "links": {
+      "wcag131": "WCAG 1.3.1 Info and Relationships",
+      "wcag246": "WCAG 2.4.6 Headings and Labels",
+      "wcag111": "WCAG 1.1.1 Non-text Content",
+      "wcag412": "WCAG 4.1.2 Name, Role, Value",
+      "wcag241": "WCAG 2.4.1 Bypass Blocks",
+      "wcag211": "WCAG 2.1.1 Keyboard",
+      "wcag243": "WCAG 2.4.3 Focus Order",
+      "wcag247": "WCAG 2.4.7 Focus Visible",
+      "wcag258": "WCAG 2.5.8 Target Size (Minimum)",
+      "wcag135": "WCAG 1.3.5 Identify Input Purpose",
+      "wcag332": "WCAG 3.3.2 Labels or Instructions",
+      "wcag1410": "WCAG 1.4.10 Reflow",
+      "wcag1412": "WCAG 1.4.12 Text Spacing",
+      "wcag141": "WCAG 1.4.1 Use of Color",
+      "wcag143": "WCAG 1.4.3 Contrast (Minimum)",
+      "wcag311": "WCAG 3.1.1 Language of Page",
+      "htmlAutocomplete": "HTML: autocomplete attribute values",
+      "googleTitle": "Google: title links in search results",
+      "googleSnippet": "Google: snippets and meta description",
+      "googleCanonical": "Google: canonical URLs",
+      "googleRobotsMeta": "Google: robots meta tag",
+      "googleHreflang": "Google: localized versions and hreflang",
+      "googleStructuredData": "Google: introduction to structured data",
+      "googleRobotsTxt": "Google: introduction to robots.txt",
+      "schemaOrg": "Schema.org: documentation",
+      "jsonLd": "W3C: JSON-LD 1.1",
+      "openGraph": "The Open Graph protocol",
+      "xCards": "X: cards markup",
+      "robotsRfc": "RFC 9309: Robots Exclusion Protocol",
+      "sitemaps": "Sitemaps.org: sitemaps protocol",
+      "webVitals": "web.dev: Core Web Vitals",
+      "lcp": "web.dev: Largest Contentful Paint (LCP)",
+      "cls": "web.dev: Cumulative Layout Shift (CLS)",
+      "inp": "web.dev: Interaction to Next Paint (INP)",
+      "fcp": "web.dev: First Contentful Paint (FCP)",
+      "ttfb": "web.dev: Time to First Byte (TTFB)",
+      "mdnHeaders": "MDN: HTTP headers",
+      "mdnRedirections": "MDN: HTTP redirections",
+      "mdnCaching": "MDN: HTTP caching",
+      "owaspHeaders": "OWASP: secure headers"
+    }
+  },
+  "highlight": {
+    "title": "Highlight color",
+    "button": "Highlight color",
+    "legend": "Choose a color",
+    "general": "Used by every tool to point out elements of the page.",
+    "custom": "Custom",
+    "saved": "Color saved.",
+    "error": "The color could not be saved: $1",
+    "close": "Close",
+    "colors": {
+      "red": "Red",
+      "wood": "Wood",
+      "green": "Green",
+      "blue": "Blue",
+      "magenta": "Magenta",
+      "black": "Black",
+      "white": "White"
+    }
+  },
+  "ruler": {
+    "measure": {
+      "title": "Measure",
+      "start": "Measure in the page",
+      "stop": "Stop measuring",
+      "blocks": "Click a block, then point at another one: the distances show in pixels.",
+      "free": "Drag to measure any distance. With Shift, the line stays straight.",
+      "keys": "With the keyboard, in the page: the arrow keys choose a block, Enter makes it the starting point, Escape stops.",
+      "help": "Click a block then point at another one, or draw a line.",
+      "parent": "Parent block",
+      "close": "Done",
+      "error": "The ruler could not start: $1"
+    },
+    "grid": {
+      "title": "Column grid",
+      "show": "Show the grid",
+      "columns": "Columns",
+      "gutter": "Gutter (px)",
+      "margin": "Side margin (px)",
+      "maxWidth": "Maximum width (px)",
+      "limits": "Whole number from $1 to $2.",
+      "footnote": "The maximum width is the one of the columns, without the margins: leave it empty to use the whole window. The grid stays until you remove it or reload the page.",
+      "error": "The grid could not be changed: $1",
+      "loadError": "The grid settings could not be read: $1",
+      "saveError": "The grid settings could not be saved: $1"
+    }
+  },
+  "formFiller": {
+    "fillAll": "Fill the empty fields ($1)",
+    "fillForm": "Fill this form",
+    "clear": "Empty what Panoplie filled",
+    "help": "Here is what Panoplie will write. The data is made up, fields that are already filled do not change, and the form is not submitted.",
+    "formNumber": "Form $1",
+    "outside": "Fields outside a form",
+    "preview": "Show the values",
+    "toFill": "To fill: $1",
+    "filled": "Filled: $1",
+    "kept": "Already filled before: $1",
+    "toCheck": "To correct: $1",
+    "checked": "Box checked",
+    "unnamed": "Unnamed field",
+    "refused": "The page did not accept this value.",
+    "statusDone": "Filled",
+    "statusRefused": "To correct",
+    "done": "Done: every field is filled in the page.",
+    "doneRefused": "The page does not accept some values. To correct by hand in the page: $1.",
+    "partial": "Form filled in the page.",
+    "cleared": "Fields emptied. New data is ready.",
+    "clearedUnsure": "Fields emptied, but the page may still remember: $1. Reload it to start afresh.",
+    "none": "This page has no field to fill.",
+    "allFilled": "Every field of this page is already filled.",
+    "footnote": "Fields in an iframe and file uploads are not supported.",
+    "error": "The form could not be changed: $1"
+  },
+  "pageEditor": {
+    "toggle": "Edit the texts of the page",
+    "help": "You will be able to click a text of the page and correct it in place.",
+    "helpOn": "Click a text in the page, then type. Links and buttons no longer respond.",
+    "restore": "Restore the original texts",
+    "restored": "Original texts restored.",
+    "footnote": "Nothing is saved on the site: reloading the page puts everything back. Texts in an iframe and in some components cannot be edited.",
+    "error": "The page could not be changed: $1"
+  }
+}

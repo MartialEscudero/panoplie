@@ -1,0 +1,36 @@
+.page-toggles {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.page-toggles__section {
+  display: flex;
+  flex-direction: column;
+  gap: 0.625rem;
+}
+
+.page-toggles__title {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 700;
+}
+
+.page-toggles__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border-radius: 0.5rem;
+  background: var(--tone-development-surface);
+  color: var(--tone-development);
+}
+
+.page-toggles__notice {
+  margin: 0;
+  padding: 0.75rem;
+}

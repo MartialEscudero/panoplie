@@ -1,0 +1,46 @@
+---
+import { authorFromFooterUrl, repositoryUrl } from '../config';
+import { pagePath, type Locale, type PageName } from '../i18n';
+import GitHubIcon from './GitHubIcon.astro';
+import LanguageMenu from './LanguageMenu.astro';
+
+interface Props {
+  locale: Locale;
+  page: PageName;
+}
+
+const { locale, page } = Astro.props;
+const { texts } = locale;
+---
+
+<footer class="site-footer">
+  <p class="site-footer__credit">
+    {texts.footer.credit}{' '}
+    <a class="link" href={authorFromFooterUrl}>Martial Escudero</a>
+  </p>
+  <nav class="site-footer__nav" aria-label={texts.footer.label}>
+    <ul class="site-footer__list" role="list">
+      <li>
+        <a
+          class="site-footer__link"
+          href={pagePath(locale, 'privacy')}
+          aria-current={page === 'privacy' ? 'page' : undefined}>{texts.footer.privacy}</a
+        >
+      </li>
+      <li>
+        <a
+          class="site-footer__link"
+          href={pagePath(locale, 'legal')}
+          aria-current={page === 'legal' ? 'page' : undefined}>{texts.footer.legal}</a
+        >
+      </li>
+    </ul>
+  </nav>
+  <div class="site-footer__tools">
+    <a class="site-footer__source" href={repositoryUrl}>
+      <GitHubIcon />
+      <span><span class="visually-hidden">{texts.footer.source}</span> GitHub</span>
+    </a>
+    <LanguageMenu locale={locale} page={page} />
+  </div>
+</footer>

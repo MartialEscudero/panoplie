@@ -1,0 +1,346 @@
+@font-face {
+  font-family: Figtree;
+  src: url('../assets/fonts/figtree.woff2') format('woff2');
+  font-weight: 300 900;
+  font-display: block;
+
+  // Figtree is narrower than the system font at small sizes: this keeps the texts as long as before.
+  size-adjust: 104%;
+}
+
+@mixin light-base {
+  color-scheme: light;
+
+  --logo-on-light: block;
+  --logo-on-dark: none;
+  --shadow-card:
+    0 0.0625rem 0.125rem rgb(31 36 48 / 5%), 0 0.375rem 1rem -0.375rem rgb(31 36 48 / 12%);
+  --shadow-raised:
+    0 0.125rem 0.25rem rgb(31 36 48 / 6%), 0 0.75rem 1.5rem -0.5rem rgb(31 36 48 / 18%);
+}
+
+// Paper has no depth: shadows would print as gray boxes.
+@mixin print-base {
+  color-scheme: light;
+
+  --logo-on-light: block;
+  --logo-on-dark: none;
+  --shadow-card: none;
+  --shadow-raised: none;
+}
+
+@mixin dark-base {
+  color-scheme: dark;
+
+  --logo-on-light: none;
+  --logo-on-dark: block;
+  --shadow-card: 0 0.0625rem 0.125rem rgb(0 0 0 / 25%), 0 0.375rem 1rem -0.375rem rgb(0 0 0 / 40%);
+  --shadow-raised: 0 0.125rem 0.25rem rgb(0 0 0 / 30%), 0 0.75rem 1.5rem -0.5rem rgb(0 0 0 / 50%);
+}
+
+@mixin atelier-light {
+  --color-text: #161a22;
+  --color-background: #f5f2ec;
+  --color-surface: #ffffff;
+  --color-hover: #ebe6dc;
+  --color-muted: #454a55;
+  --color-border: #d9d2c4;
+  --color-control: #7a7262;
+  --color-accent: #6e3f16;
+  --color-accent-surface: #f5e9da;
+  --color-warning: #6b4100;
+  --color-warning-surface: #fbefd5;
+  --color-error: #8f1a1a;
+  --color-error-surface: #fbe9e7;
+  --color-success: #1b5428;
+  --color-success-surface: #e6f1e4;
+  --tone-seo: #6e3f16;
+  --tone-seo-surface: #f5e9da;
+  --tone-accessibility: #18533f;
+  --tone-accessibility-surface: #e0f0e8;
+  --tone-development: #2b3a6b;
+  --tone-development-surface: #e5e9f5;
+  --tone-visual: #6b2a66;
+  --tone-visual-surface: #f4e6f2;
+}
+
+@mixin atelier-dark {
+  --color-text: #f1eee7;
+  --color-background: #14161c;
+  --color-surface: #1c1f27;
+  --color-hover: #262a35;
+  --color-muted: #bfc2ca;
+  --color-border: #353a47;
+  --color-control: #8a90a0;
+  --color-accent: #e6b882;
+  --color-accent-surface: #30281f;
+  --color-warning: #f3c66f;
+  --color-warning-surface: #33291a;
+  --color-error: #ffb4ab;
+  --color-error-surface: #3d1f1c;
+  --color-success: #a9dca3;
+  --color-success-surface: #1c2e1f;
+  --tone-seo: #e6b882;
+  --tone-seo-surface: #30281f;
+  --tone-accessibility: #98ddc4;
+  --tone-accessibility-surface: #1a2f28;
+  --tone-development: #bdc9f1;
+  --tone-development-surface: #232a40;
+  --tone-visual: #ebb4e4;
+  --tone-visual-surface: #35223a;
+}
+
+@mixin ardoise-light {
+  --color-text: #0f172a;
+  --color-background: #f4f6f9;
+  --color-surface: #ffffff;
+  --color-hover: #e8ecf2;
+  --color-muted: #434d5e;
+  --color-border: #d5dbe5;
+  --color-control: #687286;
+  --color-accent: #1945ad;
+  --color-accent-surface: #e5ecfc;
+  --color-warning: #6e4203;
+  --color-warning-surface: #fdf0d5;
+  --color-error: #951518;
+  --color-error-surface: #fde8e8;
+  --color-success: #0f5029;
+  --color-success-surface: #e1f3e7;
+  --tone-seo: #7d3510;
+  --tone-seo-surface: #fbeadf;
+  --tone-accessibility: #0d5750;
+  --tone-accessibility-surface: #dcf2ee;
+  --tone-development: #41259a;
+  --tone-development-surface: #ece6fb;
+  --tone-visual: #86195f;
+  --tone-visual-surface: #fbe6f3;
+}
+
+@mixin ardoise-dark {
+  --color-text: #eef2f7;
+  --color-background: #0f141c;
+  --color-surface: #171d27;
+  --color-hover: #212938;
+  --color-muted: #b6bfcd;
+  --color-border: #2f3949;
+  --color-control: #7d8899;
+  --color-accent: #9dbcff;
+  --color-accent-surface: #1c2a45;
+  --color-warning: #f5c86f;
+  --color-warning-surface: #33291a;
+  --color-error: #ffb5b5;
+  --color-error-surface: #3b1d20;
+  --color-success: #95dcac;
+  --color-success-surface: #183021;
+  --tone-seo: #ffbd91;
+  --tone-seo-surface: #3a2618;
+  --tone-accessibility: #8adfd0;
+  --tone-accessibility-surface: #15302c;
+  --tone-development: #c9bcfd;
+  --tone-development-surface: #28224a;
+  --tone-visual: #f7b1dc;
+  --tone-visual-surface: #3b1c31;
+}
+
+@mixin contrast-light {
+  --color-text: #000000;
+  --color-background: #f0f0f0;
+  --color-surface: #ffffff;
+  --color-hover: #e3e3e3;
+  --color-muted: #3a3a3a;
+  --color-border: #767676;
+  --color-control: #666666;
+  --color-accent: #004a41;
+  --color-accent-surface: #dcf3ef;
+  --color-warning: #633d00;
+  --color-warning-surface: #fff0cc;
+  --color-error: #8c0000;
+  --color-error-surface: #ffe6e6;
+  --color-success: #074d19;
+  --color-success-surface: #e1f5e5;
+  --tone-seo: #733600;
+  --tone-seo-surface: #fff0e0;
+  --tone-accessibility: #004a41;
+  --tone-accessibility-surface: #dcf3ef;
+  --tone-development: #283788;
+  --tone-development-surface: #e4e8ff;
+  --tone-visual: #6d1259;
+  --tone-visual-surface: #fde6f6;
+}
+
+@mixin contrast-dark {
+  --color-text: #ffffff;
+  --color-background: #000000;
+  --color-surface: #121212;
+  --color-hover: #1f1f1f;
+  --color-muted: #d0d0d0;
+  --color-border: #8a8a8a;
+  --color-control: #9a9a9a;
+  --color-accent: #5eead4;
+  --color-accent-surface: #0d2e2a;
+  --color-warning: #fcd34d;
+  --color-warning-surface: #2e2400;
+  --color-error: #ffa3a3;
+  --color-error-surface: #330d0d;
+  --color-success: #86efac;
+  --color-success-surface: #0d2614;
+  --tone-seo: #fdba74;
+  --tone-seo-surface: #2e1a08;
+  --tone-accessibility: #5eead4;
+  --tone-accessibility-surface: #0d2e2a;
+  --tone-development: #b4c0fd;
+  --tone-development-surface: #161c3d;
+  --tone-visual: #f5b0e6;
+  --tone-visual-surface: #2f0f29;
+}
+
+:root {
+  @include light-base;
+  @include atelier-light;
+
+  // The sticky header must never hide the element that receives the focus (WCAG 2.4.11).
+  scroll-padding-top: 3.5rem;
+
+  --radius-card: 0.875rem;
+  --radius-control: 0.625rem;
+  --font-text: Figtree, system-ui, sans-serif;
+
+  font-size: 100%;
+  line-height: 1.45;
+}
+
+:root[data-palette='ardoise'] {
+  @include ardoise-light;
+}
+
+:root[data-palette='contrast'] {
+  @include contrast-light;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    @include dark-base;
+    @include atelier-dark;
+  }
+
+  :root:not([data-theme='light'])[data-palette='ardoise'] {
+    @include ardoise-dark;
+  }
+
+  :root:not([data-theme='light'])[data-palette='contrast'] {
+    @include contrast-dark;
+  }
+}
+
+:root[data-theme='dark'] {
+  @include dark-base;
+  @include atelier-dark;
+}
+
+:root[data-theme='dark'][data-palette='ardoise'] {
+  @include ardoise-dark;
+}
+
+:root[data-theme='dark'][data-palette='contrast'] {
+  @include contrast-dark;
+}
+
+// Printing always uses the light colors of the chosen palette, whatever the screen theme.
+@media print {
+  :root,
+  :root[data-theme='dark'],
+  :root:not([data-theme='light']) {
+    @include print-base;
+    @include atelier-light;
+  }
+
+  :root[data-palette='ardoise'],
+  :root[data-theme='dark'][data-palette='ardoise'],
+  :root:not([data-theme='light'])[data-palette='ardoise'] {
+    @include print-base;
+    @include ardoise-light;
+  }
+
+  :root[data-palette='contrast'],
+  :root[data-theme='dark'][data-palette='contrast'],
+  :root:not([data-theme='light'])[data-palette='contrast'] {
+    @include print-base;
+    @include contrast-light;
+  }
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-background);
+  color: var(--color-text);
+
+  // On the body and not on the root: Chrome gives its own font to the body of extension pages.
+  font-family: var(--font-text);
+  font-size: 0.875rem;
+}
+
+@media print {
+  body {
+    background-color: #fff;
+  }
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 0.0625rem;
+  height: 0.0625rem;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+.icon {
+  flex-shrink: 0;
+  width: 1.125rem;
+  height: 1.125rem;
+}
+
+.icon--small {
+  width: 1rem;
+  height: 1rem;
+}
+
+.icon--large {
+  width: 1.625rem;
+  height: 1.625rem;
+}
+
+.chip {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.375rem;
+  padding: 0.1875rem 0.625rem;
+  border-radius: 62.4375rem;
+  background: var(--color-hover);
+  color: var(--color-muted);
+  font-size: 0.75rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.chip--warn {
+  background: var(--color-warning-surface);
+  color: var(--color-warning);
+}
+
+.chip--fail {
+  background: var(--color-error-surface);
+  color: var(--color-error);
+}
+
+.chip--warn,
+.chip--fail {
+  &::before {
+    width: 0.4375rem;
+    height: 0.4375rem;
+    border-radius: 50%;
+    background: currentcolor;
+    content: '';
+  }
+}

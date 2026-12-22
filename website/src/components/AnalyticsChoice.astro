@@ -1,0 +1,65 @@
+---
+import type { Texts } from '../i18n';
+
+interface Props {
+  texts: Texts;
+}
+
+const { choice } = Astro.props.texts;
+---
+
+<analytics-choice
+  class="analytics-choice"
+  data-stop={choice.stop}
+  data-resume={choice.resume}
+  data-counted={choice.counted}
+  data-stopped={choice.stopped}
+  data-blocked={choice.blocked}
+>
+  <button class="analytics-choice__button" type="button" hidden></button>
+  <p class="analytics-choice__status" role="status"></p>
+</analytics-choice>
+<noscript><p class="text-page__text">{choice.noScript}</p></noscript>
+
+<script>
+  // The name is set by Umami: its script sends nothing while this key exists.
+  const optOutKey = 'umami.disabled';
+
+  class AnalyticsChoice extends HTMLElement {
+    connectedCallback(): void {
+      const button = this.querySelector('button');
+      const status = this.querySelector('p');
+      if (!button || !status) {
+        throw new Error('The analytics choice needs its button and its status.');
+      }
+      const show = () => {
+        const stopped = localStorage.getItem(optOutKey) !== null;
+        button.textContent = (stopped ? this.dataset.resume : this.dataset.stop) ?? '';
+        status.textContent = (stopped ? this.dataset.stopped : this.dataset.counted) ?? '';
+      };
+      const toggle = () => {
+        if (localStorage.getItem(optOutKey) === null) {
+          localStorage.setItem(optOutKey, '1');
+        } else {
+          localStorage.removeItem(optOutKey);
+        }
+        show();
+      };
+      const attempt = (action: () => void) => {
+        try {
+          action();
+          button.hidden = false;
+        } catch (error: unknown) {
+          // A browser that blocks the storage throws here: the choice cannot be kept.
+          console.error(error);
+          button.hidden = true;
+          status.textContent = this.dataset.blocked ?? '';
+        }
+      };
+      attempt(show);
+      button.addEventListener('click', () => attempt(toggle));
+    }
+  }
+
+  customElements.define('analytics-choice', AnalyticsChoice);
+</script>

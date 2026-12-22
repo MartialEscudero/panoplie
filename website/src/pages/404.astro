@@ -1,0 +1,41 @@
+---
+import '../styles/site.css';
+import Brand from '../components/Brand.astro';
+import { locales, pagePath } from '../i18n';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Page not found - Panoplie</title>
+    <meta name="robots" content="noindex" />
+    <link rel="preload" href="/fonts/figtree.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="icon" href="/icon.svg" type="image/svg+xml" />
+  </head>
+  <body>
+    <main class="text-page">
+      <Brand href="/" />
+      <img class="text-page__image" src="/images/404.svg" width="260" height="116" alt="" />
+      <h1 class="text-page__title">Page not found</h1>
+      <p class="text-page__text">This page does not exist, or has moved. Go to the home page:</p>
+      <ul class="text-page__list">
+        {
+          locales.map((locale) => (
+            <li class="text-page__item">
+              <a
+                class="link"
+                href={pagePath(locale, 'home')}
+                lang={locale.lang}
+                hreflang={locale.lang}
+              >
+                {locale.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </main>
+  </body>
+</html>

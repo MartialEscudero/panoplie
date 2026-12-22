@@ -1,0 +1,6 @@
+# Ideas and translations start from a blank issue.
+blank_issues_enabled: true
+contact_links:
+  - name: Report a security flaw
+    url: https://github.com/MartialEscudero/panoplie/security/advisories/new
+    about: In private, so that nobody can use it before it is fixed.
