@@ -1,7 +1,7 @@
 {
   "name": "panoplie",
   "description": "Everyday tools for web developers, SEO specialists and accessibility auditors, in one browser extension.",
-  "version": "0.9.0",
+  "version": "0.10.0",
   "license": "MPL-2.0",
   "private": true,
   "type": "module",
