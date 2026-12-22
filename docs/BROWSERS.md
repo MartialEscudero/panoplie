@@ -9,6 +9,10 @@ How one codebase works in every browser, what the extension is allowed to do, an
 - Test every change in Chrome and in Firefox at least. They are the two engines with the largest API differences: a change that works in one often breaks in the other. Edge uses the engine of Chrome: try it there too when a change touches the side panel, the settings pages of the browser or the store links.
 - Chrome and Edge get a Manifest V3 build and Firefox a Manifest V2 one. An API or a manifest key can differ between the two: check both.
 
+## Variables of the page
+
+Injected functions run apart from the scripts of the page and do not see its variables. Only the dataLayer tool needs them: it passes `'MAIN'` to `runInTab`, which Firefox accepts since version 128. There, the function shares everything with the page: read only, never call what the page has written (a getter, a function), and treat the answer as untrusted text.
+
 ## Permissions, privacy and store policies
 
 - Request the minimum permissions. Prefer `activeTab` and `scripting` with on-demand injection, and use optional host permissions for features that must run automatically. Stores review extensions that can read every site much more strictly, and users trust them less.

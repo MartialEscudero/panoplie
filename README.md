@@ -49,6 +49,7 @@ Panoplie works in Chrome, Edge and Firefox: see [how to install it](#installing)
 - **Form filler**: fill a form with made-up data in one click, to test it.
 - **Fonts**: the fonts used, the fonts loaded and their files.
 - **Perceived performance**: LCP, CLS, INP, FCP and TTFB.
+- **dataLayer and tags**: the events pushed to the `dataLayer`, the hits sent to GA4, the tags of the page and the Google consent choices.
 
 **Visual**
 

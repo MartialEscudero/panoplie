@@ -266,6 +266,11 @@
       "short": "Leistung",
       "description": "LCP, CLS, INP und Ladezeiten der Seite"
     },
+    "dataLayer": {
+      "name": "dataLayer und Tags",
+      "short": "dataLayer",
+      "description": "Ereignisse, GA4-Aufrufe, Tags und Einwilligung"
+    },
     "capture": {
       "name": "Screenshot",
       "short": "Screenshot",
@@ -508,14 +513,16 @@
     "copied": "JSON-LD-Block $1 kopiert.",
     "copyError": "Der JSON-LD-Block konnte nicht kopiert werden: $1",
     "view": "Anzeige von Block $1",
-    "views": {
-      "tree": "Baum",
-      "raw": "Roh"
-    },
     "treeLabel": "Baum des JSON-LD-Blocks $1",
-    "properties": "Eigenschaften: $1",
-    "items": "Elemente: $1",
     "found": "Gefundene JSON-LD-Blöcke: $1"
+  },
+  "jsonTree": {
+    "properties": "Eigenschaften: $1",
+    "items": "Elemente: $1"
+  },
+  "jsonView": {
+    "tree": "Baum",
+    "raw": "Roh"
   },
   "sharePreview": {
     "counters": {
@@ -1580,6 +1587,36 @@
     "unknownSizes": "Ressourcen anderer Websites ohne bekannte Größe: $1. Die Summe ist zu niedrig.",
     "footnote": "In Ihrem Browser für diesen Ladevorgang gemessen, ohne Anfrage: Die Werte hängen vom Gerät, vom Netzwerk und vom Cache ab. Echte Nutzer können andere Werte erhalten. Firefox misst CLS nicht."
   },
+  "dataLayer": {
+    "view": "Anzuzeigender Inhalt",
+    "tags": "Tags",
+    "entries": "Einträge im dataLayer: $1",
+    "entriesLabel": "Einträge des dataLayer, neueste zuerst",
+    "hitsLabel": "Aufrufe an GA4, neueste zuerst",
+    "none": "Kein dataLayer auf dieser Seite.",
+    "empty": "Der dataLayer dieser Seite ist leer.",
+    "noHits": "Kein Aufruf an GA4 von dieser Seite.",
+    "noTags": "Kein bekanntes Tag auf dieser Seite.",
+    "variables": "Variablen, ohne Ereignis",
+    "command": "gtag-Befehl",
+    "batch": "Gebündelter Aufruf",
+    "batchHint": "Der Browser gibt den Inhalt eines gebündelten Aufrufs nicht preis.",
+    "manyRequests": "Diese Seite hat viele Anfragen gesendet: Die letzten Aufrufe können fehlen.",
+    "copy": "Kopieren",
+    "copied": "Kopiert.",
+    "copyError": "Der Inhalt konnte nicht kopiert werden: $1",
+    "liveError": "Die Liste wird nicht mehr aktualisiert: $1",
+    "tagsLabel": "Tags der Seite",
+    "noId": "Kennung nicht gefunden",
+    "consent": "Einwilligung",
+    "noConsent": "Der Einwilligungsmodus von Google wird nicht verwendet.",
+    "granted": "Erteilt",
+    "denied": "Abgelehnt",
+    "grantedByDefault": "Standardmäßig erteilt",
+    "deniedByDefault": "Standardmäßig abgelehnt",
+    "format": "Anzeige von $1",
+    "byRegion": "Je nach Region"
+  },
   "fonts": {
     "counters": {
       "families": "Verwendete Familien",
@@ -1741,7 +1778,10 @@
       "mdnHeaders": "MDN: HTTP-Header",
       "mdnRedirections": "MDN: HTTP-Weiterleitungen",
       "mdnCaching": "MDN: HTTP-Caching",
-      "owaspHeaders": "OWASP: Sicherheits-Header"
+      "owaspHeaders": "OWASP: Sicherheits-Header",
+      "googleDataLayer": "Google: die Datenschicht",
+      "googleEvents": "Google: GA4-Ereignisse",
+      "googleConsent": "Google: der Einwilligungsmodus"
     }
   },
   "highlight": {

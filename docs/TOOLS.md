@@ -30,6 +30,7 @@ What each tool does, how a tool is built, how to add one, and the rules for the 
 - Vision simulator: color blindness, achromatopsia and blurred vision filters on the page.
 - Fonts: font families used in the text, declared web fonts and font files.
 - Perceived performance: LCP, CLS, INP, FCP and TTFB measured in the page, with no request.
+- dataLayer and tags: what the page pushed to its `dataLayer`, the hits it sent to GA4, its marketing and analytics tags with their ids, and its Google consent choices. The list follows the page while the tool is open, by reading it again: nothing is wrapped or added in the page.
 - Full report: chosen sections in a new tab, exported as Markdown or PDF, or printed.
 
 ## Structure of a tool

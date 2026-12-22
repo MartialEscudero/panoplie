@@ -266,6 +266,11 @@
       "short": "Rendimiento",
       "description": "LCP, CLS, INP y tiempos de carga de la página"
     },
+    "dataLayer": {
+      "name": "dataLayer y etiquetas",
+      "short": "dataLayer",
+      "description": "Eventos, envíos a GA4, etiquetas y consentimiento"
+    },
     "capture": {
       "name": "Captura de pantalla",
       "short": "Captura",
@@ -508,14 +513,16 @@
     "copied": "Bloque JSON-LD $1 copiado.",
     "copyError": "No se pudo copiar el bloque JSON-LD: $1",
     "view": "Visualización del bloque $1",
-    "views": {
-      "tree": "Árbol",
-      "raw": "Bruto"
-    },
     "treeLabel": "Árbol del bloque JSON-LD $1",
-    "properties": "propiedades: $1",
-    "items": "elementos: $1",
     "found": "Bloques JSON-LD encontrados: $1"
+  },
+  "jsonTree": {
+    "properties": "propiedades: $1",
+    "items": "elementos: $1"
+  },
+  "jsonView": {
+    "tree": "Árbol",
+    "raw": "Bruto"
   },
   "sharePreview": {
     "counters": {
@@ -1580,6 +1587,36 @@
     "unknownSizes": "Recursos de otros sitios sin peso conocido: $1. El total está subestimado.",
     "footnote": "Medido en su navegador para esta carga, sin ninguna petición: los valores varían según el equipo, la red y la caché. Los usuarios reales pueden obtener otros valores. Firefox no mide el CLS."
   },
+  "dataLayer": {
+    "view": "Contenido que mostrar",
+    "tags": "Etiquetas",
+    "entries": "Elementos en el dataLayer: $1",
+    "entriesLabel": "Elementos del dataLayer, del más reciente al más antiguo",
+    "hitsLabel": "Envíos a GA4, del más reciente al más antiguo",
+    "none": "Esta página no tiene dataLayer.",
+    "empty": "El dataLayer de esta página está vacío.",
+    "noHits": "Ningún envío a GA4 desde esta página.",
+    "noTags": "Ninguna etiqueta conocida en esta página.",
+    "variables": "Variables, sin evento",
+    "command": "Comando gtag",
+    "batch": "Envío agrupado",
+    "batchHint": "El navegador no da el contenido de un envío agrupado.",
+    "manyRequests": "Esta página ha hecho muchas peticiones: pueden faltar los últimos envíos.",
+    "copy": "Copiar",
+    "copied": "Copiado.",
+    "copyError": "No se ha podido copiar el contenido: $1",
+    "liveError": "La lista ya no se actualiza: $1",
+    "tagsLabel": "Etiquetas de la página",
+    "noId": "Identificador no encontrado",
+    "consent": "Consentimiento",
+    "noConsent": "No se usa el modo de consentimiento de Google.",
+    "granted": "Concedido",
+    "denied": "Denegado",
+    "grantedByDefault": "Concedido por defecto",
+    "deniedByDefault": "Denegado por defecto",
+    "format": "Visualización de $1",
+    "byRegion": "Según la región"
+  },
   "fonts": {
     "counters": {
       "families": "Familias usadas",
@@ -1741,7 +1778,10 @@
       "mdnHeaders": "MDN: cabeceras HTTP",
       "mdnRedirections": "MDN: redirecciones HTTP",
       "mdnCaching": "MDN: caché HTTP",
-      "owaspHeaders": "OWASP: cabeceras de seguridad"
+      "owaspHeaders": "OWASP: cabeceras de seguridad",
+      "googleDataLayer": "Google: la capa de datos",
+      "googleEvents": "Google: los eventos de GA4",
+      "googleConsent": "Google: el modo de consentimiento"
     }
   },
   "highlight": {

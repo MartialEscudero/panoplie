@@ -2,6 +2,9 @@ import { Braces, Copy } from 'lucide-react';
 import { useMemo, useState } from 'react';
 import { EmptyState } from '@/components/EmptyState';
 import { Icon } from '@/components/Icon';
+import { JsonCode } from '@/components/JsonCode';
+import { JsonTree } from '@/components/JsonTree';
+import { JsonViewSwitch, type JsonView } from '@/components/JsonViewSwitch';
 import { PageAddress } from '@/components/PageAddress';
 import { PageScanStatus } from '@/components/PageScanStatus';
 import { StatusText, type Status } from '@/components/StatusText';
@@ -10,12 +13,8 @@ import { errorMessage } from '@/utils/error-message';
 import { i18n } from '@/utils/i18n';
 import { usePageScan } from '@/utils/use-page-scan';
 import { collectJsonLd } from './collect';
-import { highlightJson, parseJsonLd, type JsonLdBlock } from './json-ld';
-import { JsonTree } from './JsonTree';
+import { parseJsonLd, type JsonLdBlock } from './json-ld';
 import './json-ld-tool.scss';
-
-const views = ['tree', 'raw'] as const;
-type View = (typeof views)[number];
 
 interface JsonLdItemProps {
   block: JsonLdBlock;
@@ -24,7 +23,7 @@ interface JsonLdItemProps {
 }
 
 function JsonLdItem({ block, number, onCopy }: JsonLdItemProps) {
-  const [view, setView] = useState<View>('tree');
+  const [view, setView] = useState<JsonView>('tree');
   const shownView = block.error === null ? view : 'raw';
 
   return (
@@ -32,22 +31,12 @@ function JsonLdItem({ block, number, onCopy }: JsonLdItemProps) {
       <div className="json-ld__header">
         <h2 className="json-ld__name">{i18n.t('jsonLd.block', [number])}</h2>
         {block.error === null && (
-          <fieldset className="json-ld__views">
-            <legend className="visually-hidden">{i18n.t('jsonLd.view', [number])}</legend>
-            {views.map((option) => (
-              <label key={option} className="json-ld__view">
-                <input
-                  className="json-ld__view-input visually-hidden"
-                  type="radio"
-                  name={`json-ld-view-${number}`}
-                  value={option}
-                  checked={view === option}
-                  onChange={() => setView(option)}
-                />
-                {i18n.t(`jsonLd.views.${option}`)}
-              </label>
-            ))}
-          </fieldset>
+          <JsonViewSwitch
+            name={`json-ld-view-${number}`}
+            legend={i18n.t('jsonLd.view', [number])}
+            value={view}
+            onChange={setView}
+          />
         )}
         <button
           className="button button--small"
@@ -75,19 +64,7 @@ function JsonLdItem({ block, number, onCopy }: JsonLdItemProps) {
       {shownView === 'tree' ? (
         <JsonTree value={block.value} label={i18n.t('jsonLd.treeLabel', [number])} />
       ) : (
-        <pre className="json-ld__preview">
-          <code lang="en">
-            {highlightJson(block.text).map((token, index) =>
-              token.kind === 'plain' ? (
-                token.text
-              ) : (
-                <span key={index} className={`json-ld__token json-ld__token--${token.kind}`}>
-                  {token.text}
-                </span>
-              ),
-            )}
-          </code>
-        </pre>
+        <JsonCode text={block.text} />
       )}
     </li>
   );

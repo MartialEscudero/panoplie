@@ -13,6 +13,7 @@ import {
   FileImage,
   Gauge,
   Image,
+  Layers,
   LetterText,
   Network,
   ListTree,
@@ -51,6 +52,7 @@ export type ToolId =
   | 'formFiller'
   | 'fonts'
   | 'performance'
+  | 'dataLayer'
   | 'capture'
   | 'imageEditor'
   | 'colorPicker'
@@ -166,6 +168,11 @@ export const tools: Tool[] = [
     id: 'performance',
     group: 'development',
     icon: Gauge,
+  },
+  {
+    id: 'dataLayer',
+    group: 'development',
+    icon: Layers,
   },
   {
     id: 'capture',

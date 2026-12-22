@@ -17,8 +17,15 @@ export async function runInTab<Args extends unknown[], Result>(
   tabId: number,
   func: (...args: Args) => Result,
   args: Args,
+  world: 'ISOLATED' | 'MAIN' = 'ISOLATED',
 ): Promise<Awaited<Result>> {
-  const [injection] = await browser.scripting.executeScript({ target: { tabId }, func, args });
+  const [injection] = await browser.scripting.executeScript({
+    target: { tabId },
+    func,
+    args,
+    // An older Firefox refuses this key: it is only given to the tool that needs it.
+    ...(world === 'MAIN' && { world }),
+  });
   if (!injection) {
     throw new Error('The page returned no result.');
   }

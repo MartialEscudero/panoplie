@@ -12,6 +12,7 @@ export type PageScan<Result> =
 export function usePageScan<Args extends unknown[], Result>(
   collect: (...args: Args) => Result,
   args: Args,
+  world?: 'ISOLATED' | 'MAIN',
 ): PageScan<Awaited<Result>> {
   const [scan, setScan] = useState<PageScan<Awaited<Result>>>({ status: 'loading' });
   const [initialArgs] = useState(args);
@@ -19,7 +20,7 @@ export function usePageScan<Args extends unknown[], Result>(
   useEffect(() => {
     let active = true;
     getActiveTab()
-      .then(async (tab) => ({ tab, data: await runInTab(tab.id, collect, initialArgs) }))
+      .then(async (tab) => ({ tab, data: await runInTab(tab.id, collect, initialArgs, world) }))
       .then(
         ({ tab, data }) => {
           if (active) {
@@ -35,14 +36,20 @@ export function usePageScan<Args extends unknown[], Result>(
     return () => {
       active = false;
     };
-  }, [collect, initialArgs]);
+  }, [collect, initialArgs, world]);
 
   return scan;
 }
 
 // The scan describes one page: switching tabs or loading another page makes it outdated.
-export function usePageChange(scan: PageScan<unknown>): { changed: boolean; dismiss: () => void } {
+// A tool that follows the page tells by itself when it is left: a new address can be the same page.
+export function usePageChange(
+  scan: PageScan<unknown>,
+  left?: boolean,
+): { changed: boolean; dismiss: () => void } {
   const [changed, setChanged] = useState(false);
+  const [leftDismissed, setLeftDismissed] = useState(false);
+  const follows = left !== undefined;
   const tabId = scan.status === 'ready' ? scan.tabId : null;
   const windowId = scan.status === 'ready' ? scan.windowId : null;
 
@@ -57,7 +64,7 @@ export function usePageChange(scan: PageScan<unknown>): { changed: boolean; dism
       }
     };
     const onUpdated = (id: number, change: { status?: string }) => {
-      if (id === tabId && change.status === 'loading') {
+      if (!follows && id === tabId && change.status === 'loading') {
         navigated = true;
         setChanged(true);
       }
@@ -68,7 +75,13 @@ export function usePageChange(scan: PageScan<unknown>): { changed: boolean; dism
       browser.tabs.onActivated.removeListener(onActivated);
       browser.tabs.onUpdated.removeListener(onUpdated);
     };
-  }, [tabId, windowId]);
+  }, [tabId, windowId, follows]);
 
-  return { changed, dismiss: () => setChanged(false) };
+  return {
+    changed: changed || (left === true && !leftDismissed),
+    dismiss: () => {
+      setChanged(false);
+      setLeftDismissed(left === true);
+    },
+  };
 }

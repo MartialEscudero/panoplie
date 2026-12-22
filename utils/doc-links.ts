@@ -58,6 +58,9 @@ const docs = {
   inp: 'https://web.dev/articles/inp',
   fcp: 'https://web.dev/articles/fcp',
   ttfb: 'https://web.dev/articles/ttfb',
+  googleDataLayer: 'https://developers.google.com/tag-platform/tag-manager/datalayer',
+  googleConsent: 'https://developers.google.com/tag-platform/security/guides/consent',
+  googleEvents: 'https://developers.google.com/analytics/devguides/collection/ga4/reference/events',
 } as const;
 
 export type DocId = keyof typeof docs;
@@ -86,6 +89,7 @@ export const toolDocs: Partial<Record<ToolId, DocId[]>> = {
   reflow: ['wcag1410'],
   visionSimulator: ['wcag141'],
   performance: ['webVitals', 'lcp', 'cls', 'inp', 'fcp', 'ttfb'],
+  dataLayer: ['googleDataLayer', 'googleEvents', 'googleConsent'],
 };
 
 export interface DocLink {

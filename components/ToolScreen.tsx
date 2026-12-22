@@ -8,6 +8,7 @@ import { ImageAltTool } from '@/tools/image-alt/ImageAltTool';
 import { ImageEditorTool } from '@/tools/image-editor/ImageEditorTool';
 import { LandmarksTool } from '@/tools/landmarks/LandmarksTool';
 import { SiteFilesTool } from '@/tools/site-files/SiteFilesTool';
+import { DataLayerTool } from '@/tools/data-layer/DataLayerTool';
 import { FontsTool } from '@/tools/fonts/FontsTool';
 import { FormFillerTool } from '@/tools/form-filler/FormFillerTool';
 import { FormsTool } from '@/tools/forms/FormsTool';
@@ -92,6 +93,7 @@ const toolViews: Partial<Record<ToolId, ComponentType<ToolViewProps>>> = {
   formFiller: FormFillerTool,
   fonts: FontsTool,
   performance: PerformanceTool,
+  dataLayer: DataLayerTool,
   imageEditor: ImageEditorTool,
   ruler: RulerTool,
   pageEditor: PageEditorTool,

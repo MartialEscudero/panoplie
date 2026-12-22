@@ -1,22 +1,11 @@
 import { errorMessage } from '../../utils/error-message';
+import { ownTypes } from '../../utils/json-types';
 
 export interface JsonLdBlock {
   value: unknown;
   types: string[];
   text: string;
   error: string | null;
-}
-
-export type JsonToken = { kind: 'key' | 'string' | 'number' | 'literal' | 'plain'; text: string };
-
-export function ownTypes(value: unknown): string[] {
-  if (typeof value !== 'object' || value === null || Array.isArray(value)) {
-    return [];
-  }
-  const type = (value as Record<string, unknown>)['@type'];
-  return (Array.isArray(type) ? type : [type]).filter(
-    (item): item is string => typeof item === 'string',
-  );
 }
 
 function typesOf(value: unknown): string[] {
@@ -42,30 +31,4 @@ export function parseJsonLd(source: string): JsonLdBlock {
   } catch (error: unknown) {
     return { value: null, types: [], text: source.trim(), error: errorMessage(error) };
   }
-}
-
-const tokenPattern =
-  /("(?:\\.|[^"\\])*")(\s*:)?|\b(?:true|false|null)\b|-?\d+(?:\.\d+)?(?:[eE][+-]?\d+)?/g;
-
-export function highlightJson(text: string): JsonToken[] {
-  const tokens: JsonToken[] = [];
-  let end = 0;
-  for (const match of text.matchAll(tokenPattern)) {
-    if (match.index > end) {
-      tokens.push({ kind: 'plain', text: text.slice(end, match.index) });
-    }
-    const [whole, string, colon] = match;
-    if (string === undefined) {
-      tokens.push({ kind: /^[-\d]/.test(whole) ? 'number' : 'literal', text: whole });
-    } else if (colon === undefined) {
-      tokens.push({ kind: 'string', text: string });
-    } else {
-      tokens.push({ kind: 'key', text: string }, { kind: 'plain', text: colon });
-    }
-    end = match.index + whole.length;
-  }
-  if (end < text.length) {
-    tokens.push({ kind: 'plain', text: text.slice(end) });
-  }
-  return tokens;
 }

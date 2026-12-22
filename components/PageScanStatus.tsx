@@ -7,10 +7,11 @@ import './page-scan-status.scss';
 interface PageScanStatusProps {
   scan: PageScan<unknown>;
   onRescan: () => void;
+  left?: boolean;
 }
 
-export function PageScanStatus({ scan, onRescan }: PageScanStatusProps) {
-  const pageChange = usePageChange(scan);
+export function PageScanStatus({ scan, onRescan, left }: PageScanStatusProps) {
+  const pageChange = usePageChange(scan, left);
 
   if (scan.status === 'loading') {
     return (

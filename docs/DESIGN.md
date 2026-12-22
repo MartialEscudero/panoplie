@@ -141,6 +141,7 @@ A color changed in `components/base.scss` must also be changed in `utils/overlay
 | List of results                     | `.result-list` (`components/result-list.scss`)        |
 | Turn something on or off            | `Switch`, `grouped` in a `.switch-group` card         |
 | Choose one of a few short options   | `SegmentedControl`                                    |
+| Show JSON, as a tree or raw         | `JsonViewSwitch`, `JsonTree` and `JsonCode`           |
 | Choose in a longer list             | A native `<select>`, as for the language              |
 | Short status next to a text         | `.chip`, `.chip--warn`, `.chip--fail`                 |
 | Nothing to show                     | `EmptyState`, with the pass tone when it is good news |

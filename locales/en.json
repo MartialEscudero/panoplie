@@ -266,6 +266,11 @@
       "short": "Performance",
       "description": "LCP, CLS, INP and page load times"
     },
+    "dataLayer": {
+      "name": "dataLayer and tags",
+      "short": "dataLayer",
+      "description": "Events, GA4 hits, tags and consent"
+    },
     "capture": {
       "name": "Screenshot",
       "short": "Screenshot",
@@ -508,14 +513,16 @@
     "copied": "JSON-LD block $1 copied.",
     "copyError": "The JSON-LD block could not be copied: $1",
     "view": "Display of block $1",
-    "views": {
-      "tree": "Tree",
-      "raw": "Raw"
-    },
     "treeLabel": "Tree of JSON-LD block $1",
-    "properties": "properties: $1",
-    "items": "items: $1",
     "found": "JSON-LD blocks found: $1"
+  },
+  "jsonTree": {
+    "properties": "properties: $1",
+    "items": "items: $1"
+  },
+  "jsonView": {
+    "tree": "Tree",
+    "raw": "Raw"
   },
   "sharePreview": {
     "counters": {
@@ -1580,6 +1587,36 @@
     "unknownSizes": "Resources from other sites with no known size: $1. The total is underestimated.",
     "footnote": "Measured in your browser for this load, with no request: values vary with the device, the network and the cache. Real users can get other values. Firefox does not measure CLS."
   },
+  "dataLayer": {
+    "view": "Content to show",
+    "tags": "Tags",
+    "entries": "Items in the dataLayer: $1",
+    "entriesLabel": "Items of the dataLayer, newest first",
+    "hitsLabel": "Hits sent to GA4, newest first",
+    "none": "No dataLayer on this page.",
+    "empty": "The dataLayer of this page is empty.",
+    "noHits": "No hit sent to GA4 from this page.",
+    "noTags": "No known tag on this page.",
+    "variables": "Variables, no event",
+    "command": "gtag command",
+    "batch": "Batched hit",
+    "batchHint": "The browser does not give the content of a batched hit.",
+    "manyRequests": "This page made many requests: the latest hits may be missing.",
+    "copy": "Copy",
+    "copied": "Copied.",
+    "copyError": "The content could not be copied: $1",
+    "liveError": "The list no longer updates: $1",
+    "tagsLabel": "Tags of the page",
+    "noId": "ID not found",
+    "consent": "Consent",
+    "noConsent": "Google consent mode is not used.",
+    "granted": "Granted",
+    "denied": "Denied",
+    "grantedByDefault": "Granted by default",
+    "deniedByDefault": "Denied by default",
+    "format": "Display of $1",
+    "byRegion": "Depends on the region"
+  },
   "fonts": {
     "counters": {
       "families": "Families used",
@@ -1741,7 +1778,10 @@
       "mdnHeaders": "MDN: HTTP headers",
       "mdnRedirections": "MDN: HTTP redirections",
       "mdnCaching": "MDN: HTTP caching",
-      "owaspHeaders": "OWASP: secure headers"
+      "owaspHeaders": "OWASP: secure headers",
+      "googleDataLayer": "Google: the data layer",
+      "googleEvents": "Google: GA4 events",
+      "googleConsent": "Google: consent mode"
     }
   },
   "highlight": {

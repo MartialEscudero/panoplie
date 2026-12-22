@@ -1,8 +1,8 @@
 import { ChevronDown, ChevronRight } from 'lucide-react';
 import { useState } from 'react';
-import { Icon } from '@/components/Icon';
 import { i18n } from '@/utils/i18n';
-import { ownTypes } from './json-ld';
+import { ownTypes } from '@/utils/json-types';
+import { Icon } from './Icon';
 import './json-tree.scss';
 
 const openDepth = 3;
@@ -71,7 +71,7 @@ function JsonNode({ name, value, depth }: JsonNodeProps) {
           {isArray ? `[${entries.length}]` : `{${entries.length}}`}
         </span>
         <span className="visually-hidden">
-          {i18n.t(isArray ? 'jsonLd.items' : 'jsonLd.properties', [String(entries.length)])}
+          {i18n.t(isArray ? 'jsonTree.items' : 'jsonTree.properties', [String(entries.length)])}
         </span>
       </button>
       {open && entries.length > 0 && (
