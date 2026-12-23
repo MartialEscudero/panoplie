@@ -15,6 +15,10 @@
 
 Panoplie replaces a dozen separate extensions with a single one. Open it next to any page to check its metadata, its structure, its accessibility or its performance.
 
+<p align="center">
+  <img src="store/screenshots/en/1-overview.png" alt="Panoplie open in the side panel, next to a web page: a search field, the favorite tools and the list of all the tools." width="800" />
+</p>
+
 **Panoplie is free and open source, and your help is welcome.** Fix a translation, improve a tool or suggest a new one: see [how to contribute](#contributing).
 
 Panoplie works in Chrome, Edge and Firefox: see [how to install it](#installing).
