@@ -7,7 +7,7 @@
   },
   "common": {
     "skip": "Aller au contenu",
-    "updated": "Mise à jour le 22 décembre 2026"
+    "updated": "Mise à jour le 23 décembre 2026"
   },
   "stores": {
     "label": "Installer l'extension",
@@ -71,7 +71,7 @@
         "title": "Ce que l'extension lit",
         "content": [
           "Quand vous ouvrez Panoplie sur une page, elle lit son contenu pour afficher ses résultats : titres, images, liens, formulaires, balises et en-têtes. Tout se passe dans votre navigateur. Rien n'est envoyé à l'auteur de Panoplie ni à un tiers.",
-          "L'outil « dataLayer et balises » lit aussi, tant qu'il est ouvert, les données que la page prépare pour ses outils de mesure d'audience et de publicité (son dataLayer), les adresses de ses envois à Google Analytics et les choix de consentement transmis à Google. Il les affiche, sans les garder ni les envoyer.",
+          "L'outil « dataLayer et balises » lit aussi, tant qu'il est ouvert, les données que la page prépare pour ses outils de mesure d'audience et de publicité (son dataLayer) et les choix de consentement transmis à Google. Il lit aussi les adresses des scripts et des requêtes de la page, pour reconnaître ses balises et ses envois à Google Analytics. Rien n'est envoyé, et rien n'est gardé une fois l'outil fermé.",
           "La lecture automatique des images et des vidéos ouvertes seules dans un onglet est facultative, et désactivée par défaut."
         ]
       },

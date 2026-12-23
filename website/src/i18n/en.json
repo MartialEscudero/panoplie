@@ -7,7 +7,7 @@
   },
   "common": {
     "skip": "Skip to content",
-    "updated": "Updated on December 22, 2026"
+    "updated": "Updated on December 23, 2026"
   },
   "stores": {
     "label": "Get the extension",
@@ -71,7 +71,7 @@
         "title": "What the extension reads",
         "content": [
           "When you open Panoplie on a page, it reads the content of that page to show its results: headings, images, links, forms, tags and headers. All of this happens in your browser. Nothing is sent to the author of Panoplie or to anyone else.",
-          "While it is open, the \"dataLayer and tags\" tool also reads the data that the page prepares for its analytics and advertising tools (its dataLayer), the addresses of its hits to Google Analytics and the consent choices given to Google. It shows them, and neither keeps nor sends them.",
+          "While it is open, the \"dataLayer and tags\" tool also reads the data that the page prepares for its analytics and advertising tools (its dataLayer) and the consent choices given to Google. It also reads the addresses of the scripts and requests of the page, to recognize its tags and its hits to Google Analytics. Nothing is sent, and nothing is kept once the tool is closed.",
           "Reading images and videos opened alone in a tab automatically is optional, and off by default."
         ]
       },

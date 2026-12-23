@@ -7,7 +7,7 @@
   },
   "common": {
     "skip": "Ir al contenido",
-    "updated": "Actualizado el 22 de diciembre de 2026"
+    "updated": "Actualizado el 23 de diciembre de 2026"
   },
   "stores": {
     "label": "Instalar la extensión",
@@ -71,7 +71,7 @@
         "title": "Lo que lee la extensión",
         "content": [
           "Cuando abres Panoplie en una página, lee su contenido para mostrar los resultados: encabezados, imágenes, enlaces, formularios, etiquetas y cabeceras. Todo ocurre en tu navegador. No se envía nada al autor de Panoplie ni a terceros.",
-          "Mientras está abierta, la herramienta «dataLayer y etiquetas» también lee los datos que la página prepara para sus herramientas de analítica y publicidad (su dataLayer), las direcciones de sus envíos a Google Analytics y las opciones de consentimiento transmitidas a Google. Los muestra, sin guardarlos ni enviarlos.",
+          "Mientras está abierta, la herramienta «dataLayer y etiquetas» también lee los datos que la página prepara para sus herramientas de analítica y publicidad (su dataLayer) y las opciones de consentimiento transmitidas a Google. También lee las direcciones de los scripts y de las solicitudes de la página, para reconocer sus etiquetas y sus envíos a Google Analytics. No se envía nada, y no se guarda nada una vez cerrada la herramienta.",
           "La lectura automática de las imágenes y los vídeos abiertos solos en una pestaña es opcional, y está desactivada por defecto."
         ]
       },

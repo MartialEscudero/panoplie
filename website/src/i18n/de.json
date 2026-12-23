@@ -7,7 +7,7 @@
   },
   "common": {
     "skip": "Zum Inhalt springen",
-    "updated": "Aktualisiert am 22. Dezember 2026"
+    "updated": "Aktualisiert am 23. Dezember 2026"
   },
   "stores": {
     "label": "Erweiterung installieren",
@@ -71,7 +71,7 @@
         "title": "Was die Erweiterung liest",
         "content": [
           "Wenn du Panoplie auf einer Seite öffnest, liest es deren Inhalt, um die Ergebnisse anzuzeigen: Überschriften, Bilder, Links, Formulare, Tags und Header. Alles geschieht in deinem Browser. Nichts wird an den Autor von Panoplie oder an Dritte gesendet.",
-          "Solange es geöffnet ist, liest das Werkzeug „dataLayer und Tags“ auch die Daten, die die Seite für ihre Analyse- und Werbetools vorbereitet (ihren dataLayer), die Adressen ihrer Aufrufe an Google Analytics und die an Google übermittelten Einwilligungen. Es zeigt sie an, ohne sie zu speichern oder zu senden.",
+          "Solange es geöffnet ist, liest das Werkzeug „dataLayer und Tags“ auch die Daten, die die Seite für ihre Analyse- und Werbetools vorbereitet (ihren dataLayer) und die an Google übermittelten Einwilligungen. Es liest auch die Adressen der Skripte und Anfragen der Seite, um ihre Tags und ihre Aufrufe an Google Analytics zu erkennen. Nichts wird gesendet, und nichts bleibt gespeichert, sobald das Werkzeug geschlossen ist.",
           "Das automatische Lesen von Bildern und Videos, die allein in einem Tab geöffnet sind, ist optional und standardmäßig ausgeschaltet."
         ]
       },

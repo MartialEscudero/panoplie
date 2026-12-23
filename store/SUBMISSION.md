@@ -35,7 +35,7 @@ What to paste in the forms of the Chrome Web Store, of Edge Add-ons and of Firef
 
 **scripting**
 
-> Runs the audits in the page of the current tab, when the user opens a tool. The scripts read the page, draw temporary marks over it, or insert a style sheet the user asked for, such as the WCAG text spacing. One script runs in the world of the page, for the "dataLayer and tags" tool: it reads the dataLayer, the ids of the Google tags and the consent choices, and changes nothing. All the code is inside the package.
+> Runs the audits in the page of the current tab, when the user opens a tool. The scripts read the page, draw temporary marks over it, or insert a style sheet the user asked for, such as the WCAG text spacing. One script runs in the world of the page, for the "dataLayer and tags" tool: it reads the dataLayer, the ids of the tags, the Google consent choices and the addresses of the scripts and requests of the page, and changes nothing. All the code is inside the package.
 
 **storage**
 
@@ -71,7 +71,7 @@ What to paste in the forms of the Chrome Web Store, of Edge Add-ons and of Firef
 
 ### Data usage
 
-No data is collected, so no category applies. Panoplie handles the content of the inspected page inside the browser, and sends none of it to its author or to a third party. The three certifications then hold:
+Tick "Website content" only. Google asks to declare the data an extension handles [even when it stays on the device](https://developer.chrome.com/docs/webstore/program-policies/user-data-faq), and Panoplie reads the content of the inspected page. It sends none of it to its author or to a third party. The three certifications then hold:
 
 - No sale or transfer of user data to third parties.
 - No use of user data for a purpose unrelated to the single purpose.
