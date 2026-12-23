@@ -1,7 +1,7 @@
-// The Edge listing does not exist yet: without an address, its rating button stays disabled.
+// A store without an address (null) has its rating button disabled.
 const storeReviewUrls: Record<string, string | null> = {
   chrome: 'https://chromewebstore.google.com/detail/pefialkgakcdjdbbaihoigliadlbkdgk/reviews',
-  edge: null,
+  edge: 'https://microsoftedge.microsoft.com/addons/detail/ceihonlogekanncfdcagapeggjkcljmn',
   firefox: 'https://addons.mozilla.org/firefox/addon/panoplie@panoplie.app/reviews/',
 };
 
