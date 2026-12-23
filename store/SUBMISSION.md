@@ -91,6 +91,27 @@ The links to our websites carry a fixed tag (`utm_source=panoplie`) with nothing
 - Category: Developer Tools
 - Single purpose, permissions and data use: the answers given to the Chrome Web Store, since both packages ask for the same permissions.
 
+### Notes for certification
+
+Asked at every submission. Answer "Yes" to the question about the info for testers, then paste:
+
+> No account, password or other product is needed. Everything is free and works right after the install.
+>
+> How to test:
+>
+> 1. Open any public web page (not an edge:// page or the store, where browsers block extensions).
+> 2. Click the Panoplie icon. It opens in the side panel. The first time, a welcome screen lets you choose the language.
+> 3. Choose a tool, or "Full report" to run several audits together.
+>
+> Features that depend on the page or on a permission:
+>
+> - "Broken links" and "HTTP headers" ask for access to the sites they are about to test, and give it back at the end of the test.
+> - "Image and video info" works on an image or a video opened alone in a tab. Its automatic display is optional and off by default. Turning it on asks for access to all sites.
+> - "dataLayer and tags" shows results on pages that use Google Tag Manager or Google Analytics.
+> - Pasting an image in the image editor asks for clipboard access, on that click only.
+>
+> Panoplie collects no data and uses no remote code. The source code is public: <https://github.com/MartialEscudero/panoplie>
+
 ## Firefox Add-ons
 
 - Package: `.output/panoplie-<version>-firefox.zip`
