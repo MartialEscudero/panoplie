@@ -22,7 +22,7 @@ const images = ['home', 'page', 'report'] as const;
     <p class="landing__text">{texts.home.intro}</p>
     <div class="landing__install">
       <StoreList texts={texts} />
-      <a class="store" href={releasesUrl}>
+      <a class="store store--wide" href={releasesUrl}>
         <GitHubIcon large />
         <span class="store__name">
           <span class="visually-hidden">{texts.stores.download} </span>
@@ -35,13 +35,21 @@ const images = ['home', 'page', 'report'] as const;
     {
       images.map((image) => (
         <figure class="shot">
-          <img
-            class="shot__image"
-            src={`/images/${image}.svg`}
-            width="1280"
-            height="800"
-            alt={texts.images[image].alt}
-          />
+          <picture>
+            <source
+              media="(width < 48rem)"
+              srcset={`/images/${image}-small.svg`}
+              width="720"
+              height="760"
+            />
+            <img
+              class="shot__image"
+              src={`/images/${image}.svg`}
+              width="1280"
+              height="800"
+              alt={texts.images[image].alt}
+            />
+          </picture>
           <figcaption class="shot__caption">{texts.images[image].caption}</figcaption>
         </figure>
       ))
