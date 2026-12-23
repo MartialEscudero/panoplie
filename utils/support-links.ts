@@ -1,8 +1,8 @@
-// The store listings do not exist yet: without an address, the rating buttons stay disabled.
+// The Edge listing does not exist yet: without an address, its rating button stays disabled.
 const storeReviewUrls: Record<string, string | null> = {
-  chrome: null,
+  chrome: 'https://chromewebstore.google.com/detail/pefialkgakcdjdbbaihoigliadlbkdgk/reviews',
   edge: null,
-  firefox: null,
+  firefox: 'https://addons.mozilla.org/firefox/addon/panoplie@panoplie.app/reviews/',
 };
 
 export const issueReportUrl = 'https://github.com/MartialEscudero/panoplie/issues';
