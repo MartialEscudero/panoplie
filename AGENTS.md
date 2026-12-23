@@ -27,7 +27,7 @@ Panoplie is a cross-browser extension that gathers everyday tools for web develo
 
 ## Status
 
-Panoplie is in production: every change on `main` can reach the users with the next version. The version in `package.json` is the reference. Only the maintainer raises it, and 1.0.0 is kept for the release on the browser stores.
+Panoplie is in production: every change on `main` can reach the users with the next version. The version in `package.json` is the reference. Only the maintainer raises it.
 
 Every tool listed in [docs/TOOLS.md](docs/TOOLS.md) is built and works in Chrome, Edge and Firefox. A store without an address in `utils/support-links.ts` has its rating button disabled: the address is added once the listing exists.
 
