@@ -5,7 +5,7 @@ Panoplie reúne en una sola extensión las herramientas diarias de desarrollador
 SEO
 - Análisis SEO: Title, description, canonical, robots, hreflang
 - Datos estructurados: Bloques JSON-LD de la página, en árbol o en bruto
-- Vista previa al compartir: Aspecto de un enlace en Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack y Discord
+- Vista previa al compartir: Aspecto de un enlace compartido en redes sociales y aplicaciones de mensajería
 - Enlaces rotos: Enlaces con error, redirigidos o que apuntan a un ancla inexistente
 - robots.txt y sitemap: Acceso de los robots a la página y mapas del sitio
 - Cabeceras HTTP: Estado, redirecciones, caché y seguridad de la página

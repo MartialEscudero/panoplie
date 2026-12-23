@@ -15,6 +15,8 @@ What to paste in the forms of the Chrome Web Store, of Edge Add-ons and of Firef
 | Support           | <https://github.com/MartialEscudero/panoplie/issues>                                                                                                                                |
 | Privacy policy    | <https://panoplie.app/privacy/>                                                                                                                                                     |
 
+Never list sites or brands in a description: the Chrome Web Store refused the 1.0.0 for the names of the social networks, as [keyword spam](https://developer.chrome.com/docs/webstore/program-policies/listing-requirements).
+
 `npm run screenshots` makes the images again, to run when the interface changes. It needs Google Chrome: outside macOS, give its path in `CHROME_PATH`. For some languages only: `npm run screenshots -- fr de`.
 
 ## Chrome Web Store
@@ -119,5 +121,10 @@ The links to our websites carry a fixed tag (`utm_source=panoplie`) with nothing
 > - declarativeNetRequestWithHostAccess: two tools add session rules on the current tab. One blocks the scripts of the page with a Content-Security-Policy header, the other lets the page be shown in a frame 320 px wide.
 > - webRequest: the "HTTP headers" tool shows each step of a redirect. The listeners exist during the test alone, leave out the requests of the tabs, and keep only the events of the request sent by the extension itself.
 > - <all_urls> (optional): never granted at install. The tools that test links or redirects ask for the access to these sites only, and give it back at the end. Firefox also needs the access to the current site to apply the session rules. The access to all sites is only asked for two options on images and videos opened alone in a tab, off by default: their information and the edit button. They are suggested once, in the setup window shown after the install.
+>
+> Warnings of the validator: they come from three libraries installed from npm, not from our code.
+>
+> - "Unsafe assignment to innerHTML": React (react-dom) and Driver.js, the guided tour. We never use dangerouslySetInnerHTML, and the tour only shows the translated texts of the package. Nothing read in a page goes through innerHTML.
+> - "The Function constructor is eval": pdfmake, which makes the PDF files. It is an old way to find the global object, Function("return this")(), kept as a fallback after globalThis. It never runs in Firefox, and the default Content Security Policy of the extension would block it.
 >
 > No analytics, no remote code. Requests only go to the inspected site, its resources and the addresses it links to. Those that test links are sent without cookies.

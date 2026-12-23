@@ -5,7 +5,7 @@ Panoplie vereint die Alltagswerkzeuge für Webentwickler, SEO-Fachleute und Barr
 SEO
 - SEO-Analyse: Title, description, canonical, robots, hreflang
 - Strukturierte Daten: JSON-LD-Blöcke der Seite, als Baum oder roh
-- Teilen-Vorschau: So sieht ein Link auf Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack und Discord aus
+- Teilen-Vorschau: So sieht ein geteilter Link in sozialen Netzwerken und Messenger-Apps aus
 - Defekte Links: Links mit Fehler, Weiterleitung oder fehlendem Anker
 - robots.txt und Sitemap: Zugriff der Robots auf die Seite und Sitemaps
 - HTTP-Header: Status, Weiterleitungen, Cache und Sicherheit der Seite

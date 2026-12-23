@@ -5,7 +5,7 @@ Panoplie gathers the everyday tools of web developers, SEO specialists and acces
 SEO
 - SEO analysis: Title, description, canonical, robots, hreflang
 - Structured data: JSON-LD blocks of the page, as a tree or raw
-- Share preview: How a link looks on Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack and Discord
+- Share preview: How a link looks when it is shared on social networks and in messaging apps
 - Broken links: Links that fail, redirect or point to a missing anchor
 - robots.txt and sitemap: Robots access to the page and site maps
 - HTTP headers: Status, redirects, cache and security of the page

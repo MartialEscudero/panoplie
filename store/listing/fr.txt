@@ -5,7 +5,7 @@ Panoplie réunit dans une seule extension les outils du quotidien des développe
 SEO
 - Analyse SEO : Title, description, canonical, robots, hreflang
 - Données structurées : Blocs JSON-LD de la page, en arbre ou en brut
-- Aperçu de partage : Rendu d'un lien sur Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack et Discord
+- Aperçu de partage : Rendu d'un lien partagé sur les réseaux sociaux et dans les messageries
 - Liens cassés : Liens en erreur, redirigés ou vers une ancre absente
 - robots.txt et sitemap : Accès des robots à la page et plans du site
 - En-têtes HTTP : Statut, redirections, cache et sécurité de la page
