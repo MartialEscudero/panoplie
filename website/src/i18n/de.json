@@ -250,6 +250,24 @@
     "contents": "Versionen",
     "sections": [
       {
+        "id": "v1.0.0",
+        "title": "Version 1.0.0",
+        "content": [
+          "Veröffentlicht am 23. Dezember 2026.",
+          "Panoplie kommt in die Stores der Browser, zuerst bei Edge: Die Erweiterung ist mit einem Klick installiert und aktualisiert sich von selbst.",
+          [
+            "Dieselben 27 Werkzeuge wie in Version 0.10.0.",
+            "Die Schaltfläche „Panoplie bewerten“ in den Einstellungen öffnet jetzt den Store."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Version 1.0.0 auf GitHub ansehen",
+            "to": "v1.0.0"
+          }
+        ]
+      },
+      {
         "id": "v0.10.0",
         "title": "Version 0.10.0",
         "content": [

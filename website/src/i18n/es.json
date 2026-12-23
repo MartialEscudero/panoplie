@@ -250,6 +250,24 @@
     "contents": "Versiones",
     "sections": [
       {
+        "id": "v1.0.0",
+        "title": "Versión 1.0.0",
+        "content": [
+          "Publicada el 23 de diciembre de 2026.",
+          "Panoplie llega a las tiendas de los navegadores, empezando por Edge: se instala con un clic y se actualiza sola.",
+          [
+            "Las mismas 27 herramientas que la versión 0.10.0.",
+            "El botón «Valorar Panoplie» de los ajustes ya abre la tienda."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Ver la versión 1.0.0 en GitHub",
+            "to": "v1.0.0"
+          }
+        ]
+      },
+      {
         "id": "v0.10.0",
         "title": "Versión 0.10.0",
         "content": [

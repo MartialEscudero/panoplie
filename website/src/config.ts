@@ -11,6 +11,7 @@ export const textLinks: Record<string, string> = {
   author: authorFromLegalUrl,
   license: licenseUrl,
   source: repositoryUrl,
+  'v1.0.0': `${releasesUrl}/tag/v1.0.0`,
   'v0.10.0': `${releasesUrl}/tag/v0.10.0`,
   'v0.9.0': `${releasesUrl}/tag/v0.9.0`,
   githubPrivacy:
@@ -29,7 +30,11 @@ export interface Store {
 export const stores: Store[] = [
   { name: 'Chrome', logo: '/logos/chrome.svg', url: null },
   { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
-  { name: 'Edge', logo: '/logos/edge.svg', url: null },
+  {
+    name: 'Edge',
+    logo: '/logos/edge.svg',
+    url: 'https://microsoftedge.microsoft.com/addons/detail/panoplie/ceihonlogekanncfdcagapeggjkcljmn',
+  },
 ];
 
 export const analytics = {
