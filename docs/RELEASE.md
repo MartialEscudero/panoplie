@@ -28,7 +28,8 @@ What is not needed to rebuild the extension stays out of the sources: see `exclu
 
 1. Push a `v<version>` tag on the released commit. The CI runs every check again and keeps the packages for 30 days.
 2. Create the GitHub release of this tag, with the Chrome, Edge and Firefox packages. The website links to it. Its notes are the changelog of the project: say what changes for the users, in plain words.
-3. Send the packages to the stores, with the texts and the answers of [store/SUBMISSION.md](../store/SUBMISSION.md).
+3. Add the version at the top of `releases.sections`, in every file of `website/src/i18n/`, and its link in `website/src/config.ts`. The footer of the website shows the first version of this list.
+4. Send the packages to the stores, with the texts and the answers of [store/SUBMISSION.md](../store/SUBMISSION.md).
 
 ## 4. After the stores accept it
 

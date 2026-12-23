@@ -28,6 +28,7 @@ export const GET: APIRoute = ({ site }) => {
       (locale) =>
         `- [Home, ${locale.name}](${address(pagePath(locale, 'home'))}): ${locale.texts.home.heading}`,
     ),
+    `- [What's new](${address(pagePath(defaultLocale, 'releases'))}): ${texts.releases.description}`,
     `- [Privacy policy](${address(pagePath(defaultLocale, 'privacy'))}): ${texts.privacy.description}`,
     '',
     '## Links',

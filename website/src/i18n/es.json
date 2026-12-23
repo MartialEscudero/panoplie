@@ -241,5 +241,55 @@
         ]
       }
     ]
+  },
+  "releases": {
+    "title": "Novedades - Panoplie",
+    "description": "Las versiones de la extensión de navegador Panoplie y lo que cambia en cada una, de la más reciente a la primera.",
+    "heading": "Novedades",
+    "summary": "Lo que cambia en Panoplie, versión a versión.",
+    "contents": "Versiones",
+    "sections": [
+      {
+        "id": "v0.10.0",
+        "title": "Versión 0.10.0",
+        "content": [
+          "Publicada el 22 de diciembre de 2026.",
+          "Una herramienta número 27 se une al grupo Desarrollo: dataLayer y etiquetas. Muestra lo que una página envía a sus herramientas de medición y de publicidad.",
+          [
+            "Todos los eventos del dataLayer, en árbol o en bruto, listos para copiar.",
+            "Los envíos a GA4, con sus parámetros y sus productos.",
+            "Las etiquetas de la página, con sus identificadores.",
+            "Lo que el modo de consentimiento de Google concede o deniega."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Ver la versión 0.10.0 en GitHub",
+            "to": "v0.10.0"
+          }
+        ]
+      },
+      {
+        "id": "v0.9.0",
+        "title": "Versión 0.9.0",
+        "content": [
+          "Publicada el 22 de diciembre de 2026.",
+          "La primera versión pública: 26 herramientas diarias para desarrolladores web, especialistas SEO y auditores de accesibilidad.",
+          [
+            "SEO y difusión: metadatos, datos estructurados, vistas previas al compartir, enlaces y cabeceras HTTP.",
+            "Accesibilidad: encabezados, imágenes, contraste, orden de tabulación, formularios y simulador de visión.",
+            "Desarrollo: JavaScript y CSS, formularios, fuentes y rendimiento.",
+            "Visual: captura de pantalla, editor de imágenes, selector de color, regla y cuadrícula.",
+            "Un informe completo, para exportar en Markdown o PDF."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Ver la versión 0.9.0 en GitHub",
+            "to": "v0.9.0"
+          }
+        ]
+      }
+    ]
   }
 }

@@ -239,5 +239,55 @@
         ]
       }
     ]
+  },
+  "releases": {
+    "title": "Nouveautés - Panoplie",
+    "description": "Les versions de l'extension de navigateur Panoplie et ce que chacune change, de la plus récente à la première.",
+    "heading": "Nouveautés",
+    "summary": "Ce qui change dans Panoplie, version par version.",
+    "contents": "Versions",
+    "sections": [
+      {
+        "id": "v0.10.0",
+        "title": "Version 0.10.0",
+        "content": [
+          "Publiée le 22 décembre 2026.",
+          "Un 27e outil rejoint le groupe Développement : dataLayer et balises. Il montre ce qu'une page envoie à ses outils de mesure et de publicité.",
+          [
+            "Tous les événements du dataLayer, en arbre ou en brut, prêts à copier.",
+            "Les envois GA4, avec leurs paramètres et leurs produits.",
+            "Les balises de la page, avec leurs identifiants.",
+            "Ce que le mode de consentement de Google accorde ou refuse."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Voir la version 0.10.0 sur GitHub",
+            "to": "v0.10.0"
+          }
+        ]
+      },
+      {
+        "id": "v0.9.0",
+        "title": "Version 0.9.0",
+        "content": [
+          "Publiée le 22 décembre 2026.",
+          "La première version publique : 26 outils du quotidien pour les développeurs web, les experts SEO et les auditeurs accessibilité.",
+          [
+            "SEO et partage : métadonnées, données structurées, aperçus de partage, liens et en-têtes HTTP.",
+            "Accessibilité : titres, images, contraste, ordre de tabulation, formulaires et simulateur de vision.",
+            "Développement : JavaScript et CSS, formulaires, polices et performances.",
+            "Visuel : capture d'écran, éditeur d'image, pipette, règle et grille.",
+            "Un rapport complet, à exporter en Markdown ou en PDF."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Voir la version 0.9.0 sur GitHub",
+            "to": "v0.9.0"
+          }
+        ]
+      }
+    ]
   }
 }

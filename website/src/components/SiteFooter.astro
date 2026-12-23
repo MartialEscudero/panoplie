@@ -11,6 +11,7 @@ interface Props {
 
 const { locale, page } = Astro.props;
 const { texts } = locale;
+const [latestRelease] = texts.releases.sections;
 ---
 
 <footer class="site-footer">
@@ -20,6 +21,13 @@ const { texts } = locale;
   </p>
   <nav class="site-footer__nav" aria-label={texts.footer.label}>
     <ul class="site-footer__list" role="list">
+      <li>
+        <a
+          class="site-footer__link"
+          href={pagePath(locale, 'releases')}
+          aria-current={page === 'releases' ? 'page' : undefined}>{latestRelease.title}</a
+        >
+      </li>
       <li>
         <a
           class="site-footer__link"

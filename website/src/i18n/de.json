@@ -241,5 +241,55 @@
         ]
       }
     ]
+  },
+  "releases": {
+    "title": "Neuerungen - Panoplie",
+    "description": "Die Versionen der Browsererweiterung Panoplie und was sich mit jeder ändert, von der neuesten bis zur ersten.",
+    "heading": "Neuerungen",
+    "summary": "Was sich in Panoplie ändert, Version für Version.",
+    "contents": "Versionen",
+    "sections": [
+      {
+        "id": "v0.10.0",
+        "title": "Version 0.10.0",
+        "content": [
+          "Veröffentlicht am 22. Dezember 2026.",
+          "Ein 27. Werkzeug ergänzt die Gruppe Entwicklung: dataLayer und Tags. Es zeigt, was eine Seite an ihre Analyse- und Werbedienste sendet.",
+          [
+            "Alle Ereignisse des dataLayer, als Baum oder als Rohdaten, bereit zum Kopieren.",
+            "Die GA4-Aufrufe mit ihren Parametern und Produkten.",
+            "Die Tags der Seite mit ihren IDs.",
+            "Was der Einwilligungsmodus von Google erlaubt oder ablehnt."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Version 0.10.0 auf GitHub ansehen",
+            "to": "v0.10.0"
+          }
+        ]
+      },
+      {
+        "id": "v0.9.0",
+        "title": "Version 0.9.0",
+        "content": [
+          "Veröffentlicht am 22. Dezember 2026.",
+          "Die erste öffentliche Version: 26 Alltagswerkzeuge für Webentwickler, SEO-Fachleute und Barrierefreiheitsprüfer.",
+          [
+            "SEO und Teilen: Metadaten, strukturierte Daten, Teilen-Vorschau, Links und HTTP-Header.",
+            "Barrierefreiheit: Überschriften, Bilder, Kontrast, Tab-Reihenfolge, Formulare und Sehsimulator.",
+            "Entwicklung: JavaScript und CSS, Formulare, Schriften und Leistung.",
+            "Visuell: Screenshot, Bildeditor, Farbpipette, Lineal und Raster.",
+            "Ein vollständiger Bericht, als Markdown oder PDF exportierbar."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Version 0.9.0 auf GitHub ansehen",
+            "to": "v0.9.0"
+          }
+        ]
+      }
+    ]
   }
 }

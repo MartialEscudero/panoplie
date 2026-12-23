@@ -23,7 +23,7 @@ Panoplie is a cross-browser extension that gathers everyday tools for web develo
 - Distribution: the browser stores, and the GitHub releases for those who do without them.
 - License: [Mozilla Public License 2.0](LICENSE). The code is public, at <https://github.com/MartialEscudero/panoplie>.
 - Languages: the interface is available in French, English, Spanish and German.
-- The website, [panoplie.app](https://panoplie.app), lives in `website/`: a landing page, the privacy policy and the legal notice.
+- The website, [panoplie.app](https://panoplie.app), lives in `website/`: a landing page, the list of the versions, the privacy policy and the legal notice.
 
 ## Status
 

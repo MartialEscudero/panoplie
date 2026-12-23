@@ -10,6 +10,7 @@ interface Props {
 }
 
 interface Section {
+  id?: string;
   title: string;
   content: (string | string[])[];
   analyticsChoice?: boolean;
@@ -37,8 +38,23 @@ function linkUrl(name: string): string {
   <h1 class="text-page__title">{heading}</h1>
   <p class="text-page__summary">{summary}</p>
   {
+    page === 'releases' && (
+      <nav aria-label={texts.releases.contents}>
+        <ul class="text-page__contents" role="list">
+          {texts.releases.sections.map((release) => (
+            <li>
+              <a class="text-page__anchor" href={`#${release.id}`}>
+                {release.title}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    )
+  }
+  {
     sections.map((section) => (
-      <section class="text-page__section">
+      <section class="text-page__section" id={section.id}>
         <h2 class="text-page__heading">{section.title}</h2>
         {section.content.map((block) =>
           typeof block === 'string' ? (
@@ -66,5 +82,5 @@ function linkUrl(name: string): string {
       </section>
     ))
   }
-  <p class="text-page__date">{texts.common.updated}</p>
+  {page !== 'releases' && <p class="text-page__date">{texts.common.updated}</p>}
 </main>

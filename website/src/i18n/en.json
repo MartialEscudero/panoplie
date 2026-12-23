@@ -239,5 +239,55 @@
         ]
       }
     ]
+  },
+  "releases": {
+    "title": "What's new - Panoplie",
+    "description": "The versions of the Panoplie browser extension and what each one changes, from the latest to the first.",
+    "heading": "What's new",
+    "summary": "What changes in Panoplie, version by version.",
+    "contents": "Versions",
+    "sections": [
+      {
+        "id": "v0.10.0",
+        "title": "Version 0.10.0",
+        "content": [
+          "Released on December 22, 2026.",
+          "A 27th tool joins the Development group: dataLayer and tags. It shows what a page sends to its analytics and advertising tools.",
+          [
+            "Every event of the dataLayer, as a tree or raw, ready to copy.",
+            "The GA4 hits, with their parameters and their products.",
+            "The tags of the page, with their ids.",
+            "What Google consent mode grants or denies."
+          ]
+        ],
+        "links": [
+          {
+            "text": "See version 0.10.0 on GitHub",
+            "to": "v0.10.0"
+          }
+        ]
+      },
+      {
+        "id": "v0.9.0",
+        "title": "Version 0.9.0",
+        "content": [
+          "Released on December 22, 2026.",
+          "The first public version: 26 everyday tools for web developers, SEO specialists and accessibility auditors.",
+          [
+            "SEO and sharing: metadata, structured data, share previews, links and HTTP headers.",
+            "Accessibility: headings, images, contrast, tab order, forms and vision simulator.",
+            "Development: JavaScript and CSS, forms, fonts and performance.",
+            "Visual: screenshot, image editor, color picker, ruler and grid.",
+            "A full report, to export as Markdown or PDF."
+          ]
+        ],
+        "links": [
+          {
+            "text": "See version 0.9.0 on GitHub",
+            "to": "v0.9.0"
+          }
+        ]
+      }
+    ]
   }
 }

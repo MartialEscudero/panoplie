@@ -11,6 +11,8 @@ export const textLinks: Record<string, string> = {
   author: authorFromLegalUrl,
   license: licenseUrl,
   source: repositoryUrl,
+  'v0.10.0': `${releasesUrl}/tag/v0.10.0`,
+  'v0.9.0': `${releasesUrl}/tag/v0.9.0`,
   githubPrivacy:
     'https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement',
   cnil: 'https://www.cnil.fr/fr/plaintes',

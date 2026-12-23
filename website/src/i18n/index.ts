@@ -4,7 +4,7 @@ import es from './es.json';
 import fr from './fr.json';
 
 export type Texts = typeof en;
-export type PageName = 'home' | 'privacy' | 'legal';
+export type PageName = 'home' | 'releases' | 'privacy' | 'legal';
 
 export interface Locale {
   lang: string;
@@ -20,7 +20,7 @@ export const defaultLocale: Locale = {
   name: 'English',
   openGraph: 'en_US',
   path: '',
-  slugs: { privacy: 'privacy', legal: 'legal-notice' },
+  slugs: { releases: 'releases', privacy: 'privacy', legal: 'legal-notice' },
   texts: en,
 };
 
@@ -31,7 +31,7 @@ export const locales: Locale[] = [
     name: 'Français',
     openGraph: 'fr_FR',
     path: 'fr',
-    slugs: { privacy: 'confidentialite', legal: 'mentions-legales' },
+    slugs: { releases: 'nouveautes', privacy: 'confidentialite', legal: 'mentions-legales' },
     texts: fr,
   },
   {
@@ -39,7 +39,7 @@ export const locales: Locale[] = [
     name: 'Español',
     openGraph: 'es_ES',
     path: 'es',
-    slugs: { privacy: 'privacidad', legal: 'aviso-legal' },
+    slugs: { releases: 'novedades', privacy: 'privacidad', legal: 'aviso-legal' },
     texts: es,
   },
   {
@@ -47,12 +47,12 @@ export const locales: Locale[] = [
     name: 'Deutsch',
     openGraph: 'de_DE',
     path: 'de',
-    slugs: { privacy: 'datenschutz', legal: 'impressum' },
+    slugs: { releases: 'neuerungen', privacy: 'datenschutz', legal: 'impressum' },
     texts: de,
   },
 ];
 
-export const pageNames: PageName[] = ['home', 'privacy', 'legal'];
+export const pageNames: PageName[] = ['home', 'releases', 'privacy', 'legal'];
 
 export function pagePath(locale: Locale, page: PageName): string {
   const parts = [locale.path, page === 'home' ? '' : locale.slugs[page]].filter(Boolean);
