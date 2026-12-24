@@ -28,7 +28,11 @@ export interface Store {
 
 // A store without an address is shown as "soon", with no link.
 export const stores: Store[] = [
-  { name: 'Chrome', logo: '/logos/chrome.svg', url: null },
+  {
+    name: 'Chrome',
+    logo: '/logos/chrome.svg',
+    url: 'https://chromewebstore.google.com/detail/panoplie/pefialkgakcdjdbbaihoigliadlbkdgk',
+  },
   { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
   {
     name: 'Edge',
