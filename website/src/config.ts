@@ -11,6 +11,7 @@ export const textLinks: Record<string, string> = {
   author: authorFromLegalUrl,
   license: licenseUrl,
   source: repositoryUrl,
+  'v1.1.0': `${releasesUrl}/tag/v1.1.0`,
   'v1.0.0': `${releasesUrl}/tag/v1.0.0`,
   'v0.10.0': `${releasesUrl}/tag/v0.10.0`,
   'v0.9.0': `${releasesUrl}/tag/v0.9.0`,
@@ -20,10 +21,14 @@ export const textLinks: Record<string, string> = {
   authorities: 'https://www.edpb.europa.eu/about-edpb/about-edpb/members_en',
 };
 
+export const shotbrushUrl =
+  'https://shotbrush.panoplie.app/?utm_source=panoplie&utm_medium=website&utm_campaign=home';
+
 export interface Store {
   name: string;
   logo: string;
   url: string | null;
+  reviewUrl?: string;
 }
 
 // A store without an address is shown as "soon", with no link.
@@ -32,16 +37,20 @@ export const stores: Store[] = [
     name: 'Chrome',
     logo: '/logos/chrome.svg',
     url: 'https://chromewebstore.google.com/detail/panoplie/pefialkgakcdjdbbaihoigliadlbkdgk',
+    reviewUrl: 'https://chromewebstore.google.com/detail/pefialkgakcdjdbbaihoigliadlbkdgk/reviews',
   },
   {
     name: 'Firefox',
     logo: '/logos/firefox.svg',
     url: 'https://addons.mozilla.org/firefox/addon/panoplie/',
+    reviewUrl: 'https://addons.mozilla.org/firefox/addon/panoplie/reviews/',
   },
   {
     name: 'Edge',
     logo: '/logos/edge.svg',
     url: 'https://microsoftedge.microsoft.com/addons/detail/panoplie/ceihonlogekanncfdcagapeggjkcljmn',
+    reviewUrl:
+      'https://microsoftedge.microsoft.com/addons/detail/panoplie/ceihonlogekanncfdcagapeggjkcljmn',
   },
 ];
 

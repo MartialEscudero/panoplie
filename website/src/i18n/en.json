@@ -34,10 +34,32 @@
       "title": "No data collected",
       "text": "What the extension reads stays in your browser."
     },
-    "openSource": {
-      "title": "Free and open source",
-      "text": "The code is public, under the Mozilla Public License 2.0."
+    "free": {
+      "title": "Free, with no ads",
+      "text": "No account, no paid version."
+    },
+    "access": {
+      "title": "Access on a click",
+      "text": "By default, Panoplie only reads a page when you open it there."
     }
+  },
+  "openSource": {
+    "title": "Free and open source",
+    "text": "All the code is public: you can check what the extension does, reuse it and improve it.",
+    "source": "See the code on GitHub",
+    "idea": "Suggest an idea"
+  },
+  "review": {
+    "title": "Your review matters",
+    "text": "Panoplie is free and has no ads: a rating on your browser's store helps others find it.",
+    "on": "Leave a review on the store of"
+  },
+  "shotbrush": {
+    "label": "New extension",
+    "title": "ShotBrush, to capture and edit images",
+    "text": "Capture the full page in one click, then add arrows, text or blur before you export. These are Panoplie's screenshots and image editor, in a free and open source extension of their own.",
+    "link": "Discover ShotBrush",
+    "alt": "The ShotBrush editor, with a full page annotated: a frame, an arrow, a text, two numbered steps and blurred contact details."
   },
   "footer": {
     "label": "Information",
@@ -45,7 +67,7 @@
     "legal": "Legal notice",
     "source": "Source code on",
     "language": "Language:",
-    "credit": "panoplie.app by"
+    "credit": "By"
   },
   "choice": {
     "stop": "Stop counting my visits",
@@ -247,6 +269,27 @@
     "summary": "What changes in Panoplie, version by version.",
     "contents": "Versions",
     "sections": [
+      {
+        "id": "v1.1.0",
+        "title": "Version 1.1.0",
+        "content": [
+          "Released in December 2026. The stores offer it as soon as they have approved it.",
+          "The image editor goes further, and the screenshots also come in an extension of their own, ShotBrush.",
+          [
+            "A magnifier enlarges a part of the image.",
+            "A colored margin and a shadow dress up the screenshot.",
+            "The image can be made smaller when it is exported.",
+            "The editor asks for confirmation before it closes.",
+            "In Firefox, Panoplie needs version 128 or later."
+          ]
+        ],
+        "links": [
+          {
+            "text": "See version 1.1.0 on GitHub",
+            "to": "v1.1.0"
+          }
+        ]
+      },
       {
         "id": "v1.0.0",
         "title": "Version 1.0.0",

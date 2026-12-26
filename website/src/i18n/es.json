@@ -34,10 +34,32 @@
       "title": "Ningún dato recopilado",
       "text": "Lo que lee la extensión se queda en tu navegador."
     },
-    "openSource": {
-      "title": "Gratuita y de código abierto",
-      "text": "El código es público, con la licencia Mozilla Public License 2.0."
+    "free": {
+      "title": "Gratis y sin publicidad",
+      "text": "Sin cuenta, sin versión de pago."
+    },
+    "access": {
+      "title": "Acceso con un clic",
+      "text": "Por defecto, Panoplie solo lee una página cuando lo abres en ella."
     }
+  },
+  "openSource": {
+    "title": "Libre y de código abierto",
+    "text": "Todo el código es público: puedes comprobar qué hace la extensión, reutilizarlo y mejorarlo.",
+    "source": "Ver el código en GitHub",
+    "idea": "Proponer una idea"
+  },
+  "review": {
+    "title": "Tu opinión cuenta",
+    "text": "Panoplie es gratis y sin publicidad: una valoración en la tienda de tu navegador ayuda a darlo a conocer.",
+    "on": "Dejar una reseña en la tienda de"
+  },
+  "shotbrush": {
+    "label": "Nueva extensión",
+    "title": "ShotBrush, para capturar y retocar imágenes",
+    "text": "Captura la página entera con un clic y añade flechas, texto o desenfoque antes de exportar. Son las capturas y el editor de Panoplie, en una extensión aparte, gratuita y de código abierto.",
+    "link": "Descubrir ShotBrush",
+    "alt": "El editor de ShotBrush, con una página entera anotada: un marco, una flecha, un texto, dos pasos numerados y unos datos de contacto desenfocados."
   },
   "footer": {
     "label": "Información",
@@ -45,7 +67,7 @@
     "legal": "Aviso legal",
     "source": "Código fuente en",
     "language": "Idioma:",
-    "credit": "panoplie.app por"
+    "credit": "Por"
   },
   "choice": {
     "stop": "No contar más mis visitas",
@@ -249,6 +271,27 @@
     "summary": "Lo que cambia en Panoplie, versión a versión.",
     "contents": "Versiones",
     "sections": [
+      {
+        "id": "v1.1.0",
+        "title": "Versión 1.1.0",
+        "content": [
+          "Publicada en diciembre de 2026. Las tiendas la ofrecen en cuanto la aprueban.",
+          "El editor de imágenes va más lejos, y las capturas también existen en una extensión aparte, ShotBrush.",
+          [
+            "Una lupa amplía una parte de la imagen.",
+            "Un margen de color y una sombra visten la captura.",
+            "La imagen se puede reducir al exportarla.",
+            "El editor pide confirmación antes de cerrarse.",
+            "En Firefox, Panoplie necesita la versión 128 o una posterior."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Ver la versión 1.1.0 en GitHub",
+            "to": "v1.1.0"
+          }
+        ]
+      },
       {
         "id": "v1.0.0",
         "title": "Versión 1.0.0",
