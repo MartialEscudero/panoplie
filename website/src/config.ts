@@ -33,7 +33,11 @@ export const stores: Store[] = [
     logo: '/logos/chrome.svg',
     url: 'https://chromewebstore.google.com/detail/panoplie/pefialkgakcdjdbbaihoigliadlbkdgk',
   },
-  { name: 'Firefox', logo: '/logos/firefox.svg', url: null },
+  {
+    name: 'Firefox',
+    logo: '/logos/firefox.svg',
+    url: 'https://addons.mozilla.org/firefox/addon/panoplie/',
+  },
   {
     name: 'Edge',
     logo: '/logos/edge.svg',
