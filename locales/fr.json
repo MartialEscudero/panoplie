@@ -306,7 +306,9 @@
     "report": "Signaler un problème",
     "reportHint": "Un bug, une erreur de traduction, une idée",
     "hide": "Masquer ce message",
-    "hideError": "Le message n'a pas pu être masqué : $1"
+    "hideError": "Le message n'a pas pu être masqué : $1",
+    "shotbrush": "Essayer ShotBrush",
+    "shotbrushHint": "La capture et l'éditeur d'image de Panoplie, dans une extension à part"
   },
   "settings": {
     "title": "Réglages",
@@ -800,140 +802,17 @@
       "visible": "Capturer la page visible",
       "zone": "Capturer une zone précise",
       "page": "Capturer la page entière"
-    },
-    "modes": {
-      "visible": "Page visible",
-      "zone": "Zone précise",
-      "page": "Page entière"
-    },
-    "delay": {
-      "legend": "Délai",
-      "none": "Aucun",
-      "seconds": "$1 s"
-    },
-    "error": "La capture a échoué. Cliquez sur l'icône de Panoplie depuis la page à capturer, puis recommencez. Les pages du navigateur et des stores ne peuvent pas être capturées. Détail : $1",
-    "errors": {
-      "tabChanged": "L'onglet n'est plus affiché. Gardez-le au premier plan pendant la capture."
-    },
-    "zone": {
-      "help": "Cliquez un bloc ou tracez un cadre. Entrée : capturer.",
-      "parent": "Bloc parent"
-    },
-    "cancel": "Annuler",
-    "close": "Fermer",
-    "loading": "Capture de la page…"
+    }
   },
   "imageEditor": {
     "badge": {
       "label": "Bouton de retouche sur les images",
-      "help": "Un bouton pinceau s'affiche sur une image ouverte seule dans un onglet, pour la retoucher ici.",
-      "button": "Retoucher l'image (Panoplie)"
+      "help": "Un bouton pinceau s'affiche sur une image ouverte seule dans un onglet, pour la retoucher ici."
     },
     "drop": {
-      "text": "Déposez une image ici, ou collez-la.",
-      "choose": "Choisir",
       "error": "L'image n'a pas pu être ouverte. Détail : $1",
-      "chooseImage": "Choisir ou coller une image",
-      "paste": "Coller une image",
-      "clipboardRefused": "Le navigateur n'a pas donné accès au presse-papier. Collez l'image ici avec Ctrl+V, ou Cmd+V sur Mac.",
-      "noImage": "Le presse-papier ne contient pas d'image. Copiez une image, puis recommencez."
-    },
-    "title": "Éditeur d'image",
-    "loading": "Ouverture de l'image…",
-    "gone": "Cette image n'est plus disponible : Panoplie ne garde aucune capture. Refaites-la ou ouvrez une image.",
-    "unreadable": "Ce fichier n'est pas une image que le navigateur sait lire.",
-    "localFile": "Le fichier local n'a pas pu être lu. Autorisez Panoplie à accéder aux URL de fichier dans la page des extensions.",
-    "reduced": "L'image était trop grande pour le navigateur : elle a été réduite à $1 % de sa taille.",
-    "cut": "Page très longue : la capture s'arrête après 40 écrans.",
-    "fileName": "Nom du fichier",
-    "toolbar": "Outils",
-    "tools": {
-      "select": "Sélectionner",
-      "crop": "Rogner",
-      "arrow": "Flèche",
-      "rect": "Rectangle",
-      "ellipse": "Ellipse",
-      "pen": "Dessin libre",
-      "highlight": "Surligneur",
-      "text": "Texte",
-      "step": "Pastille numérotée",
-      "blur": "Flou",
-      "lens": "Loupe",
-      "backdrop": "Habillage"
-    },
-    "selectHelp": "Cliquez un élément pour le déplacer ou le modifier.",
-    "remove": "Supprimer",
-    "removed": "Élément supprimé.",
-    "cancel": "Annuler",
-    "color": "Couleur",
-    "colors": {
-      "red": "Rouge",
-      "orange": "Orange",
-      "yellow": "Jaune",
-      "green": "Vert",
-      "blue": "Bleu",
-      "black": "Noir",
-      "white": "Blanc",
-      "other": "Autre couleur"
-    },
-    "strokes": {
-      "legend": "Épaisseur du trait",
-      "small": "Fin",
-      "medium": "Moyen",
-      "large": "Épais"
-    },
-    "textSizes": {
-      "legend": "Taille",
-      "small": "Petite",
-      "medium": "Moyenne",
-      "large": "Grande"
-    },
-    "blurStrength": "Force du flou",
-    "blurHelp": "Tracez un rectangle sur ce qui doit être caché. Pour un mot de passe ou un numéro de carte, recadrez plutôt.",
-    "magnification": "Grossissement",
-    "margins": {
-      "legend": "Marge",
-      "none": "Aucune",
-      "small": "Petite",
-      "medium": "Moyenne",
-      "large": "Grande"
-    },
-    "backdropHelp": "Ajoutez une marge de couleur autour de l'image.",
-    "shadow": "Ombre",
-    "ratios": {
-      "legend": "Proportions",
-      "free": "Libre",
-      "square": "Carré"
-    },
-    "stage": "Image à retoucher, $1 × $2 pixels",
-    "stageHelp": "Entrée ajoute l'élément de l'outil choisi. Les flèches déplacent l'élément sélectionné, Maj et les flèches le redimensionnent, Suppr le supprime. Maintenez Maj pendant le tracé pour un trait droit, un carré ou un cercle.",
-    "textLabel": "Texte à écrire sur l'image",
-    "undo": "Annuler la dernière action",
-    "redo": "Rétablir",
-    "zoomOut": "Zoom arrière",
-    "zoomIn": "Zoom avant",
-    "fit": "Ajuster",
-    "realSize": "Taille réelle, 100 %",
-    "copy": "Copier",
-    "copied": "Image copiée.",
-    "copyError": "La copie a échoué. Détail : $1",
-    "copyUnsupported": "Ce navigateur ne sait pas copier une image. Téléchargez-la.",
-    "download": "Télécharger en $1",
-    "downloaded": "Image téléchargée en $1.",
-    "downloadError": "Le téléchargement a échoué. Détail : $1",
-    "chooseFormat": "Choisir le format",
-    "format": "Format",
-    "formats": {
-      "png": "Sans perte, le plus net",
-      "jpeg": "Léger, pour les photos",
-      "webp": "Le plus léger, pour le web",
-      "pdf": "Une seule page, pour partager ou imprimer"
-    },
-    "quality": "Qualité",
-    "exportSize": "Taille de l'image",
-    "formatTooLarge": "Le format $1 s'arrête à $2 pixels de côté. Choisissez PNG ou rognez l'image.",
-    "formatUnsupported": "Ce navigateur ne sait pas écrire le format $1.",
-    "choiceError": "Le format choisi n'a pas pu être enregistré : $1"
+      "chooseImage": "Choisir ou coller une image"
+    }
   },
   "mapProviders": {
     "openStreetMap": "OpenStreetMap",

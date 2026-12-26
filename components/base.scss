@@ -1,3 +1,5 @@
+@use 'shotbrush-core/styles/shared';
+
 @font-face {
   font-family: Figtree;
   src: url('../assets/fonts/figtree.woff2') format('woff2');
@@ -283,31 +285,6 @@ body {
   body {
     background-color: #fff;
   }
-}
-
-.visually-hidden {
-  position: absolute;
-  width: 0.0625rem;
-  height: 0.0625rem;
-  overflow: hidden;
-  clip-path: inset(50%);
-  white-space: nowrap;
-}
-
-.icon {
-  flex-shrink: 0;
-  width: 1.125rem;
-  height: 1.125rem;
-}
-
-.icon--small {
-  width: 1rem;
-  height: 1rem;
-}
-
-.icon--large {
-  width: 1.625rem;
-  height: 1.625rem;
 }
 
 .chip {

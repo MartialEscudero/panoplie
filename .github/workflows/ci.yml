@@ -30,7 +30,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
       - run: npm ci
-      - run: scripts/check.sh
+      - run: npm run check
 
   audit:
     name: Dependency audit

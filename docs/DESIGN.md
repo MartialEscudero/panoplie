@@ -10,7 +10,7 @@ Read [ACCESSIBILITY.md](ACCESSIBILITY.md) as well before changing the interface.
 - **The answer first.** A tool opens on its verdict or its counters, then the details. Long explanations stay folded.
 - **The value stands out.** On a result card, the name of the field is small and muted, and the value found is the largest text (1rem, 600). With no value, the finding takes its place. In a list, the issue found is in 600.
 - **Color has a meaning.** Red, amber and green only say fail, to review and pass. The accent marks what is active, focused or clickable. Nothing is colored for decoration, except the tool tiles, tinted by group.
-- **One look for one role.** Reuse a component of `components/` before writing new styles.
+- **One look for one role.** Reuse a component of `components/` before writing new styles. Those that the image editor also uses, such as `Tooltip` or `Switch`, come from shotbrush-core: a change there also reaches the ShotBrush extension.
 - **Narrow by default.** Everything must work in a 320 px wide side panel and in the 400 px popup, in one column.
 
 ## Identity
@@ -153,7 +153,7 @@ A color changed in `components/base.scss` must also be changed in `utils/overlay
 
 ### Buttons
 
-All the action buttons, and the links that look like one, use the `.button` block of `components/button.scss`. A screen only adds a class of its own to place a button, never to restyle it.
+All the action buttons, and the links that look like one, use the `.button` block of `styles/button.scss`, in shotbrush-core. A screen only adds a class of its own to place a button, never to restyle it.
 
 - **`.button`**: the default, 2.25rem high, 0.5rem radius, surface background, `--color-control` border, weight 500. Never a pill: that shape is for chips and switches.
 - **`.button--primary`**: full width, 2.75rem high, text color as background. At most one in view, for the action that starts the tool.

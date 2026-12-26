@@ -306,7 +306,9 @@
     "report": "Informar de un problema",
     "reportHint": "Un error, una traducción incorrecta, una idea",
     "hide": "Ocultar este mensaje",
-    "hideError": "No se pudo ocultar el mensaje: $1"
+    "hideError": "No se pudo ocultar el mensaje: $1",
+    "shotbrush": "Probar ShotBrush",
+    "shotbrushHint": "Las capturas y el editor de imágenes de Panoplie, en una extensión aparte"
   },
   "settings": {
     "title": "Ajustes",
@@ -800,140 +802,17 @@
       "visible": "Capturar la página visible",
       "zone": "Capturar una zona precisa",
       "page": "Capturar la página entera"
-    },
-    "modes": {
-      "visible": "Página visible",
-      "zone": "Zona precisa",
-      "page": "Página entera"
-    },
-    "delay": {
-      "legend": "Retardo",
-      "none": "Ninguno",
-      "seconds": "$1 s"
-    },
-    "error": "La captura falló. Haz clic en el icono de Panoplie desde la página que quieres capturar y vuelve a intentarlo. Las páginas del navegador y de las tiendas no se pueden capturar. Detalle: $1",
-    "errors": {
-      "tabChanged": "La pestaña ya no está visible. Mantenla en primer plano durante la captura."
-    },
-    "zone": {
-      "help": "Haz clic en un bloque o traza un marco. Intro: capturar.",
-      "parent": "Bloque padre"
-    },
-    "cancel": "Cancelar",
-    "close": "Cerrar",
-    "loading": "Capturando la página…"
+    }
   },
   "imageEditor": {
     "badge": {
       "label": "Botón de retoque en las imágenes",
-      "help": "Aparece un botón con un pincel sobre una imagen abierta sola en una pestaña, para retocarla aquí.",
-      "button": "Retocar la imagen (Panoplie)"
+      "help": "Aparece un botón con un pincel sobre una imagen abierta sola en una pestaña, para retocarla aquí."
     },
     "drop": {
-      "text": "Suelta una imagen aquí, o pégala.",
-      "choose": "Elegir",
       "error": "No se pudo abrir la imagen. Detalle: $1",
-      "chooseImage": "Elegir o pegar una imagen",
-      "paste": "Pegar una imagen",
-      "clipboardRefused": "El navegador no dio acceso al portapapeles. Pega la imagen aquí con Ctrl+V, o Cmd+V en Mac.",
-      "noImage": "No hay ninguna imagen en el portapapeles. Copia una imagen y vuelve a intentarlo."
-    },
-    "title": "Editor de imágenes",
-    "loading": "Abriendo la imagen…",
-    "gone": "Esta imagen ya no está disponible: Panoplie no guarda ninguna captura. Repítela o abre una imagen.",
-    "unreadable": "Este archivo no es una imagen que el navegador pueda leer.",
-    "localFile": "No se pudo leer el archivo local. Permite a Panoplie acceder a las URL de archivo en la página de extensiones.",
-    "reduced": "La imagen era demasiado grande para el navegador: se redujo al $1 % de su tamaño.",
-    "cut": "Página muy larga: la captura se detiene tras 40 pantallas.",
-    "fileName": "Nombre del archivo",
-    "toolbar": "Herramientas",
-    "tools": {
-      "select": "Seleccionar",
-      "crop": "Recortar",
-      "arrow": "Flecha",
-      "rect": "Rectángulo",
-      "ellipse": "Elipse",
-      "pen": "Dibujo libre",
-      "highlight": "Resaltador",
-      "text": "Texto",
-      "step": "Paso numerado",
-      "blur": "Desenfoque",
-      "lens": "Lupa",
-      "backdrop": "Fondo"
-    },
-    "selectHelp": "Haz clic en un elemento para moverlo o modificarlo.",
-    "remove": "Eliminar",
-    "removed": "Elemento eliminado.",
-    "cancel": "Cancelar",
-    "color": "Color",
-    "colors": {
-      "red": "Rojo",
-      "orange": "Naranja",
-      "yellow": "Amarillo",
-      "green": "Verde",
-      "blue": "Azul",
-      "black": "Negro",
-      "white": "Blanco",
-      "other": "Otro color"
-    },
-    "strokes": {
-      "legend": "Grosor del trazo",
-      "small": "Fino",
-      "medium": "Medio",
-      "large": "Grueso"
-    },
-    "textSizes": {
-      "legend": "Tamaño",
-      "small": "Pequeño",
-      "medium": "Mediano",
-      "large": "Grande"
-    },
-    "blurStrength": "Intensidad del desenfoque",
-    "blurHelp": "Traza un rectángulo sobre lo que debe ocultarse. Para una contraseña o un número de tarjeta, mejor recorta.",
-    "magnification": "Aumento",
-    "margins": {
-      "legend": "Margen",
-      "none": "Ninguno",
-      "small": "Pequeño",
-      "medium": "Mediano",
-      "large": "Grande"
-    },
-    "backdropHelp": "Añade un margen de color alrededor de la imagen.",
-    "shadow": "Sombra",
-    "ratios": {
-      "legend": "Proporciones",
-      "free": "Libre",
-      "square": "Cuadrado"
-    },
-    "stage": "Imagen para retocar, $1 × $2 píxeles",
-    "stageHelp": "Intro añade el elemento de la herramienta elegida. Las flechas mueven el elemento seleccionado, Mayús y las flechas cambian su tamaño, Supr lo elimina. Mantén pulsada Mayús al trazar para obtener una línea recta, un cuadrado o un círculo.",
-    "textLabel": "Texto para escribir en la imagen",
-    "undo": "Deshacer",
-    "redo": "Rehacer",
-    "zoomOut": "Alejar",
-    "zoomIn": "Acercar",
-    "fit": "Ajustar",
-    "realSize": "Tamaño real, 100 %",
-    "copy": "Copiar",
-    "copied": "Imagen copiada.",
-    "copyError": "La copia falló. Detalle: $1",
-    "copyUnsupported": "Este navegador no puede copiar una imagen. Descárgala.",
-    "download": "Descargar en $1",
-    "downloaded": "Imagen descargada en $1.",
-    "downloadError": "La descarga falló. Detalle: $1",
-    "chooseFormat": "Elegir el formato",
-    "format": "Formato",
-    "formats": {
-      "png": "Sin pérdida, el más nítido",
-      "jpeg": "Ligero, para fotos",
-      "webp": "El más ligero, para la web",
-      "pdf": "Una sola página, para compartir o imprimir"
-    },
-    "quality": "Calidad",
-    "exportSize": "Tamaño de la imagen",
-    "formatTooLarge": "El formato $1 admite hasta $2 píxeles por lado. Elige PNG o recorta la imagen.",
-    "formatUnsupported": "Este navegador no puede escribir el formato $1.",
-    "choiceError": "No se pudo guardar el formato elegido: $1"
+      "chooseImage": "Elegir o pegar una imagen"
+    }
   },
   "mapProviders": {
     "openStreetMap": "OpenStreetMap",

@@ -168,9 +168,8 @@ body {
 
 .landing__facts {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
   gap: 2rem 3rem;
-  max-width: 56rem;
   margin-top: 5rem;
   margin-inline: auto;
 }
@@ -257,6 +256,155 @@ a.store:hover {
   font-size: 1.0625rem;
   font-weight: 600;
   text-wrap: balance;
+}
+
+.spotlight {
+  display: grid;
+  grid-template-columns: 5fr 7fr;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 1.5rem;
+  padding: 3rem;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+  text-align: left;
+}
+
+.spotlight__body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.spotlight__logo {
+  width: 4rem;
+  height: 4rem;
+  margin-bottom: 0.5rem;
+}
+
+.spotlight__label {
+  color: var(--color-accent);
+  font-weight: 600;
+}
+
+.spotlight__title {
+  font-size: clamp(1.625rem, 1.3rem + 1.2vw, 2.125rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+.spotlight__text {
+  color: var(--color-muted);
+  text-wrap: pretty;
+}
+
+.spotlight__image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 1rem;
+  box-shadow: 0 1.5rem 2.5rem -1.5rem rgb(79 44 14 / 22%);
+}
+
+.landing__cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-top: 5.5rem;
+  text-align: left;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.75rem;
+  padding: 2rem;
+  border: 0.0625rem solid var(--color-border);
+  border-radius: 1.5rem;
+  background: var(--color-surface);
+}
+
+.card--dark {
+  border-color: #1f2430;
+  background: #1f2430;
+  color: #f4f1ea;
+}
+
+.card__title {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+
+.card__text {
+  max-width: 34rem;
+  text-wrap: pretty;
+}
+
+.card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+}
+
+.button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.5rem 1.125rem;
+  border: 0.0625rem solid var(--color-control);
+  border-radius: 0.75rem;
+  color: var(--color-text);
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+}
+
+.button:hover {
+  background: var(--color-hover);
+}
+
+.button--dark {
+  flex-shrink: 0;
+  border-color: transparent;
+  background: var(--color-text);
+  color: var(--color-surface);
+}
+
+.button--dark:hover {
+  background: #343b4b;
+}
+
+.button--light {
+  border-color: transparent;
+  background: #f4f1ea;
+}
+
+.button--light:hover {
+  background: #ffffff;
+}
+
+.button--outline {
+  border-color: #a9adb8;
+  color: #f4f1ea;
+}
+
+.button--outline:hover {
+  background: #343b4b;
+}
+
+.button--light:focus-visible,
+.button--outline:focus-visible {
+  outline-color: #f4f1ea;
 }
 
 .fact {
@@ -545,6 +693,14 @@ a.store:hover {
   font-weight: 700;
 }
 
+@media (width < 64rem) {
+  .spotlight {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    padding: 2rem;
+  }
+}
+
 @media (48rem <= width < 64rem) {
   .landing__shots {
     grid-template-columns: repeat(2, 1fr);
@@ -629,6 +785,24 @@ a.store:hover {
 
   .shot__caption {
     margin-top: 1rem;
+  }
+
+  .spotlight {
+    width: min(28rem, 100%);
+    margin-top: 1rem;
+    margin-inline: auto;
+    padding: 1.5rem;
+  }
+
+  .landing__cards {
+    grid-template-columns: minmax(0, 28rem);
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 3.5rem;
+  }
+
+  .card {
+    padding: 1.5rem;
   }
 
   .landing__facts {

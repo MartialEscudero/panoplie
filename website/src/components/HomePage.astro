@@ -1,5 +1,5 @@
 ---
-import { releasesUrl } from '../config';
+import { issuesUrl, releasesUrl, repositoryUrl, shotbrushUrl, stores } from '../config';
 import type { Texts } from '../i18n';
 import Brand from './Brand.astro';
 import GitHubIcon from './GitHubIcon.astro';
@@ -7,10 +7,11 @@ import StoreList from './StoreList.astro';
 
 interface Props {
   texts: Texts;
+  lang: string;
 }
 
-const { texts } = Astro.props;
-const facts = ['privacy', 'openSource'] as const;
+const { texts, lang } = Astro.props;
+const facts = ['privacy', 'free', 'access'] as const;
 const images = ['home', 'page', 'report'] as const;
 ---
 
@@ -66,6 +67,67 @@ const images = ['home', 'page', 'report'] as const;
       ))
     }
   </div>
+  <div class="landing__cards">
+    <section class="card card--dark">
+      <h2 class="card__title">{texts.openSource.title}</h2>
+      <p class="card__text">{texts.openSource.text}</p>
+      <ul class="card__actions" role="list">
+        <li>
+          <a class="button button--light" href={repositoryUrl}>
+            <GitHubIcon />
+            {texts.openSource.source}
+          </a>
+        </li>
+        <li>
+          <a class="button button--outline" href={issuesUrl}>{texts.openSource.idea}</a>
+        </li>
+      </ul>
+    </section>
+    <section class="card">
+      <h2 class="card__title">{texts.review.title}</h2>
+      <p class="card__text">{texts.review.text}</p>
+      <ul class="card__actions" role="list">
+        {
+          stores.map(
+            (store) =>
+              store.reviewUrl && (
+                <li>
+                  <a class="button" href={store.reviewUrl}>
+                    <span class="visually-hidden">{texts.review.on} </span>
+                    {store.name}
+                  </a>
+                </li>
+              ),
+          )
+        }
+      </ul>
+    </section>
+  </div>
+  <section class="spotlight">
+    <div class="spotlight__body">
+      <img class="spotlight__logo" src="/logos/shotbrush.svg" width="64" height="64" alt="" />
+      <p class="spotlight__label">{texts.shotbrush.label}</p>
+      <h2 class="spotlight__title">{texts.shotbrush.title}</h2>
+      <p class="spotlight__text">{texts.shotbrush.text}</p>
+      <a class="button button--dark" href={shotbrushUrl}>{texts.shotbrush.link}</a>
+    </div>
+    <picture>
+      <source
+        media="(width < 48rem)"
+        srcset={`/images/shotbrush/${lang}-small.webp`}
+        width="1440"
+        height="1520"
+      />
+      <img
+        class="spotlight__image"
+        src={`/images/shotbrush/${lang}.webp`}
+        width="2560"
+        height="1600"
+        loading="lazy"
+        alt={texts.shotbrush.alt}
+      />
+    </picture>
+  </section>
 </main>
 
 <script>

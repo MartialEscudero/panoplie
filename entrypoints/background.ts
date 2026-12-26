@@ -5,11 +5,11 @@ import {
   captureFromShortcut,
   forgetTabCapture,
   isCaptureCommand,
-} from '@/tools/capture/background';
-import { isCaptureMessage } from '@/tools/capture/messages';
+} from 'shotbrush-core/capture/background';
+import { isCaptureMessage } from 'shotbrush-core/capture/messages';
 import { saveColor } from '@/tools/color-picker/color-history';
 import { isColorPick } from '@/tools/color-picker/picker';
-import { answerEditorMessage } from '@/tools/image-editor/background';
+import { answerEditorMessage } from 'shotbrush-core/editor/background';
 import type { LocalMediaRead } from '@/tools/media-info/local-file';
 import type { MediaKind } from '@/tools/media-info/media';
 import {
@@ -20,8 +20,9 @@ import {
 } from '@/tools/media-info/messages';
 import { mediaSetup } from '@/tools/media-info/setup';
 import { reflowRuleId, removeReflowRule } from '@/tools/reflow/view';
-import { forgetEditorTab } from '@/utils/editor-images';
-import { isEditorMessage } from '@/utils/editor-messages';
+import { forgetEditorTab } from 'shotbrush-core/utils/editor-images';
+import { isEditorMessage } from 'shotbrush-core/utils/editor-messages';
+import { captureApp } from '@/utils/capture-app';
 import { errorMessage } from '@/utils/error-message';
 import { mediaBadges, syncMediaDetector } from '@/utils/media-badges';
 import { isRemoveEffectsRequest, removeEffectsFromPage } from '@/utils/page-badge';
@@ -188,7 +189,7 @@ export default defineBackground(() => {
       // The panel would take a part of the width to capture.
       closePanels()
         .catch(reportError)
-        .then(() => captureFromShortcut(command))
+        .then(() => captureFromShortcut(command, captureApp))
         .catch(reportError);
     }
   });
@@ -256,9 +257,9 @@ export default defineBackground(() => {
       showMediaBadges(tabId, sender.frameId ?? 0).catch(reportError);
     }
     const answer = isCaptureMessage(message)
-      ? answerCaptureMessage(message, sender)
+      ? answerCaptureMessage(message, sender, captureApp)
       : isEditorMessage(message)
-        ? answerEditorMessage(message, sender)
+        ? answerEditorMessage(message, sender, captureApp)
         : null;
     if (answer !== null) {
       answer.then(

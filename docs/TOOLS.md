@@ -35,7 +35,9 @@ What each tool does, how a tool is built, how to add one, and the rules for the 
 
 ## Structure of a tool
 
-Each tool has its own folder, `tools/<tool-name>/`, holding its UI and its page logic. A tool must not import another tool. Logic shared by several tools goes to `utils/` or `components/`, for example `utils/element-overlay.ts`, which outlines page elements for most of the audit tools, or `utils/page-picker.ts`, with which the screenshot and the ruler let the user choose a block of the page.
+Each tool has its own folder, `tools/<tool-name>/`, holding its UI and its page logic. A tool must not import another tool. Logic shared by several tools goes to `utils/` or `components/`, for example `utils/element-overlay.ts`, which outlines page elements for most of the audit tools, or `utils/page-picker.ts`, with which the ruler lets the user choose a block of the page.
+
+The screenshot and the image editor are the exception. Their code, their texts and the components they use are in [shotbrush-core](https://github.com/MartialEscudero/shotbrush-core), the engine shared with the ShotBrush extension. `tools/image-editor/` only holds the screen of the tool in the panel, and `utils/capture-app.ts` what Panoplie gives to the engine: its badges, its language and its colors. A fix of the capture or of the editor is made in the engine, and reaches Panoplie with a new version of it in `package.json`.
 
 A tool usually splits into:
 
@@ -64,7 +66,7 @@ Read [DESIGN.md](DESIGN.md) and [ACCESSIBILITY.md](ACCESSIBILITY.md) before buil
 - Render overlays inside a Shadow DOM, so the page CSS and ours never leak into each other. Without it, overlays look broken on some sites and our styles can change the page being audited.
 - Never break the inspected page: no global styles, no global variables, no lasting DOM changes. Users run Panoplie on their own sites, production included, and a tool that changes the page distorts what they measure. The only exception is a tool whose purpose is to change the page (toggles, vision simulator, text spacing, reflow, column grid, editable page, form filler): the user turns the effect on, it can be undone, and it is declared in `utils/page-effects.ts` so that the banner and the badge in the page show it. The form filler declares none: what it writes stays in the fields, as if the user had typed it, and it never submits a form.
 - Clean up everything when a tool is turned off, for the same reason.
-- A full page capture scrolls the page, and holds its sticky and fixed elements for a few seconds: without it, they would come back on every screen of the image. `tools/capture/page.ts` puts the styles and the scroll position back, even after an error or a cancelled capture.
-- A capture hides what is not part of the page: the badges of Panoplie and the help bar of the ruler (`utils/badge-visibility.ts`). A new badge must be added there. The column grid stays in the image, and so do the measures of the ruler in a capture of the visible page.
-- A native modal dialog makes the rest of the page inert and covers it. What the capture shows then goes inside the dialog, as a popover (`addToPage` in `utils/page-picker.ts`).
+- A full page capture scrolls the page, and holds its sticky and fixed elements for a few seconds: without it, they would come back on every screen of the image. `capture/page.ts`, in shotbrush-core, puts the styles and the scroll position back, even after an error or a cancelled capture.
+- A capture hides what is not part of the page: the badges of Panoplie and the help bar of the ruler (`badges` in `utils/capture-app.ts`). A new badge must be added there. The column grid stays in the image, and so do the measures of the ruler in a capture of the visible page.
+- A native modal dialog makes the rest of the page inert and covers it. What the capture shows then goes inside the dialog, as a popover (`addToPage` in `utils/page-picker.ts` of shotbrush-core).
 - Overlays are visual aids: they must not steal focus or alter the page accessibility tree. Otherwise our own tools would falsify the audits they display, for example a tab order overlay adding focusable elements. The only exception is the capture menu, a dialog that the user opens: it takes the focus, then gives it back.

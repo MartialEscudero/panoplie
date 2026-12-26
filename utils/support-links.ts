@@ -13,6 +13,12 @@ export const websiteFromLogoUrl = `${websiteUrl}/?utm_source=panoplie&utm_medium
 
 export const websiteFromAboutUrl = `${websiteUrl}/?utm_source=panoplie&utm_medium=extension&utm_campaign=about`;
 
+export const shotbrushUrl =
+  'https://shotbrush.panoplie.app/?utm_source=panoplie&utm_medium=extension&utm_campaign=about';
+
+export const shotbrushFromEditorUrl =
+  'https://shotbrush.panoplie.app/?utm_source=panoplie&utm_medium=extension&utm_campaign=editor';
+
 export const authorUrl =
   'https://martialescudero.com/?utm_source=panoplie&utm_medium=extension&utm_campaign=about';
 

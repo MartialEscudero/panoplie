@@ -1,4 +1,4 @@
-import { CircleCheck, CircleX, TriangleExclamationPoint, type LucideIcon } from 'lucide-react';
+import { CircleCheck, CircleX, TriangleExclamationPoint } from 'lucide-react';
 import logoOnDark from '@/brand/logo/panoplie-logo-small-on-dark.svg';
 import logoOnDark2x from '@/brand/logo/panoplie-logo-small-on-dark-2x.svg';
 import logoOnLight from '@/brand/logo/panoplie-logo-small-on-light.svg';
@@ -10,27 +10,10 @@ import stackedLogoOnLight2x from '@/brand/logo/panoplie-logo-stacked-small-on-li
 import { i18n } from '@/utils/i18n';
 import { logoShapes, logoViewBox } from '@/utils/logo';
 
-interface IconProps {
-  icon: LucideIcon;
-  small?: boolean;
-  large?: boolean;
-  filled?: boolean;
-}
+export { Icon } from 'shotbrush-core/components/Icon';
 
 // The icon repeats the status, so that color is never the only cue.
 export const statusIcons = { pass: CircleCheck, warn: TriangleExclamationPoint, fail: CircleX };
-
-export function Icon({ icon: Glyph, small = false, large = false, filled = false }: IconProps) {
-  return (
-    <Glyph
-      className={small ? 'icon icon--small' : large ? 'icon icon--large' : 'icon'}
-      fill={filled ? 'currentColor' : 'none'}
-      strokeWidth={1.75}
-      aria-hidden="true"
-      focusable="false"
-    />
-  );
-}
 
 interface LogoProps {
   inline?: boolean;

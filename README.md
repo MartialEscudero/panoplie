@@ -113,7 +113,7 @@ Then load `.output/chrome-mv3`, `.output/edge-mv3` or, in Firefox, the `manifest
 Everyone can help, and not only with code:
 
 - **Report a problem** or suggest a tool in the [issues](https://github.com/MartialEscudero/panoplie/issues). For a security flaw, follow [SECURITY.md](SECURITY.md) instead.
-- **Improve a translation**: the texts are in `locales/`, one file per language.
+- **Improve a translation**: the texts are in `locales/`, one file per language. Those of the capture and of the image editor are in [shotbrush-core](https://github.com/MartialEscudero/shotbrush-core).
 - **Improve a tool or add one**: for a new tool, open an issue first to talk about it.
 
 You can work with or without an AI assistant. The rules are the same for everyone:
@@ -127,7 +127,7 @@ You can work with or without an AI assistant. The rules are the same for everyon
 
 The `Makefile` gives a short name to every command: run `make` to list them.
 
-Work on a branch, run `npm run dev` while coding, then `scripts/check.sh` before opening a pull request: the CI runs the same checks.
+Work on a branch, run `npm run dev` while coding, then `make check` before opening a pull request: the CI runs the same checks.
 
 ## License
 

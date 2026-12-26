@@ -22,5 +22,5 @@ const { locale, page } = Astro.props;
 ---
 
 <Layout locale={locale} page={page}>
-  {page === 'home' ? <HomePage texts={locale.texts} /> : <TextPage locale={locale} page={page} />}
+  {page === 'home' ? <HomePage texts={locale.texts} lang={locale.lang} /> : <TextPage locale={locale} page={page} />}
 </Layout>

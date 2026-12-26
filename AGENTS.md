@@ -39,7 +39,7 @@ Every tool listed in [docs/TOOLS.md](docs/TOOLS.md) is built and works in Chrome
 - Native HTML first. For complex accessible widgets that native HTML does not cover (tabs, tooltips, menus), unstyled Radix Primitives, styled with our own SCSS and BEM. No Tailwind and no shadcn/ui, which would replace BEM with utility classes.
 - [Lucide](https://lucide.dev) icons through `lucide-react`.
 - [Driver.js](https://driverjs.com) for the guided tour (`components/tour.ts`).
-- [pdfmake](https://pdfmake.github.io/docs/) for the PDF of the report (`components/report-pdf.ts`) and of the image editor (`tools/image-editor/image-pdf.ts`), loaded only when it is asked for. Its types are the few lines of `utils/pdfmake.d.ts`.
+- [pdfmake](https://pdfmake.github.io/docs/) for the PDF of the report (`components/report-pdf.ts`) and of the image editor (`editor/image-pdf.ts` in shotbrush-core), loaded only when it is asked for. Its types are the few lines of `utils/pdfmake.d.ts` in shotbrush-core.
 - `@wxt-dev/i18n` for translations, on top of the native `browser.i18n` system.
 - ESLint (with `typescript-eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-jsx-a11y-x`), Prettier, Stylelint (BEM checked by `selector-class-pattern`) and Vitest.
 - npm as package manager. Node LTS, pinned in `.nvmrc` (run `nvm use`).
@@ -62,7 +62,7 @@ npm run lint:css
 npm run format
 npm run format:check
 npm run test
-scripts/check.sh       # every check, and the Chrome and Firefox builds
+npm run check          # every check, and the Chrome and Firefox builds
 make                   # the list of the short commands of the Makefile
 ```
 
@@ -72,6 +72,7 @@ The website has its own commands, to run in `website/`: `npm install`, `npm run 
 
 - `entrypoints/`: WXT entry points (background, popup, side panel, report page, image editor, capture, ruler and media scripts, and the offscreen page that reads local files in Chrome).
 - `tools/<tool-name>/`: one folder per tool, holding its UI and its page logic. A tool must not import another tool: what several tools share goes to `utils/` or `components/`.
+- [shotbrush-core](https://github.com/MartialEscudero/shotbrush-core), a package of its own: the engine of the screenshot and of the image editor, shared with the ShotBrush extension. It holds their code, their texts and the components they use. A file that only exports something of the engine, such as `components/Tooltip.tsx`, is there so that the tools import everything from one place. `package.json` names its version, by its tag on GitHub. To try a change of `../shotbrush-core` before its release, run `make engine`; `make install` puts the released version back.
 - `components/`: shared React components.
 - `utils/`: shared logic that is not a component.
 - `utils/settings-exports/`: the settings export of a fresh install, one per version of the file format, imported by the tests. Once a version is released, never edit its file: when the format changes, raise the version, keep `parseSettings` able to read the older ones, and add the new export. Users must always be able to import an old backup.
@@ -115,6 +116,7 @@ The files of `docs/` give the details and the reasons. These rules hold even if 
 ### Translations
 
 - Every user-facing string goes through i18n. No hardcoded text in components. A hardcoded string shows up untranslated for every user of another language.
+- The texts of the capture and of the image editor are in `locales/` of shotbrush-core. `loadLanguage` gives it the language of Panoplie.
 - Add each new key to every locale file in the same change. A missing key displays its raw name to users.
 - Import `i18n` from `@/utils/i18n`, never from `#i18n`. Only the first one follows the language chosen in the settings.
 
@@ -135,7 +137,7 @@ The files of `docs/` give the details and the reasons. These rules hold even if 
 Each browser gets its own build, so a change can pass in Chrome and fail in Firefox. Edge shares the engine of Chrome: `make check` adds its build. Run and fix everything you broke:
 
 ```bash
-scripts/check.sh
+npm run check
 ```
 
 It runs the typecheck, both linters, the format check, the tests and the Chrome and Firefox builds. The CI (`.github/workflows/ci.yml`) runs the same script on every pull request, push to `main` and version tag, whatever tool wrote the change, along with `npm audit` and the store packages.

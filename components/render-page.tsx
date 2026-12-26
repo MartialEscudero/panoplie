@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 import { i18n, language, loadLanguage } from '@/utils/i18n';
 import { applyPalette, applyTheme, palette, theme } from '@/utils/preferences';
 // First, so that the class of a screen can adjust a shared button.
-import './button.scss';
+import 'shotbrush-core/styles/button.scss';
 import { TooltipProvider } from './Tooltip';
 import './base.scss';
 

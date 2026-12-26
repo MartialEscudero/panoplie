@@ -25,7 +25,7 @@ Injected functions run apart from the scripts of the page and do not see its var
 
 - `captureVisibleTab` works with `activeTab`, on the tab in front only. Chrome allows two captures per second: a full page takes about half a second per screen. Both browsers use the same scroll and stitch method, because many images only load once they are scrolled to.
 - The Screenshot tool has no screen in the panel: it closes the panel, which takes a part of the width of the page, and shows its menu in the page. Firefox only closes its sidebar during the click or the shortcut, before any `await`. For a shortcut, Chrome closes the panel with `sidePanel.close`, missing from older versions: the capture then keeps the width left by the panel.
-- The loader shown while the page scrolls must not end up in the image. It is hidden for the first and the last screen. For the others, the next screen starts higher and covers the strip where it stands (`loaderSpace` in `tools/capture/loader.ts`).
+- The loader shown while the page scrolls must not end up in the image. It is hidden for the first and the last screen. For the others, the next screen starts higher and covers the strip where it stands (`loaderSpace` in `capture/loader.ts` of shotbrush-core).
 - Captures stay in the memory of the background until the editor reads them, and are never stored: they can show private data.
 - The screens of a full page are sent to the editor one by one, because Chrome limits the size of a message.
 
