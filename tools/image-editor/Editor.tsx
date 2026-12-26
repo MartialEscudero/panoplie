@@ -89,7 +89,7 @@ export function Editor({ image }: { image: EditedImage }) {
     { crop: fullRect(canvas), shapes: [] },
     startHistory,
   );
-  const [saved, setSaved] = useState<Drawing>(history.present);
+  const [saved, setSaved] = useState<Drawing | null>(null);
   const [tool, setTool] = useState<EditorTool>('arrow');
   const [style, setStyle] = useState(defaultStyle);
   const [selectedId, setSelectedId] = useState<number | null>(null);
@@ -112,7 +112,8 @@ export function Editor({ image }: { image: EditedImage }) {
   const selected = drawing.shapes.find(({ id }) => id === selectedId) ?? null;
   const view = crop === null ? drawing.crop : fullRect(canvas);
   const zoomed = zoomValue(zoom, view, frame);
-  const isDirty = drawing !== saved;
+  const isDirty =
+    drawing !== saved || editedText !== null || (crop !== null && crop.rect !== drawing.crop);
 
   useEffect(() => {
     const element = frameRef.current;
