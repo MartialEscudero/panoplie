@@ -1,8 +1,9 @@
 import { describe, expect, it } from 'vitest';
+import { defaultBackdrop } from './backdrop';
 import { changeHistory, startHistory, type Drawing } from './history';
 
 function drawing(width: number): Drawing {
-  return { crop: { x: 0, y: 0, width, height: 1 }, shapes: [] };
+  return { crop: { x: 0, y: 0, width, height: 1 }, shapes: [], backdrop: defaultBackdrop };
 }
 
 describe('changeHistory', () => {

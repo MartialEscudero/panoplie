@@ -1,8 +1,10 @@
+import type { Backdrop } from './backdrop';
 import type { Rect, Shape } from './shapes';
 
 export interface Drawing {
   crop: Rect;
   shapes: Shape[];
+  backdrop: Backdrop;
 }
 
 export interface History {

@@ -9,7 +9,7 @@ What each tool does, how a tool is built, how to add one, and the rules for the 
 - Share preview: the link card of Facebook, X, LinkedIn, Bluesky, WhatsApp, Messages, Telegram, Slack and Discord, in light and dark and in each format (large image, small image, no image), with missing tags and a check of the shared image. The rules that pick the format are in `formats.ts`.
 - Heading map: the outline of all `h1` to `h6` headings of the page.
 - Screenshot: capture the visible page, an area or the full page, now or after a countdown, from a menu in the page. The result opens in the image editor.
-- Image editor: crop, arrows, shapes, text, numbered steps, highlighter and blur in a new tab (`editor.html`), and export as PNG, JPEG, WebP or PDF. It opens a capture, an image chosen by the user or an image opened alone in a tab. The browser asks before closing the tab until the image, even unchanged, has been copied or downloaded.
+- Image editor: crop, arrows, shapes, text, numbered steps, highlighter, blur, magnifier and a backdrop (colored margin and shadow) in a new tab (`editor.html`), and export as PNG, JPEG, WebP or PDF, at full size or reduced. The magnifier enlarges the blurred image, never what a blur hides or what the crop removed. It opens a capture, an image chosen by the user or an image opened alone in a tab. The browser asks before closing the tab until the image, even unchanged, has been copied or downloaded.
 - Color picker: pick a color anywhere on the page.
 - Ruler and grid: the distances between two blocks or along a drawn line, and a column grid over the page.
 - Editable page: correct the texts right in the page, then restore them.

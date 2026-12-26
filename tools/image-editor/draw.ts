@@ -1,9 +1,12 @@
 import { readableTextColor } from '../../utils/color';
+import { exportSize, framedSize, marginWidth, shadowOf } from './backdrop';
 import { gaussianBlur } from './blur';
+import { fitCanvas } from './canvas-size';
 import type { Drawing } from './history';
 import {
   fontSize,
   highlightOpacity,
+  lensSource,
   lineHeight,
   shapePath,
   stepRadius,
@@ -11,6 +14,7 @@ import {
   textLines,
   pixelRect,
   type BlurShape,
+  type LensShape,
   type Point,
   type Rect,
   type StyledShape,
@@ -155,6 +159,51 @@ export function drawBlur(
   target.drawImage(layer, outer.x - origin.x, outer.y - origin.y);
 }
 
+function overlaps(first: Rect, second: Rect): boolean {
+  return (
+    first.x < second.x + second.width &&
+    second.x < first.x + first.width &&
+    first.y < second.y + second.height &&
+    second.y < first.y + first.height
+  );
+}
+
+// Only the visible part of the image is read: a lens must not show what the crop removed.
+export function drawLens(
+  target: CanvasRenderingContext2D,
+  image: HTMLCanvasElement,
+  blurs: BlurShape[],
+  shape: LensShape,
+  scale: number,
+  origin: Point,
+  visible: Rect,
+): void {
+  const source = lensSource(shape, visible);
+  const area = pixelRect(grown(source, 1), visible);
+  const layer = newCanvas(area.width, area.height);
+  const context = context2d(layer);
+  context.drawImage(image, -area.x, -area.y);
+  // A lens must not show what a blur hides.
+  for (const blur of blurs) {
+    if (overlaps(blurBounds(blur, scale, fullRect(image)), area)) {
+      drawBlur(context, image, blur, scale, area);
+    }
+  }
+
+  const { x, y, width, height } = shape.rect;
+  target.save();
+  target.translate(x - origin.x, y - origin.y);
+  target.beginPath();
+  target.ellipse(width / 2, height / 2, width / 2, height / 2, 0, 0, 2 * Math.PI);
+  target.clip();
+  target.fillStyle = '#ffffff';
+  target.fillRect(0, 0, width, height);
+  target.imageSmoothingQuality = 'high';
+  target.scale(shape.magnification, shape.magnification);
+  target.drawImage(layer, area.x - source.x, area.y - source.y);
+  target.restore();
+}
+
 function drawShape(context: CanvasRenderingContext2D, shape: StyledShape, scale: number): void {
   context.save();
   context.fillStyle = shape.color;
@@ -188,18 +237,65 @@ function drawShape(context: CanvasRenderingContext2D, shape: StyledShape, scale:
   context.restore();
 }
 
+// Around the image, not under it: a transparent image must not look darker.
+function drawShadow(context: CanvasRenderingContext2D, image: Rect, margin: number): void {
+  const { color, offset, blur } = shadowOf(margin);
+  const { a: ratio } = context.getTransform();
+  context.save();
+  const around = new Path2D();
+  around.rect(-margin, -margin, image.width + 2 * margin, image.height + 2 * margin);
+  around.rect(0, 0, image.width, image.height);
+  context.clip(around, 'evenodd');
+  context.shadowColor = color;
+  // A shadow ignores the scale of the canvas.
+  context.shadowOffsetY = offset * ratio;
+  context.shadowBlur = blur * ratio;
+  context.fillRect(0, 0, image.width, image.height);
+  context.restore();
+}
+
+// Halved as many times as needed: in one go, some browsers skip pixels and texts look jagged.
+function reduced(canvas: HTMLCanvasElement, width: number, height: number): HTMLCanvasElement {
+  let from = canvas;
+  while (from.width > width || from.height > height) {
+    const step = newCanvas(
+      Math.max(width, Math.ceil(from.width / 2)),
+      Math.max(height, Math.ceil(from.height / 2)),
+    );
+    const context = context2d(step);
+    context.imageSmoothingQuality = 'high';
+    context.drawImage(from, 0, 0, step.width, step.height);
+    from = step;
+  }
+  return from;
+}
+
 export function drawExport(
   image: HTMLCanvasElement,
-  { crop, shapes }: Drawing,
+  { crop, shapes, backdrop }: Drawing,
   scale: number,
+  ratio: number,
   background: string | null,
 ): HTMLCanvasElement {
-  const canvas = newCanvas(crop.width, crop.height);
+  const margin = marginWidth(backdrop, scale);
+  const framed = framedSize(crop, margin);
+  const fitted = fitCanvas(framed.width, framed.height);
+  const canvas = newCanvas(fitted.width, fitted.height);
   const context = context2d(canvas);
+  const blurs = shapes.filter((shape) => shape.kind === 'blur');
+  context.scale(fitted.ratio, fitted.ratio);
+  context.translate(margin, margin);
+  context.save();
+  context.beginPath();
+  context.rect(0, 0, crop.width, crop.height);
+  context.clip();
   context.drawImage(image, crop.x, crop.y, crop.width, crop.height, 0, 0, crop.width, crop.height);
+  for (const blur of blurs) {
+    drawBlur(context, image, blur, scale, crop);
+  }
   for (const shape of shapes) {
-    if (shape.kind === 'blur') {
-      drawBlur(context, image, shape, scale, crop);
+    if (shape.kind === 'lens') {
+      drawLens(context, image, blurs, shape, scale, crop, crop);
     }
   }
   context.translate(-crop.x, -crop.y);
@@ -208,13 +304,18 @@ export function drawExport(
       drawShape(context, shape, scale);
     }
   }
-  if (background !== null) {
-    context.resetTransform();
-    context.globalCompositeOperation = 'destination-over';
-    context.fillStyle = background;
-    context.fillRect(0, 0, canvas.width, canvas.height);
+  context.restore();
+  context.globalCompositeOperation = 'destination-over';
+  if (margin > 0 && backdrop.shadow) {
+    drawShadow(context, crop, margin);
   }
-  return canvas;
+  const fill = margin > 0 ? backdrop.color : background;
+  if (fill !== null) {
+    context.fillStyle = fill;
+    context.fillRect(-margin, -margin, framed.width, framed.height);
+  }
+  const { width, height } = exportSize(crop, margin, ratio);
+  return reduced(canvas, width, height);
 }
 
 export function fullRect(image: HTMLCanvasElement): Rect {

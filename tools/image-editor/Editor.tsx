@@ -6,6 +6,7 @@ import {
   useReducer,
   useRef,
   useState,
+  type CSSProperties,
   type KeyboardEvent,
 } from 'react';
 import { Icon, Logo } from '@/components/Icon';
@@ -16,6 +17,14 @@ import { errorMessage } from '@/utils/error-message';
 import { i18n } from '@/utils/i18n';
 import { useStoredValue } from '@/utils/use-stored-value';
 import { imageName } from '@/utils/image-names';
+import {
+  defaultBackdrop,
+  exportSize,
+  framedSize,
+  marginWidth,
+  shadowOf,
+  type Backdrop,
+} from './backdrop';
 import { drawExport, fullRect } from './draw';
 import { ExportActions } from './ExportActions';
 import {
@@ -24,6 +33,7 @@ import {
   exportChoice,
   findFormat,
   type ExportChoice,
+  type ExportScale,
 } from './formats';
 import { changeHistory, startHistory, type Drawing } from './history';
 import type { EditedImage } from './load';
@@ -69,7 +79,19 @@ function styledShape(shape: Shape, style: Partial<DrawingStyle>): Shape {
     return { ...shape, strength: style.strength ?? shape.strength };
   }
   const color = shape.kind === 'highlight' ? style.highlightColor : style.color;
-  return { ...shape, color: color ?? shape.color, size: style.size ?? shape.size };
+  const styled = { ...shape, color: color ?? shape.color, size: style.size ?? shape.size };
+  return styled.kind === 'lens'
+    ? { ...styled, magnification: style.magnification ?? styled.magnification }
+    : styled;
+}
+
+// The shadow around the image, the same as in the exported one.
+function imageSurface(margin: number, shadow: boolean): CSSProperties {
+  const { color, offset, blur } = shadowOf(margin);
+  return {
+    background: 'transparent',
+    boxShadow: shadow ? `0 ${offset}px ${blur}px ${color}` : 'none',
+  };
 }
 
 function focusStage(): void {
@@ -86,7 +108,7 @@ export function Editor({ image }: { image: EditedImage }) {
   const { canvas, scale } = image;
   const [history, dispatch] = useReducer(
     changeHistory,
-    { crop: fullRect(canvas), shapes: [] },
+    { crop: fullRect(canvas), shapes: [], backdrop: defaultBackdrop },
     startHistory,
   );
   const [saved, setSaved] = useState<Drawing | null>(null);
@@ -104,6 +126,7 @@ export function Editor({ image }: { image: EditedImage }) {
   const [busy, setBusy] = useState(false);
   const storedChoice = useStoredValue(exportChoice);
   const [choice, setChoice] = useState<ExportChoice | null>(null);
+  const [exportScale, setExportScale] = useState<ExportScale>('100');
   const currentChoice = choice ?? storedChoice.value ?? defaultExportChoice;
   const frameRef = useRef<HTMLDivElement>(null);
   const anchor = useRef<Point | null>(null);
@@ -111,7 +134,11 @@ export function Editor({ image }: { image: EditedImage }) {
   const drawing = history.present;
   const selected = drawing.shapes.find(({ id }) => id === selectedId) ?? null;
   const view = crop === null ? drawing.crop : fullRect(canvas);
-  const zoomed = zoomValue(zoom, view, frame);
+  const margin = marginWidth(drawing.backdrop, scale);
+  const shownMargin = crop === null ? margin : 0;
+  const zoomed = zoomValue(zoom, framedSize(view, shownMargin), frame);
+  const exportRatio = Number(exportScale) / 100;
+  const exportedSize = exportSize(drawing.crop, margin, exportRatio);
   const isDirty =
     drawing !== saved || editedText !== null || (crop !== null && crop.rect !== drawing.crop);
 
@@ -212,6 +239,13 @@ export function Editor({ image }: { image: EditedImage }) {
         return { ...base, kind, at, text: '' };
       case 'step':
         return { ...base, kind, at, number: nextStep(drawing.shapes) };
+      case 'lens':
+        return {
+          ...base,
+          kind,
+          magnification: style.magnification,
+          rect: { ...at, width: 0, height: 0 },
+        };
       case 'blur':
         return {
           id: base.id,
@@ -229,6 +263,16 @@ export function Editor({ image }: { image: EditedImage }) {
     if (selected !== null) {
       replace(styledShape(selected, next), `style-${selected.id}-${Object.keys(next).join()}`);
     }
+  }
+
+  function changeBackdrop(next: Partial<Backdrop>): void {
+    const backdrop = { ...drawing.backdrop, ...next };
+    dispatch({
+      type: 'change',
+      drawing: { ...drawing, backdrop },
+      merge: `backdrop-${Object.keys(next).join()}`,
+    });
+    setStatus(null);
   }
 
   function endText(text: string, focusTaken: boolean): void {
@@ -290,7 +334,7 @@ export function Editor({ image }: { image: EditedImage }) {
   function exported(format: ExportChoice): Promise<Blob> {
     // JPEG has no transparency, and a PDF holds one: without a background, it would turn black.
     const background = format.format === 'jpeg' || format.format === 'pdf' ? '#ffffff' : null;
-    return encodeImage(drawExport(canvas, drawing, scale, background), format);
+    return encodeImage(drawExport(canvas, drawing, scale, exportRatio, background), format);
   }
 
   function finish(work: Promise<void>, done: string, failed: 'copyError' | 'downloadError'): void {
@@ -405,8 +449,11 @@ export function Editor({ image }: { image: EditedImage }) {
         />
         <ExportActions
           choice={currentChoice}
+          exportScale={exportScale}
+          size={exportedSize}
           busy={busy || crop !== null}
           onChoice={saveChoice}
+          onExportScale={setExportScale}
           onCopy={copy}
           onDownload={download}
         />
@@ -420,6 +467,7 @@ export function Editor({ image }: { image: EditedImage }) {
             selected={selected}
             style={style}
             crop={crop}
+            backdrop={drawing.backdrop}
             onStyle={changeStyle}
             onRemove={() => {
               if (selected !== null) {
@@ -429,38 +477,53 @@ export function Editor({ image }: { image: EditedImage }) {
             }}
             onCropRatio={changeCropRatio}
             onCropDone={endCrop}
+            onBackdrop={changeBackdrop}
           />
           <main ref={frameRef} className="editor__frame">
             <p id="editor-stage-help" className="visually-hidden">
               {i18n.t('imageEditor.stageHelp')}
             </p>
             {frame.width > 0 && (
-              <Stage
-                image={canvas}
-                scale={scale}
-                zoom={zoomed}
-                view={view}
-                shapes={drawing.shapes}
-                tool={tool}
-                selectedId={selectedId}
-                crop={crop === null ? null : { rect: crop.rect, ratio: ratioOf(crop.ratioId) }}
-                editedText={editedText}
-                newShape={newShape}
-                onAdd={add}
-                onAddSelected={(shape) => {
-                  add(shape);
-                  setSelectedId(shape.id);
-                }}
-                onChange={replace}
-                onRemove={remove}
-                onSelect={setSelectedId}
-                onEditText={setEditedText}
-                onTextDone={endText}
-                onCrop={(rect) =>
-                  setCrop((current) => (current === null ? null : { ...current, rect }))
+              <div
+                className="editor__backdrop"
+                style={
+                  shownMargin > 0
+                    ? { padding: shownMargin * zoomed, background: drawing.backdrop.color }
+                    : {}
                 }
-                onCropDone={endCrop}
-              />
+              >
+                <Stage
+                  image={canvas}
+                  scale={scale}
+                  zoom={zoomed}
+                  view={view}
+                  surface={
+                    shownMargin > 0
+                      ? imageSurface(shownMargin * zoomed, drawing.backdrop.shadow)
+                      : {}
+                  }
+                  shapes={drawing.shapes}
+                  tool={tool}
+                  selectedId={selectedId}
+                  crop={crop === null ? null : { rect: crop.rect, ratio: ratioOf(crop.ratioId) }}
+                  editedText={editedText}
+                  newShape={newShape}
+                  onAdd={add}
+                  onAddSelected={(shape) => {
+                    add(shape);
+                    setSelectedId(shape.id);
+                  }}
+                  onChange={replace}
+                  onRemove={remove}
+                  onSelect={setSelectedId}
+                  onEditText={setEditedText}
+                  onTextDone={endText}
+                  onCrop={(rect) =>
+                    setCrop((current) => (current === null ? null : { ...current, rect }))
+                  }
+                  onCropDone={endCrop}
+                />
+              </div>
             )}
           </main>
         </div>
@@ -481,7 +544,7 @@ export function Editor({ image }: { image: EditedImage }) {
         <div className="editor__status">
           {status === null && (
             <span className="editor__size">
-              {drawing.crop.width} × {drawing.crop.height} px
+              {exportedSize.width} × {exportedSize.height} px
             </span>
           )}
           <StatusText status={status} />

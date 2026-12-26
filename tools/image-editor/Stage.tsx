@@ -1,4 +1,12 @@
-import { memo, useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react';
+import {
+  memo,
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+  type KeyboardEvent,
+  type PointerEvent,
+} from 'react';
 import { i18n } from '@/utils/i18n';
 import { fullRect, measureText } from './draw';
 import {
@@ -23,9 +31,9 @@ import {
   type ShapeKind,
   type TextShape,
 } from './shapes';
-import { BlurView, ShapeView } from './ShapeView';
+import { BlurView, LensView, ShapeView } from './ShapeView';
 import { TextEditor } from './TextEditor';
-import type { EditorTool } from './tools';
+import { drawnKind, type EditorTool } from './tools';
 import './editor-stage.scss';
 
 interface CurrentDrag {
@@ -53,6 +61,7 @@ interface StageProps {
   scale: number;
   zoom: number;
   view: Rect;
+  surface: CSSProperties;
   shapes: Shape[];
   tool: EditorTool;
   selectedId: number | null;
@@ -91,6 +100,8 @@ function drawTo(shape: Shape, trail: Point[], from: Point, to: Point, regular: b
     case 'text':
     case 'step':
       return { ...shape, at: to };
+    case 'lens':
+      return { ...shape, rect: rectBetween(from, squareEnd(from, to)) };
     default:
       return { ...shape, rect: rectBetween(from, regular ? squareEnd(from, to) : to) };
   }
@@ -107,6 +118,7 @@ export function Stage({
   scale,
   zoom,
   view,
+  surface,
   shapes,
   tool,
   selectedId,
@@ -141,6 +153,7 @@ export function Stage({
         : [...shapes, draft];
   const visible = drawn.filter(({ id }) => id !== editedText?.id);
   const selected = crop === null ? (visible.find(({ id }) => id === selectedId) ?? null) : null;
+  const blurs = visible.filter((shape) => shape.kind === 'blur');
   const viewBox = `${view.x} ${view.y} ${view.width} ${view.height}`;
   const line = 1 / zoom;
 
@@ -162,12 +175,16 @@ export function Stage({
     }
     const shapeId = target.closest('[data-shape]')?.getAttribute('data-shape');
     const touched = shapes.find(({ id }) => String(id) === shapeId);
-    if (touched !== undefined && (tool === 'select' || touched.kind === 'text')) {
+    const drawn = drawnKind(tool);
+    if (
+      touched !== undefined &&
+      (tool === 'select' || (drawn !== null && touched.kind === 'text'))
+    ) {
       return { kind: 'move', shape: touched, from: at };
     }
-    return tool === 'select' || tool === 'crop'
+    return drawn === null
       ? null
-      : { kind: 'create', shape: newShape(tool, at), from: at, trail: [at] };
+      : { kind: 'create', shape: newShape(drawn, at), from: at, trail: [at] };
   }
 
   function start(event: PointerEvent): void {
@@ -277,7 +294,7 @@ export function Stage({
   // The middle of what is on screen: where a shape added with the keyboard can be seen.
   function visibleCenter(): Point {
     const box = rootRef.current?.getBoundingClientRect();
-    const frame = rootRef.current?.parentElement?.getBoundingClientRect();
+    const frame = rootRef.current?.closest('.editor__frame')?.getBoundingClientRect();
     if (box === undefined || frame === undefined) {
       return { x: view.x + view.width / 2, y: view.y + view.height / 2 };
     }
@@ -318,13 +335,14 @@ export function Stage({
   }
 
   function confirm(): boolean {
+    const drawn = drawnKind(tool);
     if (crop !== null) {
       onCropDone(true);
     } else if (selected?.kind === 'text') {
       onEditText(selected);
-    } else if (tool !== 'select' && tool !== 'crop') {
+    } else if (drawn !== null) {
       const at = visibleCenter();
-      const shape = defaultShape(newShape(tool, at), at, scale);
+      const shape = defaultShape(newShape(drawn, at), at, scale);
       // Selected, unlike a shape drawn with the pointer: the arrow keys place it next.
       if (shape.kind === 'text') {
         onEditText(shape);
@@ -367,7 +385,7 @@ export function Stage({
     <div
       ref={rootRef}
       id="editor-stage"
-      className={`editor-stage editor-stage--${tool === 'select' || tool === 'text' || tool === 'crop' ? tool : 'draw'}`}
+      className={`editor-stage editor-stage--${tool === 'text' || drawnKind(tool) === null ? tool : 'draw'}`}
       role="application"
       aria-label={i18n.t('imageEditor.stage', [
         String(Math.round(view.width)),
@@ -376,7 +394,7 @@ export function Stage({
       aria-describedby="editor-stage-help"
       // eslint-disable-next-line jsx-a11y-x/no-noninteractive-tabindex
       tabIndex={0}
-      style={{ width: view.width * zoom, height: view.height * zoom }}
+      style={{ ...surface, width: view.width * zoom, height: view.height * zoom }}
       onPointerDown={start}
       onPointerMove={move}
       onPointerUp={end}
@@ -411,10 +429,21 @@ export function Stage({
             height: image.height * zoom,
           }}
         />
+        {blurs.map((shape) => (
+          <BlurView key={shape.id} shape={shape} image={image} scale={scale} view={view} />
+        ))}
         {visible.map(
           (shape) =>
-            shape.kind === 'blur' && (
-              <BlurView key={shape.id} shape={shape} image={image} scale={scale} view={view} />
+            shape.kind === 'lens' && (
+              <LensView
+                key={shape.id}
+                shape={shape}
+                blurs={blurs}
+                image={image}
+                scale={scale}
+                zoom={zoom}
+                view={view}
+              />
             ),
         )}
         <svg className="editor-stage__shapes" viewBox={viewBox} preserveAspectRatio="none">

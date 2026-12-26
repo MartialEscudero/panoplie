@@ -38,6 +38,12 @@ export interface StepShape extends Styled {
   number: number;
 }
 
+export interface LensShape extends Styled {
+  kind: 'lens';
+  rect: Rect;
+  magnification: number;
+}
+
 export interface BlurShape {
   id: number;
   kind: 'blur';
@@ -45,7 +51,7 @@ export interface BlurShape {
   strength: number;
 }
 
-export type StyledShape = ArrowShape | BoxShape | PathShape | TextShape | StepShape;
+export type StyledShape = ArrowShape | BoxShape | PathShape | TextShape | StepShape | LensShape;
 export type Shape = StyledShape | BlurShape;
 export type ShapeKind = Shape['kind'];
 
@@ -137,7 +143,10 @@ function arrowPath({ from, to }: ArrowShape, width: number): string {
 }
 
 // The same path is drawn by the SVG on screen and by the canvas of the exported image.
-export function shapePath(shape: ArrowShape | BoxShape | PathShape, scale: number): string {
+export function shapePath(
+  shape: ArrowShape | BoxShape | PathShape | LensShape,
+  scale: number,
+): string {
   if (shape.kind === 'arrow') {
     return arrowPath(shape, strokeWidth(shape, scale));
   }
@@ -175,6 +184,7 @@ export function shapeBounds(shape: Shape, scale: number, measure: MeasureText): 
       return shape.rect;
     case 'rect':
     case 'ellipse':
+    case 'lens':
       return grow(shape.rect, strokeWidth(shape, scale) / 2);
     case 'arrow':
       return grow(boundsOfPoints([shape.from, shape.to]), strokeWidth(shape, scale) * 2);
@@ -260,17 +270,48 @@ export function regularHandle(shape: Shape, handle: Handle, to: Point): Point {
   if (!('rect' in shape) || !handle.includes('-')) {
     return to;
   }
-  const { x, y, width, height } = shape.rect;
-  const opposite = {
+  return squareEnd(oppositeCorner(shape.rect, handle), to);
+}
+
+function oppositeCorner({ x, y, width, height }: Rect, handle: Handle): Point {
+  return {
     x: handle.includes('left') ? x + width : x,
     y: handle.includes('top') ? y + height : y,
   };
-  return squareEnd(opposite, to);
+}
+
+// A lens stays round. The mean of both sides follows the arrow keys, which only change one of them.
+function resizeLens(rect: Rect, handle: Handle, to: Point): Rect {
+  const from = oppositeCorner(rect, handle);
+  const side = (Math.abs(to.x - from.x) + Math.abs(to.y - from.y)) / 2;
+  return rectBetween(from, {
+    x: from.x + (to.x < from.x ? -side : side),
+    y: from.y + (to.y < from.y ? -side : side),
+  });
+}
+
+// The part of the image seen through a lens: around its center, moved to stay inside the bounds.
+export function lensSource({ rect, magnification }: LensShape, bounds: Rect): Rect {
+  const width = rect.width / magnification;
+  const height = rect.height / magnification;
+  const place = (center: number, size: number, start: number, limit: number) =>
+    size > limit
+      ? start + (limit - size) / 2
+      : Math.min(Math.max(center - size / 2, start), start + limit - size);
+  return {
+    x: place(rect.x + rect.width / 2, width, bounds.x, bounds.width),
+    y: place(rect.y + rect.height / 2, height, bounds.y, bounds.height),
+    width,
+    height,
+  };
 }
 
 export function resizeShape(shape: Shape, handle: Handle, to: Point): Shape {
   if (shape.kind === 'arrow') {
     return handle === 'from' ? { ...shape, from: to } : { ...shape, to };
+  }
+  if (shape.kind === 'lens') {
+    return { ...shape, rect: resizeLens(shape.rect, handle, to) };
   }
   if ('rect' in shape) {
     return { ...shape, rect: resizeRect(shape.rect, handle, to) };
@@ -371,7 +412,8 @@ export function nextId(shapes: Shape[]): number {
 
 // A click with no drag adds a shape of a usual size, so that nobody has to drag.
 export function defaultShape(shape: Shape, at: Point, scale: number): Shape {
-  const [width, height] = [160 * scale, 100 * scale];
+  const width = 160 * scale;
+  const height = shape.kind === 'lens' ? width : 100 * scale;
   if (shape.kind === 'arrow') {
     return { ...shape, from: at, to: { x: at.x + width, y: at.y - height } };
   }

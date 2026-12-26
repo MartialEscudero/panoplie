@@ -1,20 +1,39 @@
 import { ChevronDown, Copy, Download } from 'lucide-react';
 import { useRef } from 'react';
+import { FilterTabs } from '@/components/FilterTabs';
 import { Icon } from '@/components/Icon';
 import { Tooltip } from '@/components/Tooltip';
 import { i18n } from '@/utils/i18n';
-import { findFormat, imageFormats, type ExportChoice } from './formats';
+import {
+  exportScales,
+  findFormat,
+  imageFormats,
+  type ExportChoice,
+  type ExportScale,
+} from './formats';
 import './export-actions.scss';
 
 interface ExportActionsProps {
   choice: ExportChoice;
+  exportScale: ExportScale;
+  size: { width: number; height: number };
   busy: boolean;
   onChoice: (choice: ExportChoice) => void;
+  onExportScale: (scale: ExportScale) => void;
   onCopy: () => void;
   onDownload: () => void;
 }
 
-export function ExportActions({ choice, busy, onChoice, onCopy, onDownload }: ExportActionsProps) {
+export function ExportActions({
+  choice,
+  exportScale,
+  size,
+  busy,
+  onChoice,
+  onExportScale,
+  onCopy,
+  onDownload,
+}: ExportActionsProps) {
   const menuRef = useRef<HTMLDivElement>(null);
   const { label } = findFormat(choice.format);
   const unavailable = busy ? ' button--unavailable' : '';
@@ -98,6 +117,21 @@ export function ExportActions({ choice, busy, onChoice, onCopy, onDownload }: Ex
             <output className="export-menu__value">{choice.quality} %</output>
           </label>
         )}
+        <div className="export-menu__size">
+          <p className="export-menu__size-title">
+            {i18n.t('imageEditor.exportSize')}
+            <span className="export-menu__help" aria-live="polite">
+              {size.width} × {size.height} px
+            </span>
+          </p>
+          <FilterTabs
+            name="export-scale"
+            legend={i18n.t('imageEditor.exportSize')}
+            options={exportScales.map((id) => ({ id, label: `${id} %` }))}
+            value={exportScale}
+            onChange={onExportScale}
+          />
+        </div>
         <button
           className="button button--primary"
           type="button"

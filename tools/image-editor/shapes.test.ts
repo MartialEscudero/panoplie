@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import {
   alignedEnd,
+  lensSource,
   moveShape,
   nextId,
   nextStep,
@@ -10,9 +11,11 @@ import {
   regularHandle,
   resizeCrop,
   resizeRect,
+  resizeShape,
   shapeBounds,
   shapePath,
   squareEnd,
+  type LensShape,
   type Shape,
 } from './shapes';
 
@@ -130,6 +133,38 @@ describe('shapes', () => {
       y: 5,
       width: 40,
       height: 40,
+    });
+  });
+});
+
+describe('a lens', () => {
+  const lens: LensShape = {
+    ...style,
+    id: 1,
+    kind: 'lens',
+    rect: { x: 100, y: 100, width: 80, height: 80 },
+    magnification: 2,
+  };
+
+  it('shows what is around its center', () => {
+    expect(lensSource(lens, bounds)).toEqual({ x: 120, y: 120, width: 40, height: 40 });
+  });
+
+  it('never shows the outside of the image', () => {
+    const corner = { ...lens, rect: { ...lens.rect, x: -60, y: 280 } };
+    expect(lensSource(corner, bounds)).toEqual({ x: 0, y: 260, width: 40, height: 40 });
+  });
+
+  it('never shows what the crop removed', () => {
+    const crop = { x: 50, y: 50, width: 90, height: 100 };
+    expect(lensSource(lens, crop)).toEqual({ x: 100, y: 110, width: 40, height: 40 });
+    const wide = { ...lens, rect: { x: 100, y: 100, width: 200, height: 200 } };
+    expect(lensSource(wide, crop)).toEqual({ x: 45, y: 50, width: 100, height: 100 });
+  });
+
+  it('stays round when a single arrow key resizes it', () => {
+    expect(resizeShape(lens, 'bottom-right', { x: 170, y: 180 })).toMatchObject({
+      rect: { x: 100, y: 100, width: 75, height: 75 },
     });
   });
 });

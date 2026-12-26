@@ -857,7 +857,9 @@
       "highlight": "Highlighter",
       "text": "Text",
       "step": "Numbered step",
-      "blur": "Blur"
+      "blur": "Blur",
+      "lens": "Magnifier",
+      "backdrop": "Backdrop"
     },
     "selectHelp": "Click an item to move or change it.",
     "remove": "Delete",
@@ -888,6 +890,16 @@
     },
     "blurStrength": "Blur strength",
     "blurHelp": "Draw a rectangle over what must be hidden. For a password or a card number, crop the image instead.",
+    "magnification": "Magnification",
+    "margins": {
+      "legend": "Margin",
+      "none": "None",
+      "small": "Small",
+      "medium": "Medium",
+      "large": "Large"
+    },
+    "backdropHelp": "Add a colored margin around the image.",
+    "shadow": "Shadow",
     "ratios": {
       "legend": "Proportions",
       "free": "Free",
@@ -918,6 +930,7 @@
       "pdf": "A single page, to share or print"
     },
     "quality": "Quality",
+    "exportSize": "Image size",
     "formatTooLarge": "$1 images cannot exceed $2 pixels per side. Choose PNG or crop the image.",
     "formatUnsupported": "This browser cannot write the $1 format.",
     "choiceError": "The chosen format could not be saved: $1"

@@ -8,6 +8,8 @@ import {
   Pencil,
   Square,
   Type,
+  SquareSquare,
+  ZoomIn,
   type LucideIcon,
 } from 'lucide-react';
 import type { ShapeKind, Size } from './shapes';
@@ -39,11 +41,17 @@ const BlurDots = createLucideIcon('BlurDots', [
   ],
 ]);
 
-export type EditorTool = 'select' | 'crop' | ShapeKind;
+export type EditorTool = 'select' | 'crop' | 'backdrop' | ShapeKind;
+
+// What a tool draws on the image, if anything.
+export function drawnKind(tool: EditorTool): ShapeKind | null {
+  return tool === 'select' || tool === 'crop' || tool === 'backdrop' ? null : tool;
+}
 
 export const editorTools: { id: EditorTool; icon: LucideIcon; key: string; first?: boolean }[] = [
   { id: 'select', icon: MousePointer2, key: 'V' },
   { id: 'crop', icon: Crop, key: 'C' },
+  { id: 'backdrop', icon: SquareSquare, key: 'B' },
   { id: 'arrow', icon: MoveUpRight, key: 'A', first: true },
   { id: 'rect', icon: Square, key: 'R' },
   { id: 'ellipse', icon: Circle, key: 'E' },
@@ -52,6 +60,7 @@ export const editorTools: { id: EditorTool; icon: LucideIcon; key: string; first
   { id: 'text', icon: Type, key: 'T', first: true },
   { id: 'step', icon: CircleOne, key: 'N' },
   { id: 'blur', icon: BlurDots, key: 'F' },
+  { id: 'lens', icon: ZoomIn, key: 'L' },
 ];
 
 export const colors = [
@@ -71,6 +80,7 @@ export interface DrawingStyle {
   highlightColor: string;
   size: Size;
   strength: number;
+  magnification: number;
 }
 
 export const defaultStyle: DrawingStyle = {
@@ -78,10 +88,13 @@ export const defaultStyle: DrawingStyle = {
   highlightColor: colors[2].value,
   size: 'medium',
   strength: 20,
+  magnification: 2,
 };
 
 // Under this minimum, a usual text can still be read.
 export const blurStrengths = { min: 16, max: 40 };
+
+export const magnifications = { min: 1.5, max: 4, step: 0.5 };
 
 export const cropRatios = [
   { id: 'free', value: null },

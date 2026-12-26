@@ -857,7 +857,9 @@
       "highlight": "Surligneur",
       "text": "Texte",
       "step": "Pastille numérotée",
-      "blur": "Flou"
+      "blur": "Flou",
+      "lens": "Loupe",
+      "backdrop": "Habillage"
     },
     "selectHelp": "Cliquez un élément pour le déplacer ou le modifier.",
     "remove": "Supprimer",
@@ -888,6 +890,16 @@
     },
     "blurStrength": "Force du flou",
     "blurHelp": "Tracez un rectangle sur ce qui doit être caché. Pour un mot de passe ou un numéro de carte, recadrez plutôt.",
+    "magnification": "Grossissement",
+    "margins": {
+      "legend": "Marge",
+      "none": "Aucune",
+      "small": "Petite",
+      "medium": "Moyenne",
+      "large": "Grande"
+    },
+    "backdropHelp": "Ajoutez une marge de couleur autour de l'image.",
+    "shadow": "Ombre",
     "ratios": {
       "legend": "Proportions",
       "free": "Libre",
@@ -918,6 +930,7 @@
       "pdf": "Une seule page, pour partager ou imprimer"
     },
     "quality": "Qualité",
+    "exportSize": "Taille de l'image",
     "formatTooLarge": "Le format $1 s'arrête à $2 pixels de côté. Choisissez PNG ou rognez l'image.",
     "formatUnsupported": "Ce navigateur ne sait pas écrire le format $1.",
     "choiceError": "Le format choisi n'a pas pu être enregistré : $1"

@@ -1,9 +1,10 @@
-import { useLayoutEffect, useRef } from 'react';
+import { useLayoutEffect, useRef, type CSSProperties } from 'react';
 import { readableTextColor } from '@/utils/color';
 import {
   blurBounds,
   context2d,
   drawBlur,
+  drawLens,
   fontFamily,
   fullRect,
   textBaseline,
@@ -11,6 +12,7 @@ import {
 } from './draw';
 import {
   fontSize,
+  pixelRect,
   highlightOpacity,
   lineHeight,
   shapePath,
@@ -18,6 +20,7 @@ import {
   strokeWidth,
   textLines,
   type BlurShape,
+  type LensShape,
   type Rect,
   type StyledShape,
 } from './shapes';
@@ -87,6 +90,15 @@ export function ShapeView({ shape, scale }: ShapeViewProps) {
   );
 }
 
+function placeInView(area: Rect, view: Rect): CSSProperties {
+  return {
+    left: `${((area.x - view.x) / view.width) * 100}%`,
+    top: `${((area.y - view.y) / view.height) * 100}%`,
+    width: `${(area.width / view.width) * 100}%`,
+    height: `${(area.height / view.height) * 100}%`,
+  };
+}
+
 interface BlurViewProps {
   shape: BlurShape;
   image: HTMLCanvasElement;
@@ -113,12 +125,44 @@ export function BlurView({ shape, image, scale, view }: BlurViewProps) {
       className="editor-stage__blur"
       width={width}
       height={height}
-      style={{
-        left: `${((x - view.x) / view.width) * 100}%`,
-        top: `${((y - view.y) / view.height) * 100}%`,
-        width: `${(width / view.width) * 100}%`,
-        height: `${(height / view.height) * 100}%`,
-      }}
+      style={placeInView({ x, y, width, height }, view)}
+    />
+  );
+}
+
+interface LensViewProps {
+  shape: LensShape;
+  blurs: BlurShape[];
+  image: HTMLCanvasElement;
+  scale: number;
+  zoom: number;
+  view: Rect;
+}
+
+// What is seen through the lens. Its ring is drawn with the other shapes.
+export function LensView({ shape, blurs, image, scale, zoom, view }: LensViewProps) {
+  const canvasRef = useRef<HTMLCanvasElement>(null);
+  const { x, y, width, height } = pixelRect(shape.rect, view);
+  // No more pixels than the screen shows: a lens as large as a long page would fill the memory.
+  const ratio = Math.min(1, zoom * window.devicePixelRatio);
+
+  useLayoutEffect(() => {
+    if (canvasRef.current !== null) {
+      const context = context2d(canvasRef.current);
+      context.resetTransform();
+      context.clearRect(0, 0, context.canvas.width, context.canvas.height);
+      context.scale(context.canvas.width / width, context.canvas.height / height);
+      drawLens(context, image, blurs, shape, scale, { x, y }, view);
+    }
+  }, [image, shape, blurs, scale, ratio, view, x, y, width, height]);
+
+  return (
+    <canvas
+      ref={canvasRef}
+      className="editor-stage__lens"
+      width={Math.ceil(width * ratio)}
+      height={Math.ceil(height * ratio)}
+      style={placeInView({ x, y, width, height }, view)}
     />
   );
 }

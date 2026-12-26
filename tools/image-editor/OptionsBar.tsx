@@ -1,13 +1,17 @@
 import { Plus, Trash2 } from 'lucide-react';
 import { FilterTabs } from '@/components/FilterTabs';
 import { Icon } from '@/components/Icon';
+import { Switch } from '@/components/Switch';
 import { Tooltip } from '@/components/Tooltip';
 import { i18n } from '@/utils/i18n';
-import type { Rect, Shape, ShapeKind, Size } from './shapes';
+import { backdropMargins, type Backdrop } from './backdrop';
+import type { Rect, Shape, Size } from './shapes';
 import {
   blurStrengths,
   colors,
   cropRatios,
+  drawnKind,
+  magnifications,
   sizes,
   type CropRatioId,
   type DrawingStyle,
@@ -20,10 +24,12 @@ interface OptionsBarProps {
   selected: Shape | null;
   style: DrawingStyle;
   crop: { rect: Rect; ratioId: CropRatioId } | null;
+  backdrop: Backdrop;
   onStyle: (style: Partial<DrawingStyle>) => void;
   onRemove: () => void;
   onCropRatio: (id: CropRatioId) => void;
   onCropDone: (apply: boolean) => void;
+  onBackdrop: (backdrop: Partial<Backdrop>) => void;
 }
 
 export function OptionsBar({
@@ -31,10 +37,12 @@ export function OptionsBar({
   selected,
   style,
   crop,
+  backdrop,
   onStyle,
   onRemove,
   onCropRatio,
   onCropDone,
+  onBackdrop,
 }: OptionsBarProps) {
   if (crop !== null) {
     return (
@@ -68,8 +76,40 @@ export function OptionsBar({
     );
   }
 
-  const kind: ShapeKind | null =
-    selected?.kind ?? (tool === 'select' || tool === 'crop' ? null : tool);
+  if (tool === 'backdrop') {
+    return (
+      <div className="options-bar">
+        <FilterTabs
+          name="backdrop-margin"
+          legend={i18n.t('imageEditor.margins.legend')}
+          options={backdropMargins.map((id) => ({
+            id,
+            label: i18n.t(`imageEditor.margins.${id}`),
+          }))}
+          value={backdrop.margin}
+          onChange={(margin) => onBackdrop({ margin })}
+        />
+        {backdrop.margin === 'none' ? (
+          <p className="options-bar__text">{i18n.t('imageEditor.backdropHelp')}</p>
+        ) : (
+          <>
+            <ColorOption value={backdrop.color} onChange={(color) => onBackdrop({ color })} />
+            <div>
+              <Switch
+                id="backdrop-shadow"
+                label={i18n.t('imageEditor.shadow')}
+                checked={backdrop.shadow}
+                grouped
+                onChange={(shadow) => onBackdrop({ shadow })}
+              />
+            </div>
+          </>
+        )}
+      </div>
+    );
+  }
+
+  const kind = selected?.kind ?? drawnKind(tool);
   if (kind === null) {
     return (
       <div className="options-bar">
@@ -103,6 +143,12 @@ export function OptionsBar({
             value={selected !== null && selected.kind !== 'blur' ? selected.size : style.size}
             onChange={(size) => onStyle({ size })}
           />
+          {kind === 'lens' && (
+            <MagnificationOption
+              value={selected?.kind === 'lens' ? selected.magnification : style.magnification}
+              onChange={(magnification) => onStyle({ magnification })}
+            />
+          )}
         </>
       )}
       {selected !== null && (
@@ -193,6 +239,30 @@ function SizeOption({ isText, value, onChange }: SizeOptionProps) {
         );
       })}
     </fieldset>
+  );
+}
+
+interface MagnificationOptionProps {
+  value: number;
+  onChange: (value: number) => void;
+}
+
+function MagnificationOption({ value, onChange }: MagnificationOptionProps) {
+  return (
+    <label className="options-bar__strength">
+      {i18n.t('imageEditor.magnification')}
+      <input
+        className="options-bar__range"
+        type="range"
+        min={magnifications.min}
+        max={magnifications.max}
+        step={magnifications.step}
+        value={value}
+        aria-valuetext={`× ${value}`}
+        onChange={(event) => onChange(event.target.valueAsNumber)}
+      />
+      <output className="options-bar__value">× {value}</output>
+    </label>
   );
 }
 

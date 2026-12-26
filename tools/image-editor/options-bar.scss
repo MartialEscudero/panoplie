@@ -67,6 +67,12 @@
   accent-color: var(--color-accent);
 }
 
+.options-bar__value {
+  min-width: 2.25rem;
+  font-weight: 400;
+  font-variant-numeric: tabular-nums;
+}
+
 .swatch {
   display: flex;
   position: relative;

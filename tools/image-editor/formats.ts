@@ -15,6 +15,11 @@ export interface ExportChoice {
   quality: number;
 }
 
+// In percent. Not kept from one image to the next: a reduced image must always be a choice.
+export const exportScales = ['100', '75', '50', '25'] as const;
+
+export type ExportScale = (typeof exportScales)[number];
+
 export const exportChoice = storage.defineItem<ExportChoice>('local:captureExport', {
   fallback: { format: 'png', quality: 85 },
 });
