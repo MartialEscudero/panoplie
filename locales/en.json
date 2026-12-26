@@ -306,7 +306,9 @@
     "report": "Report a problem",
     "reportHint": "A bug, a translation error, an idea",
     "hide": "Hide this message",
-    "hideError": "The message could not be hidden: $1"
+    "hideError": "The message could not be hidden: $1",
+    "shotbrush": "Try ShotBrush",
+    "shotbrushHint": "Panoplie's screenshots and image editor, in an extension of their own"
   },
   "settings": {
     "title": "Settings",
@@ -800,140 +802,17 @@
       "visible": "Capture the visible page",
       "zone": "Capture a precise area",
       "page": "Capture the full page"
-    },
-    "modes": {
-      "visible": "Visible page",
-      "zone": "Precise area",
-      "page": "Full page"
-    },
-    "delay": {
-      "legend": "Delay",
-      "none": "None",
-      "seconds": "$1 s"
-    },
-    "error": "The capture failed. Click the Panoplie icon from the page to capture, then try again. Browser and store pages cannot be captured. Detail: $1",
-    "errors": {
-      "tabChanged": "The tab is no longer shown. Keep it in front during the capture."
-    },
-    "zone": {
-      "help": "Click a block or draw a frame. Enter: capture.",
-      "parent": "Parent block"
-    },
-    "cancel": "Cancel",
-    "close": "Close",
-    "loading": "Capturing the page…"
+    }
   },
   "imageEditor": {
     "badge": {
       "label": "Edit button on images",
-      "help": "A brush button shows on an image opened alone in a tab, to edit it here.",
-      "button": "Edit the image (Panoplie)"
+      "help": "A brush button shows on an image opened alone in a tab, to edit it here."
     },
     "drop": {
-      "text": "Drop an image here, or paste it.",
-      "choose": "Choose",
       "error": "The image could not be opened. Detail: $1",
-      "chooseImage": "Choose or paste an image",
-      "paste": "Paste an image",
-      "clipboardRefused": "The browser did not give access to the clipboard. Paste the image here with Ctrl+V, or Cmd+V on a Mac.",
-      "noImage": "There is no image in the clipboard. Copy an image, then try again."
-    },
-    "title": "Image editor",
-    "loading": "Opening the image…",
-    "gone": "This image is no longer available: Panoplie keeps no capture. Take it again or open an image.",
-    "unreadable": "This file is not an image the browser can read.",
-    "localFile": "The local file could not be read. Allow Panoplie to access file URLs on the extensions page.",
-    "reduced": "The image was too large for the browser: it was reduced to $1% of its size.",
-    "cut": "Very long page: the capture stops after 40 screens.",
-    "fileName": "File name",
-    "toolbar": "Tools",
-    "tools": {
-      "select": "Select",
-      "crop": "Crop",
-      "arrow": "Arrow",
-      "rect": "Rectangle",
-      "ellipse": "Ellipse",
-      "pen": "Freehand",
-      "highlight": "Highlighter",
-      "text": "Text",
-      "step": "Numbered step",
-      "blur": "Blur",
-      "lens": "Magnifier",
-      "backdrop": "Backdrop"
-    },
-    "selectHelp": "Click an item to move or change it.",
-    "remove": "Delete",
-    "removed": "Item deleted.",
-    "cancel": "Cancel",
-    "color": "Color",
-    "colors": {
-      "red": "Red",
-      "orange": "Orange",
-      "yellow": "Yellow",
-      "green": "Green",
-      "blue": "Blue",
-      "black": "Black",
-      "white": "White",
-      "other": "Other color"
-    },
-    "strokes": {
-      "legend": "Stroke thickness",
-      "small": "Thin",
-      "medium": "Medium",
-      "large": "Thick"
-    },
-    "textSizes": {
-      "legend": "Size",
-      "small": "Small",
-      "medium": "Medium",
-      "large": "Large"
-    },
-    "blurStrength": "Blur strength",
-    "blurHelp": "Draw a rectangle over what must be hidden. For a password or a card number, crop the image instead.",
-    "magnification": "Magnification",
-    "margins": {
-      "legend": "Margin",
-      "none": "None",
-      "small": "Small",
-      "medium": "Medium",
-      "large": "Large"
-    },
-    "backdropHelp": "Add a colored margin around the image.",
-    "shadow": "Shadow",
-    "ratios": {
-      "legend": "Proportions",
-      "free": "Free",
-      "square": "Square"
-    },
-    "stage": "Image to edit, $1 × $2 pixels",
-    "stageHelp": "Enter adds the item of the chosen tool. The arrow keys move the selected item, Shift and the arrow keys resize it, Delete removes it. Hold Shift while drawing for a straight line, a square or a circle.",
-    "textLabel": "Text to write on the image",
-    "undo": "Undo",
-    "redo": "Redo",
-    "zoomOut": "Zoom out",
-    "zoomIn": "Zoom in",
-    "fit": "Fit",
-    "realSize": "Actual size, 100 %",
-    "copy": "Copy",
-    "copied": "Image copied.",
-    "copyError": "The copy failed. Detail: $1",
-    "copyUnsupported": "This browser cannot copy an image. Download it instead.",
-    "download": "Download as $1",
-    "downloaded": "Image downloaded as $1.",
-    "downloadError": "The download failed. Detail: $1",
-    "chooseFormat": "Choose the format",
-    "format": "Format",
-    "formats": {
-      "png": "Lossless, the sharpest",
-      "jpeg": "Light, for photos",
-      "webp": "The lightest, for the web",
-      "pdf": "A single page, to share or print"
-    },
-    "quality": "Quality",
-    "exportSize": "Image size",
-    "formatTooLarge": "$1 images cannot exceed $2 pixels per side. Choose PNG or crop the image.",
-    "formatUnsupported": "This browser cannot write the $1 format.",
-    "choiceError": "The chosen format could not be saved: $1"
+      "chooseImage": "Choose or paste an image"
+    }
   },
   "mapProviders": {
     "openStreetMap": "OpenStreetMap",

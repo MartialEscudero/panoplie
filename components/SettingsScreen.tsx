@@ -1,7 +1,8 @@
 import type { ReactNode } from 'react';
 import { browser } from 'wxt/browser';
 import { i18n } from '@/utils/i18n';
-import { contributeUrl, issueReportUrl, storeReviewUrl } from '@/utils/support-links';
+import shotbrushLogo from '@/assets/shotbrush.svg';
+import { contributeUrl, issueReportUrl, shotbrushUrl, storeReviewUrl } from '@/utils/support-links';
 import { Credit } from './Credit';
 import { DisplayModeSetting } from './DisplayModeSetting';
 import { HighlightColorPicker } from './HighlightColorPicker';
@@ -48,6 +49,12 @@ export function SettingsScreen({ displaySwitch, focusOnMount, onBack }: Settings
       icon: <Icon icon={GitPullRequest} />,
       label: i18n.t('settings.about.contribute'),
       hint: i18n.t('settings.about.contributeHint'),
+    },
+    {
+      href: shotbrushUrl,
+      icon: <img className="settings-screen__link-logo" src={shotbrushLogo} alt="" />,
+      label: i18n.t('support.shotbrush'),
+      hint: i18n.t('support.shotbrushHint'),
     },
   ];
 

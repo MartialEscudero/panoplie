@@ -306,7 +306,9 @@
     "report": "Ein Problem melden",
     "reportHint": "Ein Fehler, ein Übersetzungsfehler, eine Idee",
     "hide": "Diese Nachricht ausblenden",
-    "hideError": "Die Nachricht konnte nicht ausgeblendet werden: $1"
+    "hideError": "Die Nachricht konnte nicht ausgeblendet werden: $1",
+    "shotbrush": "ShotBrush ausprobieren",
+    "shotbrushHint": "Die Screenshots und der Bildeditor von Panoplie als eigene Erweiterung"
   },
   "settings": {
     "title": "Einstellungen",
@@ -800,140 +802,17 @@
       "visible": "Sichtbare Seite aufnehmen",
       "zone": "Genauen Bereich aufnehmen",
       "page": "Ganze Seite aufnehmen"
-    },
-    "modes": {
-      "visible": "Sichtbare Seite",
-      "zone": "Genauer Bereich",
-      "page": "Ganze Seite"
-    },
-    "delay": {
-      "legend": "Verzögerung",
-      "none": "Keine",
-      "seconds": "$1 s"
-    },
-    "error": "Die Aufnahme ist fehlgeschlagen. Klicke auf der gewünschten Seite auf das Panoplie-Symbol und versuche es erneut. Browser- und Store-Seiten können nicht aufgenommen werden. Details: $1",
-    "errors": {
-      "tabChanged": "Der Tab wird nicht mehr angezeigt. Lass ihn während der Aufnahme im Vordergrund."
-    },
-    "zone": {
-      "help": "Block anklicken oder Rahmen ziehen. Eingabe: aufnehmen.",
-      "parent": "Übergeordneter Block"
-    },
-    "cancel": "Abbrechen",
-    "close": "Schließen",
-    "loading": "Seite wird aufgenommen…"
+    }
   },
   "imageEditor": {
     "badge": {
       "label": "Bearbeiten-Schaltfläche auf Bildern",
-      "help": "Auf einem allein in einem Tab geöffneten Bild erscheint eine Pinsel-Schaltfläche, um es hier zu bearbeiten.",
-      "button": "Bild bearbeiten (Panoplie)"
+      "help": "Auf einem allein in einem Tab geöffneten Bild erscheint eine Pinsel-Schaltfläche, um es hier zu bearbeiten."
     },
     "drop": {
-      "text": "Bild hier ablegen oder einfügen.",
-      "choose": "Auswählen",
       "error": "Das Bild konnte nicht geöffnet werden. Details: $1",
-      "chooseImage": "Bild auswählen oder einfügen",
-      "paste": "Bild einfügen",
-      "clipboardRefused": "Der Browser hat keinen Zugriff auf die Zwischenablage gegeben. Füge das Bild hier mit Strg+V ein, auf dem Mac mit Cmd+V.",
-      "noImage": "In der Zwischenablage ist kein Bild. Kopiere ein Bild und versuche es noch einmal."
-    },
-    "title": "Bildeditor",
-    "loading": "Bild wird geöffnet…",
-    "gone": "Dieses Bild ist nicht mehr verfügbar: Panoplie speichert keine Aufnahmen. Wiederhole sie oder öffne ein Bild.",
-    "unreadable": "Diese Datei ist kein Bild, das der Browser lesen kann.",
-    "localFile": "Die lokale Datei konnte nicht gelesen werden. Erlaube Panoplie auf der Erweiterungsseite den Zugriff auf Datei-URLs.",
-    "reduced": "Das Bild war zu groß für den Browser und wurde auf $1 % seiner Größe verkleinert.",
-    "cut": "Sehr lange Seite: Die Aufnahme endet nach 40 Bildschirmen.",
-    "fileName": "Dateiname",
-    "toolbar": "Werkzeuge",
-    "tools": {
-      "select": "Auswählen",
-      "crop": "Zuschneiden",
-      "arrow": "Pfeil",
-      "rect": "Rechteck",
-      "ellipse": "Ellipse",
-      "pen": "Freihand",
-      "highlight": "Textmarker",
-      "text": "Text",
-      "step": "Nummerierter Schritt",
-      "blur": "Unschärfe",
-      "lens": "Lupe",
-      "backdrop": "Hintergrund"
-    },
-    "selectHelp": "Klicke ein Element an, um es zu verschieben oder zu ändern.",
-    "remove": "Löschen",
-    "removed": "Element gelöscht.",
-    "cancel": "Abbrechen",
-    "color": "Farbe",
-    "colors": {
-      "red": "Rot",
-      "orange": "Orange",
-      "yellow": "Gelb",
-      "green": "Grün",
-      "blue": "Blau",
-      "black": "Schwarz",
-      "white": "Weiß",
-      "other": "Andere Farbe"
-    },
-    "strokes": {
-      "legend": "Strichstärke",
-      "small": "Dünn",
-      "medium": "Mittel",
-      "large": "Dick"
-    },
-    "textSizes": {
-      "legend": "Größe",
-      "small": "Klein",
-      "medium": "Mittel",
-      "large": "Groß"
-    },
-    "blurStrength": "Stärke der Unschärfe",
-    "blurHelp": "Ziehe ein Rechteck über das, was verborgen werden soll. Schneide Passwörter und Kartennummern besser weg.",
-    "magnification": "Vergrößerung",
-    "margins": {
-      "legend": "Rand",
-      "none": "Keiner",
-      "small": "Klein",
-      "medium": "Mittel",
-      "large": "Groß"
-    },
-    "backdropHelp": "Füge einen farbigen Rand um das Bild hinzu.",
-    "shadow": "Schatten",
-    "ratios": {
-      "legend": "Seitenverhältnis",
-      "free": "Frei",
-      "square": "Quadrat"
-    },
-    "stage": "Zu bearbeitendes Bild, $1 × $2 Pixel",
-    "stageHelp": "Eingabe fügt das Element des gewählten Werkzeugs hinzu. Pfeiltasten verschieben das ausgewählte Element, Umschalt und Pfeiltasten ändern die Größe, Entf löscht es. Halte beim Zeichnen die Umschalttaste gedrückt, um eine gerade Linie, ein Quadrat oder einen Kreis zu erhalten.",
-    "textLabel": "Text für das Bild",
-    "undo": "Rückgängig",
-    "redo": "Wiederholen",
-    "zoomOut": "Verkleinern",
-    "zoomIn": "Vergrößern",
-    "fit": "Einpassen",
-    "realSize": "Originalgröße, 100 %",
-    "copy": "Kopieren",
-    "copied": "Bild kopiert.",
-    "copyError": "Das Kopieren ist fehlgeschlagen. Details: $1",
-    "copyUnsupported": "Dieser Browser kann keine Bilder kopieren. Lade es herunter.",
-    "download": "Als $1 herunterladen",
-    "downloaded": "Bild als $1 heruntergeladen.",
-    "downloadError": "Der Download ist fehlgeschlagen. Details: $1",
-    "chooseFormat": "Format wählen",
-    "format": "Format",
-    "formats": {
-      "png": "Verlustfrei, am schärfsten",
-      "jpeg": "Klein, für Fotos",
-      "webp": "Am kleinsten, fürs Web",
-      "pdf": "Eine einzige Seite, zum Teilen oder Drucken"
-    },
-    "quality": "Qualität",
-    "exportSize": "Bildgröße",
-    "formatTooLarge": "$1 erlaubt höchstens $2 Pixel pro Seite. Wähle PNG oder schneide das Bild zu.",
-    "formatUnsupported": "Dieser Browser kann das Format $1 nicht schreiben.",
-    "choiceError": "Das gewählte Format konnte nicht gespeichert werden: $1"
+      "chooseImage": "Bild auswählen oder einfügen"
+    }
   },
   "mapProviders": {
     "openStreetMap": "OpenStreetMap",

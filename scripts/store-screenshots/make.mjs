@@ -2,7 +2,6 @@ import { mkdir, mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { setTimeout as wait } from 'node:timers/promises';
-import { editorTools } from '../../tools/image-editor/tools.ts';
 import { Chrome } from './chrome.mjs';
 import { prepareExtension } from './extension.mjs';
 import { bookingUrl, siteFile, siteUrl } from './site.mjs';
@@ -113,12 +112,9 @@ async function annotate(chrome, extensionId, site, booking, folder) {
   const scale = stage.width / 860;
   const at = (x, y) => ({ x: stage.x + x * scale, y: stage.y + y * scale });
   const choose = async (toolId) => {
-    await editor.run(
-      (position) => {
-        document.querySelectorAll('[name=editor-tool]')[position].click();
-      },
-      editorTools.findIndex(({ id }) => id === toolId),
-    );
+    await editor.run((tool) => {
+      document.querySelector(`[name=editor-tool][value=${tool}]`).click();
+    }, toolId);
     await wait(120);
   };
   const drag = async (from, to) => {

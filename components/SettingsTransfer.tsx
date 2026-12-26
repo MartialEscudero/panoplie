@@ -1,6 +1,6 @@
 import { Download, Upload } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
-import { exportChoice } from '@/tools/image-editor/formats';
+import { exportChoice } from 'shotbrush-core/editor/formats';
 import { gridOptions } from '@/tools/ruler/grid';
 import { displayOptions } from '@/tools/tab-order/display-options';
 import { displayMode } from '@/utils/display-mode';

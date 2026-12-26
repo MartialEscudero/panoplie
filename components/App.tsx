@@ -1,7 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { flushSync } from 'react-dom';
 import { i18n } from '@/utils/i18n';
-import { openCaptureMenu } from '@/tools/capture/messages';
+import { openCaptureMenu } from 'shotbrush-core/capture/messages';
+import { i18n as captureI18n } from 'shotbrush-core/i18n';
 import {
   closeSurface,
   reopenView,
@@ -273,7 +274,7 @@ export function App({ surface, windowId, openSettings }: AppProps) {
   // This tool lives in the page: an open panel would take a part of the width to capture.
   function startCapture(): void {
     Promise.all([openCaptureMenu(), closeSurface(surface)]).catch((error: unknown) =>
-      setStatus({ isError: true, message: i18n.t('capture.error', [errorMessage(error)]) }),
+      setStatus({ isError: true, message: captureI18n.t('capture.error', [errorMessage(error)]) }),
     );
   }
 

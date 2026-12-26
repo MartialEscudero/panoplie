@@ -1,5 +1,5 @@
 import { isHexColor } from '../tools/color-picker/color';
-import type { ExportChoice } from '../tools/image-editor/formats';
+import type { ExportChoice } from 'shotbrush-core/editor/formats';
 import type { GridOptions } from '../tools/ruler/grid';
 import { parseField, type GridField } from '../tools/ruler/grid-fields';
 import type { DisplayOptions } from '../tools/tab-order/display-options';

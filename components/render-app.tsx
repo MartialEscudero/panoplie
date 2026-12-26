@@ -6,7 +6,7 @@ import { i18n, language, loadLanguage, type Language } from '@/utils/i18n';
 import { applyPalette, applyTheme, palette, theme } from '@/utils/preferences';
 import { needsSiteAccess, panelPort } from '@/utils/site-access';
 // First, so that the class of a screen can adjust a shared button.
-import './button.scss';
+import 'shotbrush-core/styles/button.scss';
 import { App } from './App';
 import { TooltipProvider } from './Tooltip';
 import './base.scss';

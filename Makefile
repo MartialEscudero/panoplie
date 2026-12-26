@@ -2,7 +2,7 @@ WEBSITE := npm --prefix website
 
 .DEFAULT_GOAL := help
 
-.PHONY: help install dev dev-edge dev-firefox build build-chrome build-edge build-firefox \
+.PHONY: help install engine dev dev-edge dev-firefox build build-chrome build-edge build-firefox \
 	check test lint format zip screenshots audit site site-build site-preview
 
 help: ## Show this list
@@ -11,6 +11,9 @@ help: ## Show this list
 install: ## Install the dependencies of the extension and of the website
 	npm install
 	$(WEBSITE) install
+
+engine: ## Try the changes of ../shotbrush-core, until the next make install
+	npm install --no-save --install-links ../shotbrush-core
 
 dev: ## Rebuild for Chrome at each change, in .output/chrome-mv3-dev
 	npm run dev
@@ -33,7 +36,7 @@ build-firefox: ## Build for Firefox, in .output/firefox-mv2
 	npm run build:firefox
 
 check: ## Run every check, and the three builds
-	scripts/check.sh
+	npm run check
 	npm run build:edge
 
 test: ## Run the tests
