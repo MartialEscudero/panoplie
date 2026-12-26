@@ -47,6 +47,7 @@ export default defineConfig({
         gecko: {
           // Firefox refuses the storage API to an add-on without a fixed ID, even a temporary one.
           id: 'panoplie@panoplie.app',
+          strict_min_version: '128.0',
           data_collection_permissions: {
             required: ['none'],
           },

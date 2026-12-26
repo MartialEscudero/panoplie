@@ -11,7 +11,7 @@ How one codebase works in every browser, what the extension is allowed to do, an
 
 ## Variables of the page
 
-Injected functions run apart from the scripts of the page and do not see its variables. Only the dataLayer tool needs them: it passes `'MAIN'` to `runInTab`, which Firefox accepts since version 128. There, the function shares everything with the page: read only, never call what the page has written (a getter, a function), and treat the answer as untrusted text.
+Injected functions run apart from the scripts of the page and do not see its variables. Only the dataLayer tool needs them: it passes `'MAIN'` to `runInTab`, which Firefox accepts since version 128. This is why Panoplie does not install on an older Firefox (`strict_min_version` in `wxt.config.ts`): raise this version when a tool needs a newer one. There, the function shares everything with the page: read only, never call what the page has written (a getter, a function), and treat the answer as untrusted text.
 
 ## Permissions, privacy and store policies
 
