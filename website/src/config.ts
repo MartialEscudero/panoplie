@@ -11,6 +11,8 @@ export const textLinks: Record<string, string> = {
   author: authorFromLegalUrl,
   license: licenseUrl,
   source: repositoryUrl,
+  core: 'https://github.com/MartialEscudero/shotbrush-core',
+  'v1.1.1': `${releasesUrl}/tag/v1.1.1`,
   'v1.1.0': `${releasesUrl}/tag/v1.1.0`,
   'v1.0.0': `${releasesUrl}/tag/v1.0.0`,
   'v0.10.0': `${releasesUrl}/tag/v0.10.0`,

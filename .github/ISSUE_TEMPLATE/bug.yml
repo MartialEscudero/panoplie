@@ -61,7 +61,7 @@ body:
     attributes:
       label: Panoplie version
       description: At the bottom of the settings of Panoplie.
-      placeholder: 1.1.0
+      placeholder: 1.1.1
     validations:
       required: true
   - type: input

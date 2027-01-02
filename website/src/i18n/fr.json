@@ -270,6 +270,26 @@
     "contents": "Versions",
     "sections": [
       {
+        "id": "v1.1.1",
+        "title": "Version 1.1.1",
+        "content": [
+          "Publiée en janvier 2027. Les stores la proposent dès qu'ils l'ont validée.",
+          [
+            "L'éditeur d'image indique la version de ShotBrush Core, le moteur partagé avec ShotBrush."
+          ]
+        ],
+        "links": [
+          {
+            "text": "Voir la version 1.1.1 sur GitHub",
+            "to": "v1.1.1"
+          },
+          {
+            "text": "Voir ShotBrush Core sur GitHub",
+            "to": "core"
+          }
+        ]
+      },
+      {
         "id": "v1.1.0",
         "title": "Version 1.1.0",
         "content": [
